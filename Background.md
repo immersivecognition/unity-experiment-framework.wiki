@@ -1,6 +1,4 @@
-# Background
-
-## Why?
+# Why?
 
 Unity is becoming increasingly popular in human behaviour research as a means of easily building experiments with rich visuals and powerful interaction mechanisms. Additionally, Unity is the consistently the first compatibility target for newly available VR & AR devices and their accompanying features. 
 
@@ -12,7 +10,7 @@ Developing experiments usually contains two parts.
 
 The second part is daunting for new programmers, and can create hiding places for bugs. UXF provides a set of systems which perform most of these tasks, but does not interfere with or restrict the mechanics of the experiment in any way.
 
-## Who is this for?
+# Who is this for?
 
 This framework is aimed at people who are already at least somewhat familar with creating games or experiments in Unity. It will make development of tasks faster and easier, and also add some useful additional features to your experiments. It does not take away the requirement for programming when developing an experiment. It also does not add any stimulus presentation features, as Unity already provides everything someone would need. In fact, this framework is completely agnostic to all presentation mechanisms, and works with 2D, 3D and VR experiments. 
 
