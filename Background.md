@@ -6,7 +6,7 @@ Developing experiments usually contains two parts.
 
 1. Creating the mechanics of the experiment: Creating the objects, stimuli, feedback mechanisms, and how the user interacts with these things (*the fun part*).
 
-2. Wrapping an experiment around the task: Recording user responses, building systems for participant information collection, configuration, file reading a writing (*the less fun part*).
+2. Wrapping an experiment around the task: Recording user responses, building systems for participant information collection, configuration, file reading and writing (*the less fun part*).
 
 The second part is daunting for new programmers, and can create hiding places for bugs. UXF provides a set of systems which perform most of these tasks, but does not interfere with or restrict the mechanics of the experiment in any way.
 
