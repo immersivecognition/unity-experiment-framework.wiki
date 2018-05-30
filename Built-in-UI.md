@@ -14,6 +14,16 @@ The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manu
 
 After pressing the Start button on the UI, the settings will be stored in the `Session` component, accessible in code via `session.settings["key"]`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
 
-# Participant list selector
+# Participant selector
 
-The UXF Built in UI
+The UI uses a concept of a "participant list", which is a `.csv` file that stores basic information about participants. This system allows researchers to optionally pre-prepare all participant information beforehand. The UI buttons allow researchers to either select an existing participant list, or create an empty one. From there, the researcher will have the option to select a new participant, or one that already exists in the list. The participant information is then entered, and any changes made will be saved in the participant list.
+
+The datapoint that the UI collects can be customised. For example, you can collect age, gender, or any other value such as the assigned group in your experiment. This is done via the [`ExperimentStartupController`](https://github.com/jackbrookes/unity-experiment-framework/wiki/ExperimentStartupController) component inspector.
+
+After pressing the Start button on the UI, the participant's information will be stored in the `Session` component as a `Dictionary<string, object>`, accessible in code via `session.participantInformation["key"]`.
+
+# Starting the session
+
+* settings
+* participant information
+* session folder
