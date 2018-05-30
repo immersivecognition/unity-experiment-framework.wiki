@@ -6,7 +6,7 @@
 * [Settings system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system)
 * [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system)
 
-# [Classe](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes)
+# [Classes](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes)
 * [ExperimentStartupController](https://github.com/jackbrookes/unity-experiment-framework/wiki/ExperimentStartupController)
 * [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session)
 * [Block](https://github.com/jackbrookes/unity-experiment-framework/wiki/Block)
@@ -18,4 +18,4 @@
 * [SessionDebugger](https://github.com/jackbrookes/unity-experiment-framework/wiki/SessionDebugger)
 * [EventSystemFallback](https://github.com/jackbrookes/unity-experiment-framework/wiki/EventSystemFallback)
 
-# [Unit tests](https://github.com/jackbrookes/unity-experiment-framework/wiki/Unit-tests)
+## [Unit tests](https://github.com/jackbrookes/unity-experiment-framework/wiki/Unit-tests)
