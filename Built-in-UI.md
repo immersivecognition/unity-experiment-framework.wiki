@@ -20,7 +20,7 @@ The UI uses a concept of a "participant list", which is a `.csv` file that store
 
 The data points that the UI collects can be customised. For example, you can collect age, gender, or any other value such as the assigned group in your experiment. This is done via the [`ExperimentStartupController`](https://github.com/jackbrookes/unity-experiment-framework/wiki/ExperimentStartupController) component inspector. The participant id is always collected as it is used in the file output.
 
-After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantInformation["key"]`.
+After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantDetails["key"]`.
 
 # Session number selector
 
