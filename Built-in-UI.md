@@ -18,12 +18,14 @@ After pressing the Start button on the UI, the settings will be stored in the [`
 
 The UI uses a concept of a "participant list", which is a `.csv` file that stores basic information about participants. This system allows researchers to optionally pre-prepare all participant information beforehand. The UI buttons allow researchers to either select an existing participant list, or create an empty one. From there, the researcher will have the option to select a new participant, or one that already exists in the list. The participant information is then entered, and any changes made will be saved in the participant list.
 
-The datapoint that the UI collects can be customised. For example, you can collect age, gender, or any other value such as the assigned group in your experiment. This is done via the [`ExperimentStartupController`](https://github.com/jackbrookes/unity-experiment-framework/wiki/ExperimentStartupController) component inspector.
+The data points that the UI collects can be customised. For example, you can collect age, gender, or any other value such as the assigned group in your experiment. This is done via the [`ExperimentStartupController`](https://github.com/jackbrookes/unity-experiment-framework/wiki/ExperimentStartupController) component inspector. The participant id is always collected as it is used in the file output.
 
-After pressing the Start button on the UI, the participant's information will be stored in the `Session` component as a `Dictionary<string, object>`, accessible in code via `session.participantInformation["key"]`.
+After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantInformation["key"]`.
+
+# Session number selector
+
+Allows assigning a number to the session. This is useful if the same participant performs the task several times. Session number is used in the save directory and can be accessed from the `Session` component as `session.number`.
 
 # Starting the session
 
-* settings
-* participant information
-* session folder
+When the researcher presses the start button, the UI system collects all the information and uses it to initialise the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session).
