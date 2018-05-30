@@ -42,7 +42,6 @@ public class SessionGenerator : MonoBehaviour
         // we can also do different things depending on participant information
         int age = Convert.ToInt32(session.participantDetails["age"]);
         session.settings["sensitive_content"] = age >= 18;
-
     }
 }
 
