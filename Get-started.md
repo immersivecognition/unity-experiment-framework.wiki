@@ -1,3 +1,5 @@
+UXF is available as a Unity package, which can be imported into any Unity project.
+
 # Get started
 
 1. Import the latest ```UXF.unitypackage``` [release](https://github.com/jackbrookes/unity-experiment-framework/releases/latest) to your existing Unity project.
