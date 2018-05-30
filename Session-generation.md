@@ -2,7 +2,7 @@ Our [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/S
 
 # Generation
 
-A common way to generate 
+A common way to generate the blocks and trials for the session would be to call a generation method using the [`OnSessionBegin`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#Events) UnityEvent. create a new Monobehaviour (Unity C# Component) attached 
 
 # Why?
 
