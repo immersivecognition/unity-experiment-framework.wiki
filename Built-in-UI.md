@@ -1,11 +1,13 @@
 The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface. The UI allows researchers to setup the session prior to starting it.
 
 <p align="center">
-  <img src="https://github.com/jackbrookes/unity-experiment-framework/blob/master/media/screenshot-1?raw=true">
+  <img src="https://github.com/jackbrookes/unity-experiment-framework/blob/master/media/screenshot-1.png?raw=true">
 </p>
 
-The UI itself is a child GameObject of `[UXF_Rig]` and components of the UI can be customised there.
+The UI itself is a child GameObject of `[UXF_Rig]` and components of the UI can be customised in the attached `ExperimentStartupController` component.
 
 # Settings selector
 
-The UI searches for settings
+The settings selector system allows researchers to configure one or more set of parameters for use in the session. This could be things like the number of trials, some instructions text, the appearance of some stimuli, or any piece of information that your code can use to run the experiment. 
+
+The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manual/StreamingAssets.html) folder in your Unity project or project or build. The files that match a custom string pattern (`*.json` by default), populate the dropdown menu at the top of the UI. The researcher can then use the dropdown menu to select the file they wish to use. The files must contain json. This will be converted into a `Settings` object, which will be stored in the `Session` component, accessible in code via `session.settings["key"]`. See Settings system for more information. 
