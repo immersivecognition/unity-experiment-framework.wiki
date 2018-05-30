@@ -6,7 +6,7 @@
 * [Settings system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system)
 * [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system)
 
-# [Classes & Components](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes-&-Components)
+# [Classe](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes)
 * [ExperimentStartupController](https://github.com/jackbrookes/unity-experiment-framework/wiki/ExperimentStartupController)
 * [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session)
 * [Block](https://github.com/jackbrookes/unity-experiment-framework/wiki/Block)
