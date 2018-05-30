@@ -34,7 +34,7 @@ public class SessionGenerator : MonoBehaviour
 
         // here we set a setting for the 2nd trial of the main block as an example.
         mainBlock.GetRelativeTrial(2).settings["size"] = 10;
-        mainBlock.GetRelativeTrial(1).settings["color"] = Color.red;
+        mainBlock.GetRelativeTrial(2).settings["color"] = Color.red;
 
         // we enable a setting if this is the first session, e.g. to show instructions
         session.GetTrial(1).settings["show_instructions"] = (session.number == 1);
