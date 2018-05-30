@@ -1,4 +1,4 @@
-The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface. The UI allows researchers to setup the session prior to starting it.
+The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface. The UI allows researchers to setup the session prior to starting it. UXF can be used without a UI, if you want to initialise the session manually.
 
 <p align="center">
   <img src="https://github.com/jackbrookes/unity-experiment-framework/blob/master/media/screenshot-1.png?raw=true">
@@ -10,4 +10,10 @@ The UI itself is a child GameObject of `[UXF_Rig]` and components of the UI can 
 
 The settings selector system allows researchers to configure one or more set of parameters for use in the session. This could be things like the number of trials, some instructions text, the appearance of some stimuli, or any piece of information that your code can use to run the experiment. 
 
-The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manual/StreamingAssets.html) folder in your Unity project or project or build. The files that match a custom string pattern (`*.json` by default), populate the dropdown menu at the top of the UI. The researcher can then use the dropdown menu to select the file they wish to use. The files must contain json. This will be converted into a `Settings` object, which will be stored in the `Session` component, accessible in code via `session.settings["key"]`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
+The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manual/StreamingAssets.html) folder in your Unity project or project or build. The files that match a custom string pattern (`*.json` by default), populate the dropdown menu at the top of the UI. The researcher can then use the dropdown menu to select the file they wish to use. The files must contain valid json, this will then be deserialized into a `Settings` object. These settings files can be added, removed or modified without changing any code, which speeds up iteration time. 
+
+After pressing the Start button on the UI, the settings will be stored in the `Session` component, accessible in code via `session.settings["key"]`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
+
+# Participant list selector
+
+The UXF Built in UI
