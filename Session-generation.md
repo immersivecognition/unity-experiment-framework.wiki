@@ -48,6 +48,6 @@ public class SessionGenerator : MonoBehaviour
 ```
 
 
-# Why?
+# Why do it like this?
 
-It is very common in human behaviour research to change the structure of the session
+You may wonder why there isn't an easy visual tool to create trials. It is very common in human behaviour research to change the structure of the session in various different ways. For example, you may wish to randomise the order of your trials (using the built-in `List<T>.Shuffle()` extension). You may also wish to add trials and blocks depending on lots of different conditions. UFX can't be expected to predict all these possibilities - so it currently requires manual, programmatic creation of blocks and trials. It being programmatic, of course means you are free to implement your own method of generating trials. They could be generated from a CSV file, or from some visual tool if someone wants to build one.
