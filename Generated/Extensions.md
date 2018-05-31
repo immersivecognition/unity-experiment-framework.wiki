@@ -4,7 +4,8 @@
 ### Fields
 `rng`: Random number generator with seed based on current time.
 ### Properties
-*None*### Methods
+*None*
+### Methods
 `UXF.Extensions.Clone``1(System.Collections.Generic.IList{``0})`
 > Clones a list and all items inside
 

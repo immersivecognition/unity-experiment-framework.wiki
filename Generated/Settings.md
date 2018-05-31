@@ -2,7 +2,8 @@
 *Class which handles the cascading settings system. Wraps a Dictionary.*
 ---
 ### Fields
-*None*### Properties
+*None*
+### Properties
 `empty`: Returns a new empty settings object.
 `baseDict`: The underlying dictionary
 `Keys`: The keys for the underlying dictionary

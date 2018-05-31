@@ -6,7 +6,8 @@
 `executeOnMainThreadQueue`: Queue of actions which gets emptied on each frame in the main thread.
 `doNothing`: An action which does nothing. Useful if a method requires an Action
 ### Properties
-*None*### Methods
+*None*
+### Methods
 `UXF.FileIOManager.Begin`
 > Starts the FileIOManager Worker thread.
 

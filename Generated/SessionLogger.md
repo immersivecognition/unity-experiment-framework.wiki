@@ -2,8 +2,10 @@
 *Component that handles collecting all Debug.Log calls*
 ---
 ### Fields
-*None*### Properties
-*None*### Methods
+*None*
+### Properties
+*None*
+### Methods
 `UXF.SessionLogger.AttachReferences(UXF.FileIOManager,UXF.Session)`
 > Provide references to other components
 
