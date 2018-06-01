@@ -13,7 +13,7 @@
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.FileIOManager.ManageInWorker(System.Action)`
 > Adds a new command to a queue which is executed in a separate worker thread when it is available.
@@ -21,7 +21,7 @@
 > 
 > **Parameters**
 > 
->     `action`: 
+>    `action`: 
 > 
 
 `UXF.FileIOManager.CopyFile(System.String,System.String)`
@@ -29,9 +29,9 @@
 > 
 > **Parameters**
 > 
->     `sourceFileName`: 
+>    `sourceFileName`: 
 > 
->     `destFileName`: 
+>    `destFileName`: 
 > 
 
 `UXF.FileIOManager.ReadJSON(System.String,System.Action{System.Collections.Generic.Dictionary{System.String,System.Object}})`
@@ -39,9 +39,9 @@
 > 
 > **Parameters**
 > 
->     `fpath`: 
+>    `fpath`: 
 > 
->     `callback`: 
+>    `callback`: 
 > 
 
 `UXF.FileIOManager.WriteJson(System.String,System.Object)`
@@ -49,9 +49,9 @@
 > 
 > **Parameters**
 > 
->     `destFileName`: 
+>    `destFileName`: 
 > 
->     `serializableObject`: 
+>    `serializableObject`: 
 > 
 
 `UXF.FileIOManager.WriteTrials(System.Collections.Generic.List{OrderedResultDict},System.String[],System.String)`
@@ -59,11 +59,11 @@
 > 
 > **Parameters**
 > 
->     `dataDict`: 
+>    `dataDict`: 
 > 
->     `headers`: 
+>    `headers`: 
 > 
->     `fpath`: 
+>    `fpath`: 
 > 
 
 `UXF.FileIOManager.WriteCSV(System.String[],System.Collections.Generic.IList{System.String[]},System.String)`
@@ -71,11 +71,11 @@
 > 
 > **Parameters**
 > 
->     `header`: 
+>    `header`: 
 > 
->     `data`: 
+>    `data`: 
 > 
->     `fpath`: 
+>    `fpath`: 
 > 
 
 `UXF.FileIOManager.ReadCSV(System.String,System.Action{System.Data.DataTable})`
@@ -83,9 +83,9 @@
 > 
 > **Parameters**
 > 
->     `fpath`: 
+>    `fpath`: 
 > 
->     `callback`: 
+>    `callback`: 
 > 
 
 `UXF.FileIOManager.WriteCSV(System.Data.DataTable,System.String)`
@@ -93,9 +93,9 @@
 > 
 > **Parameters**
 > 
->     `data`: 
+>    `data`: 
 > 
->     `fpath`: 
+>    `fpath`: 
 > 
 
 `UXF.FileIOManager.ManageInMain`
@@ -103,14 +103,14 @@
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.FileIOManager.End`
 > Aborts the FileIOManager's thread.
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 ---
 *Note: This file was automatically generated*

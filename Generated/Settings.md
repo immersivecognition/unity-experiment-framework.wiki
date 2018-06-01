@@ -14,7 +14,7 @@
 > 
 > **Parameters**
 > 
->     `dict`: 
+>    `dict`: 
 > 
 
 `UXF.Settings.SetParent(UXF.Settings)`
@@ -22,7 +22,7 @@
 > 
 > **Parameters**
 > 
->     `parent`: 
+>    `parent`: 
 > 
 
 `UXF.Settings.Add(System.String,System.Object)`
@@ -30,9 +30,9 @@
 > 
 > **Parameters**
 > 
->     `k`: Key
+>    `k`: Key
 > 
->     `v`: Value
+>    `v`: Value
 > 
 
 ---

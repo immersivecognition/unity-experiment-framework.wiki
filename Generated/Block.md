@@ -15,9 +15,9 @@
 > 
 > **Parameters**
 > 
->     `numberOfTrials`: 
+>    `numberOfTrials`: 
 > 
->     `session`: 
+>    `session`: 
 > 
 
 `UXF.Block.CreateTrial`
@@ -25,14 +25,14 @@
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.Block.GetRelativeTrial(System.Int32)`
 > Get a trial in this block by relative trial number (non-zero indexed)
 > 
 > **Parameters**
 > 
->     `relativeTrialNumber`: Trial number relative to block (non zero indexed)
+>    `relativeTrialNumber`: Trial number relative to block (non zero indexed)
 > 
 
 ---

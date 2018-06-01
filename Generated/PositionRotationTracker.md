@@ -11,14 +11,14 @@
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.PositionRotationTracker.GetCurrentValues`
 > Returns current position and rotation values
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 ---
 *Note: This file was automatically generated*

@@ -14,42 +14,42 @@
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.Tracker.PauseRecording`
 > Pauses recording.
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.Tracker.StopRecording`
 > Stops recording.
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.Tracker.GetDataCopy`
 > Returns a copy of the data collected by this tracker.
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.Tracker.GetCurrentValues`
 > Acquire values for this frame and store them in an array.
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 `UXF.Tracker.SetupDescriptorAndHeader`
 > Override this method and define your own descriptor and header.
 > 
 > **Parameters**
 > 
->     *None*
+>    *None*
 
 ---
 *Note: This file was automatically generated*
