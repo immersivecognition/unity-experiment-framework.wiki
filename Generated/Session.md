@@ -75,145 +75,209 @@
 `UXF.Session.AttachReferences(UXF.FileIOManager,UXF.SessionLogger)`
 
 > Provide references to other components
+> 
 > **Parameters**
+> 
 > `newFileIOManager`: 
+> 
 > `newSessionLogger`: 
+> 
 
 `UXF.Session.InitFolder`
 
 > Folder error checks (creates folders, has set save folder, etc)
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.SaveTrackerData(UXF.Tracker)`
 
 > Save tracking data for this trial
+> 
 > **Parameters**
+> 
 > `tracker`: The tracker to take data from to save
+> 
 
 `UXF.Session.CopyFileToSessionFolder(System.String)`
 
 > Copies a file to the folder for this session
+> 
 > **Parameters**
+> 
 > `filePath`: 
+> 
 
 `UXF.Session.WriteDictToSessionFolder(System.Collections.Generic.Dictionary{System.String,System.Object},System.String)`
 
 > Write a dictionary object to a JSON file in the session folder (in a new FileIOManager thread)
+> 
 > **Parameters**
+> 
 > `dict`: Dictionary object to write
+> 
 > `objectName`: Name of the object (is used for file name)
+> 
 
 `UXF.Session.CheckSessionExists(System.String,System.String,System.String,System.Int32)`
 
 > Checks if a session folder already exists for this participant
+> 
 > **Parameters**
+> 
 > `experimentName`: 
+> 
 > `participantId`: 
+> 
 > `baseFolder`: 
+> 
 > `sessionNumber`: 
+> 
 
 `UXF.Session.Begin(System.String,System.String,System.String,System.Int32,System.Collections.Generic.Dictionary{System.String,System.Object},UXF.Settings)`
 
 > Initialises a Session
+> 
 > **Parameters**
+> 
 > `experimentName`: A name for the experiment
+> 
 > `participantId`: A unique ID associated with a participant
+> 
 > `baseFolder`: Location where data should be stored
+> 
 > `sessionNumber`: A number for the session (optional: default 1)
+> 
 > `participantDetails`: Dictionary of information about the participant to be used within the experiment (optional: default null)
+> 
 > `settings`: A Settings instance (optional: default empty settings)
+> 
 
 `UXF.Session.CreateBlock`
 
 > Create and return 1 Block, which then gets automatically added to Session.blocks
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.CreateBlock(System.Int32)`
 
 > Create and return block containing a number of trials, which then gets automatically added to Session.blocks
+> 
 > **Parameters**
+> 
 > `numberOfTrials`: Number of trials. Must be greater than or equal to 1.
+> 
 
 `UXF.Session.GetTrial`
 
 > Get currently active trial.
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.GetTrial(System.Int32)`
 
 > Get trial by trial number (non zero indexed)
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.NextTrial`
 
 > Get next Trial
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.EndCurrentTrial`
 
 > Ends currently running trial. Useful to call from an inspector event
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.BeginNextTrial`
 
 > Begins next trial. Useful to call from an inspector event
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.PrevTrial`
 
 > Get previous Trial.
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.FirstTrial`
 
 > Get first Trial in this session.
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.LastTrial`
 
 > Get last Trial in this session.
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.GetBlock`
 
 > Get currently active block.
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.GetBlock(System.Int32)`
 
 > Get block by block number (non-zero indexed).
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.End`
 
 > Ends the experiment session.
+> 
 > **Parameters**
+> 
 > *None*
 
 `UXF.Session.ReadSettingsFile(System.String,System.Action{System.Collections.Generic.Dictionary{System.String,System.Object}})`
 
 > Reads json settings file as Dictionary then calls actioon with Dictionary as parameter
+> 
 > **Parameters**
+> 
 > `path`: Location of .json file to read
+> 
 > `action`: Action to call when completed
+> 
 
 `UXF.Session.SessionNumToName(System.Int32)`
 
 > Convert a session number to a session name
+> 
 > **Parameters**
+> 
 > `num`: 
+> 
 
 ---
 
