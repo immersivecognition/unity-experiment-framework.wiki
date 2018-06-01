@@ -15,30 +15,30 @@
 > Manually create a trial. When doing this you need to add this trial to a block with block.trials.Add(trial)
 > 
 > **Parameters**
-> 
-> *None*
+
+>> *None*
 
 `UXF.Trial.SetReferences(UXF.Block)`
 > Set references for the trial.
 > 
 > **Parameters**
-> 
-> `trialBlock`: The block the trial belongs to.
-> 
+
+>> `trialBlock`: The block the trial belongs to.
+>> 
 
 `UXF.Trial.Begin`
 > Begins the trial, updating the current trial and block number, setting the status to in progress, starting the timer for the trial, and beginning recording positions of every object with an attached tracker
 > 
 > **Parameters**
-> 
-> *None*
+
+>> *None*
 
 `UXF.Trial.End`
 > Ends the Trial, queues up saving results to output file, stops and saves tracked object data.
 > 
 > **Parameters**
-> 
-> *None*
+
+>> *None*
 
 ---
 *Note: This file was automatically generated*
