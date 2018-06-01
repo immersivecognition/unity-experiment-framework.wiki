@@ -16,14 +16,14 @@
 > 
 > **Parameters**
 > 
->    *None*
+> *None*
 
 `UXF.Trial.SetReferences(UXF.Block)`
 > Set references for the trial.
 > 
 > **Parameters**
 > 
->    `trialBlock`: The block the trial belongs to.
+> * `trialBlock`: The block the trial belongs to.
 > 
 
 `UXF.Trial.Begin`
@@ -31,14 +31,14 @@
 > 
 > **Parameters**
 > 
->    *None*
+> *None*
 
 `UXF.Trial.End`
 > Ends the Trial, queues up saving results to output file, stops and saves tracked object data.
 > 
 > **Parameters**
 > 
->    *None*
+> *None*
 
 ---
 *Note: This file was automatically generated*

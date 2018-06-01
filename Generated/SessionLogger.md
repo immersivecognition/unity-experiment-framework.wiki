@@ -11,9 +11,9 @@
 > 
 > **Parameters**
 > 
->    `newFileIOManager`: 
+> * `newFileIOManager`: 
 > 
->    `newSession`: 
+> * `newSession`: 
 > 
 
 `UXF.SessionLogger.Initialise`
@@ -21,14 +21,14 @@
 > 
 > **Parameters**
 > 
->    *None*
+> *None*
 
 `UXF.SessionLogger.Finalise`
 > Finalises the session logger, saving the data and detaching its logging method from handling Debug.Log messages
 > 
 > **Parameters**
 > 
->    *None*
+> *None*
 
 ---
 *Note: This file was automatically generated*

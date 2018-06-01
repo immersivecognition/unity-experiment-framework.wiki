@@ -11,7 +11,7 @@
 > 
 > **Parameters**
 > 
->    `listToClone`: 
+> * `listToClone`: 
 > 
 
 `UXF.Extensions.GetSafeFilename(System.String)`
@@ -19,7 +19,7 @@
 > 
 > **Parameters**
 > 
->    `filename`: 
+> * `filename`: 
 > 
 
 `UXF.Extensions.Shuffle``1(System.Collections.Generic.IList{``0},System.Random)`
@@ -27,9 +27,9 @@
 > 
 > **Parameters**
 > 
->    `list`: List to shuffle
+> * `list`: List to shuffle
 > 
->    `rng`: Random number generator via which the shuffling occurs
+> * `rng`: Random number generator via which the shuffling occurs
 > 
 
 `UXF.Extensions.Shuffle``1(System.Collections.Generic.IList{``0})`
@@ -37,7 +37,7 @@
 > 
 > **Parameters**
 > 
->    `list`: List to shuffle
+> * `list`: List to shuffle
 > 
 
 `UXF.Extensions.CombinePaths(System.String,System.String[])`
@@ -45,9 +45,9 @@
 > 
 > **Parameters**
 > 
->    `path1`: Base path
+> * `path1`: Base path
 > 
->    `paths`: Array of subsequent paths
+> * `paths`: Array of subsequent paths
 > 
 
 ---
