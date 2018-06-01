@@ -10,25 +10,25 @@
 > Provide references to other components
 > 
 > **Parameters**
-
->> `newFileIOManager`: 
->> 
->> `newSession`: 
->> 
+> 
+>     `newFileIOManager`: 
+> 
+>     `newSession`: 
+> 
 
 `UXF.SessionLogger.Initialise`
 > Initialises the session logger, creating the internal data structures, and attaching its logging method to handle Debug.Log messages
 > 
 > **Parameters**
-
->> *None*
+> 
+>     *None*
 
 `UXF.SessionLogger.Finalise`
 > Finalises the session logger, saving the data and detaching its logging method from handling Debug.Log messages
 > 
 > **Parameters**
-
->> *None*
+> 
+>     *None*
 
 ---
 *Note: This file was automatically generated*
