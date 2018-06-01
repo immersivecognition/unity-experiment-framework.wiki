@@ -1,7 +1,7 @@
 The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface. The UI allows researchers to setup the session prior to starting it. UXF can be used without a UI, if you want to initialise the session manually.
 
 <p align="center">
-  <img src="https://github.com/jackbrookes/unity-experiment-framework/blob/master/media/screenshot-1.png?raw=true">
+  [[images/ui/experimenter-ui.png|UXF Built-in Experimenter UI]]
 </p>
 
 The UI itself is a child GameObject of `[UXF_Rig]` and components of the UI can be customised in the attached `ExperimentStartupController` component.
