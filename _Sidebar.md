@@ -14,11 +14,11 @@
 * [Block](https://github.com/jackbrookes/unity-experiment-framework/wiki/Block)
 * [Trial](https://github.com/jackbrookes/unity-experiment-framework/wiki/Trial)
 * [Settings](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings)
-* [Tracker](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings)
+* [Tracker](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker)
 * [FileIOManager](https://github.com/jackbrookes/unity-experiment-framework/wiki/FileIOManager)
 * [SessionLogger](https://github.com/jackbrookes/unity-experiment-framework/wiki/SessionLogger)
 * [SessionDebugger](https://github.com/jackbrookes/unity-experiment-framework/wiki/SessionDebugger)
 * [EventSystemFallback](https://github.com/jackbrookes/unity-experiment-framework/wiki/EventSystemFallback)
-* [Extension methods](https://github.com/jackbrookes/unity-experiment-framework/wiki/Extension-methods)
+* [Extension methods](https://github.com/jackbrookes/unity-experiment-framework/wiki/Extensions)
 
 [Unit tests](https://github.com/jackbrookes/unity-experiment-framework/wiki/Unit-tests)
