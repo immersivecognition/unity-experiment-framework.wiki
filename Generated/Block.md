@@ -12,12 +12,19 @@
 ### Methods
 `UXF.Block.UXF.Block(System.UInt32,UXF.Session)`
 > Create a block with a given number of trials under a given session
+> **Parameters**
+> `numberOfTrials`: 
+> `session`: 
 
 `UXF.Block.CreateTrial`
 > Create a trial within this block
+> **Parameters**
+> *None*
 
 `UXF.Block.GetRelativeTrial(System.Int32)`
 > Get a trial in this block by relative trial number (non-zero indexed)
+> **Parameters**
+> `relativeTrialNumber`: Trial number relative to block (non zero indexed)
 
 ---
 *Note: This file was automatically generated*

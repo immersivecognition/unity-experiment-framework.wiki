@@ -11,12 +11,19 @@
 ### Methods
 `UXF.Settings.UXF.Settings(System.Collections.Generic.Dictionary{System.String,System.Object})`
 > Creates Settings instance from dictionary
+> **Parameters**
+> `dict`: 
 
 `UXF.Settings.SetParent(UXF.Settings)`
 > Sets the parent setting object, which is accessed when a setting is not found in the dictionary.
+> **Parameters**
+> `parent`: 
 
 `UXF.Settings.Add(System.String,System.Object)`
 > Add a new setting to the dictionary
+> **Parameters**
+> `k`: Key
+> `v`: Value
 
 ---
 *Note: This file was automatically generated*
