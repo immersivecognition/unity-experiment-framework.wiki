@@ -11,3 +11,8 @@ UXF is available as a Unity package, which can be imported into any Unity projec
 4. Press play, and use the UI to create a new participant list in an appropriate directory.
 
 5. Press start to begin the session.
+
+# Integration
+
+The diagram below shows how a user would typically integrate UXF into their experiment. 
+
