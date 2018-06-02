@@ -16,3 +16,4 @@ UXF is available as a Unity package, which can be imported into any Unity projec
 
 The diagram below shows how a user would typically integrate UXF into their experiment. 
 
+[[/images/diagrams/architecture_drawio.png|Integration of the UXF framework]]
