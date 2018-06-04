@@ -47,7 +47,9 @@ public class Example : Monobehaviour
         // this assumes "selected_number" has been added to our session's "Custom Headers" list.
         session.currentTrial.results["selected_number"] = selection;
 
-        // we can assign results before or after we end the trial.
+        // in our trial_results.csv output, the selected_number column will now be filled in with the selection for each trial.
+
+        // we can assign results either before or after we end the trial.
         session.currentTrial.End();
     }
 
