@@ -35,7 +35,7 @@ We can also record any variable from the task, for example a user's response to 
 
 ```csharp
 
-public class Example : Monobehaviour
+public class Example : MonoBehaviour
 {
     // Reference to our Session component
     public Session session;
