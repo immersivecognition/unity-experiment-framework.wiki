@@ -7,6 +7,7 @@
 * [Data collection](https://github.com/jackbrookes/unity-experiment-framework/wiki/Data-collection)
 * [Settings system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system)
 * [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system)
+* [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system)
 
 ## [Classes](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes)
 * [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session)
