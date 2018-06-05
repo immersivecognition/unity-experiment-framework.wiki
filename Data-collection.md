@@ -9,7 +9,7 @@ UXF handles data collection for you. It can collect data at several levels:
 
 For each [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session), a single `.csv` file will be created within the session folder, called `trial_results.csv`. The trial results are formatted with any columns the researcher desires, always with one row per trial (aka "long" format).
 
-The columns are a combination of all the following:
+The column headers are a combination of base headers, custom headers, settings to log, & tracking headers:
 
 ## Base headers
 
@@ -55,8 +55,11 @@ public class Example : MonoBehaviour
 
 }
 ```
-More info in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation
 
 ## Tracking headers
 
-DV
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The relative path of this `.csv` is then stored as a column in the behavioral data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
+
+
+More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
+
