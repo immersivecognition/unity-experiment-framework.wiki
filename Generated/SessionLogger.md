@@ -6,7 +6,7 @@
 ### Properties
 *None*
 ### Methods
-`UXF.SessionLogger.AttachReferences(UXF.FileIOManager,UXF.Session)`
+`UXF.SessionLogger.AttachReferences(UXF.FileIOManager, UXF.Session)`
 > Provide references to other components
 > 
 > **Parameters**

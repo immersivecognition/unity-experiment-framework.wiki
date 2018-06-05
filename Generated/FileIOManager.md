@@ -24,7 +24,7 @@
 > * `action`: 
 > 
 
-`UXF.FileIOManager.CopyFile(System.String,System.String)`
+`UXF.FileIOManager.CopyFile(string, string)`
 > Copy file from one place to another.
 > 
 > **Parameters**
@@ -34,7 +34,7 @@
 > * `destFileName`: 
 > 
 
-`UXF.FileIOManager.ReadJSON(System.String,System.Action{System.Collections.Generic.Dictionary{System.String,System.Object}})`
+`UXF.FileIOManager.ReadJSON(string, System.Action<System.Collections.Generic.Dictionary<string, object>>)`
 > Reads a JSON file from a path then calls a given action with the deserialzed object as the first argument
 > 
 > **Parameters**
@@ -44,7 +44,7 @@
 > * `callback`: 
 > 
 
-`UXF.FileIOManager.WriteJson(System.String,System.Object)`
+`UXF.FileIOManager.WriteJson(string, object)`
 > Serializes an object using MiniJSON and writes to a given path
 > 
 > **Parameters**
@@ -54,7 +54,7 @@
 > * `serializableObject`: 
 > 
 
-`UXF.FileIOManager.WriteTrials(System.Collections.Generic.List{OrderedResultDict},System.String[],System.String)`
+`UXF.FileIOManager.WriteTrials(System.Collections.Generic.List<OrderedResultDict>, string[], string)`
 > Writes trial data (List of OrderedResultsDict) to file at fpath
 > 
 > **Parameters**
@@ -66,7 +66,7 @@
 > * `fpath`: 
 > 
 
-`UXF.FileIOManager.WriteCSV(System.String[],System.Collections.Generic.IList{System.String[]},System.String)`
+`UXF.FileIOManager.WriteCSV(string[], System.Collections.Generic.IList<string[]>, string)`
 > Writes a list of string arrays with a given header to a file at given path.
 > 
 > **Parameters**
@@ -78,7 +78,7 @@
 > * `fpath`: 
 > 
 
-`UXF.FileIOManager.ReadCSV(System.String,System.Action{System.Data.DataTable})`
+`UXF.FileIOManager.ReadCSV(string, System.Action<System.Data.DataTable>)`
 > Read a CSV file from path, then runs an action that takes a DataTable as an argument. This code assumes the file is on disk, and the first row of the file has the names of the columns on it. Returns null if not found
 > 
 > **Parameters**
@@ -88,7 +88,7 @@
 > * `callback`: 
 > 
 
-`UXF.FileIOManager.WriteCSV(System.Data.DataTable,System.String)`
+`UXF.FileIOManager.WriteCSV(System.Data.DataTable, string)`
 > Writes a DataTable to file to a path.
 > 
 > **Parameters**

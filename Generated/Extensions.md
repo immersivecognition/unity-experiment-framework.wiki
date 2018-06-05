@@ -6,7 +6,7 @@
 ### Properties
 *None*
 ### Methods
-`UXF.Extensions.Clone``1(System.Collections.Generic.IList{``0})`
+`UXF.Extensions.Clone``1(System.Collections.Generic.IList<``0>)`
 > Clones a list and all items inside
 > 
 > **Parameters**
@@ -14,7 +14,7 @@
 > * `listToClone`: 
 > 
 
-`UXF.Extensions.GetSafeFilename(System.String)`
+`UXF.Extensions.GetSafeFilename(string)`
 > Modify a string to remove any unsafe characters
 > 
 > **Parameters**
@@ -22,7 +22,7 @@
 > * `filename`: 
 > 
 
-`UXF.Extensions.Shuffle``1(System.Collections.Generic.IList{``0},System.Random)`
+`UXF.Extensions.Shuffle``1(System.Collections.Generic.IList<``0>, System.Random)`
 > Shuffles a list in-place with a given random number generator.
 > 
 > **Parameters**
@@ -32,7 +32,7 @@
 > * `rng`: Random number generator via which the shuffling occurs
 > 
 
-`UXF.Extensions.Shuffle``1(System.Collections.Generic.IList{``0})`
+`UXF.Extensions.Shuffle``1(System.Collections.Generic.IList<``0>)`
 > Shuffles a list in-place with the current time based random number generator.
 > 
 > **Parameters**
@@ -40,7 +40,7 @@
 > * `list`: List to shuffle
 > 
 
-`UXF.Extensions.CombinePaths(System.String,System.String[])`
+`UXF.Extensions.CombinePaths(string, string[])`
 > Combine many path parts into a single path.
 > 
 > **Parameters**

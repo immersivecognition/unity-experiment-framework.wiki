@@ -10,7 +10,7 @@
 `number`: Returns the block number of this block, based on its position in the session.
 `session`: The session associated with this block
 ### Methods
-`UXF.Block.UXF.Block(System.UInt32,UXF.Session)`
+`UXF.Block.UXF.Block(System.UInt32, UXF.Session)`
 > Create a block with a given number of trials under a given session
 > 
 > **Parameters**
@@ -27,7 +27,7 @@
 > 
 > *None*
 
-`UXF.Block.GetRelativeTrial(System.Int32)`
+`UXF.Block.GetRelativeTrial(int)`
 > Get a trial in this block by relative trial number (non-zero indexed)
 > 
 > **Parameters**

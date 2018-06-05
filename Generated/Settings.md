@@ -9,7 +9,7 @@
 `Keys`: The keys for the underlying dictionary
 `Item(System.String)`: Get a setting value. If it is not found, the request will cascade upwards in each parent setting until one is found. If one is never found, it will return null.
 ### Methods
-`UXF.Settings.UXF.Settings(System.Collections.Generic.Dictionary{System.String,System.Object})`
+`UXF.Settings.UXF.Settings(System.Collections.Generic.Dictionary<string, object>)`
 > Creates Settings instance from dictionary
 > 
 > **Parameters**
@@ -25,7 +25,7 @@
 > * `parent`: 
 > 
 
-`UXF.Settings.Add(System.String,System.Object)`
+`UXF.Settings.Add(string, object)`
 > Add a new setting to the dictionary
 > 
 > **Parameters**
