@@ -55,7 +55,7 @@ public class Example : MonoBehaviour
 
 }
 ```
-
+More info in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation
 
 ## Tracking headers
 
