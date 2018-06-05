@@ -8,7 +8,7 @@
 ### Properties
 *None*
 ### Methods
-`UXF.FileIOManager.Begin`
+`UXF.FileIOManager.Begin()`
 > Starts the FileIOManager Worker thread.
 > 
 > **Parameters**
@@ -98,14 +98,14 @@
 > * `fpath`: 
 > 
 
-`UXF.FileIOManager.ManageInMain`
+`UXF.FileIOManager.ManageInMain()`
 > Handles any actions which are enqueued to run on Unity's main thread.
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.FileIOManager.End`
+`UXF.FileIOManager.End()`
 > Aborts the FileIOManager's thread.
 > 
 > **Parameters**

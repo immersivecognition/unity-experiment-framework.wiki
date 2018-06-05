@@ -26,14 +26,14 @@
 > * `trialBlock`: The block the trial belongs to.
 > 
 
-`UXF.Trial.Begin`
+`UXF.Trial.Begin()`
 > Begins the trial, updating the current trial and block number, setting the status to in progress, starting the timer for the trial, and beginning recording positions of every object with an attached tracker
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.Trial.End`
+`UXF.Trial.End()`
 > Ends the Trial, queues up saving results to output file, stops and saves tracked object data.
 > 
 > **Parameters**

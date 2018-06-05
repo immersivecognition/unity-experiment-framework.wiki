@@ -83,7 +83,7 @@
 > * `newSessionLogger`: 
 > 
 
-`UXF.Session.InitFolder`
+`UXF.Session.InitFolder()`
 
 > Folder error checks (creates folders, has set save folder, etc)
 > 
@@ -154,7 +154,7 @@
 > * `settings`: A Settings instance (optional: default empty settings)
 > 
 
-`UXF.Session.CreateBlock`
+`UXF.Session.CreateBlock()`
 
 > Create and return 1 Block, which then gets automatically added to Session.blocks
 > 
@@ -171,7 +171,7 @@
 > * `numberOfTrials`: Number of trials. Must be greater than or equal to 1.
 > 
 
-`UXF.Session.GetTrial`
+`UXF.Session.GetTrial()`
 
 > Get currently active trial.
 > 
@@ -187,7 +187,7 @@
 > 
 > *None*
 
-`UXF.Session.NextTrial`
+`UXF.Session.NextTrial()`
 
 > Get next Trial
 > 
@@ -195,7 +195,7 @@
 > 
 > *None*
 
-`UXF.Session.EndCurrentTrial`
+`UXF.Session.EndCurrentTrial()`
 
 > Ends currently running trial. Useful to call from an inspector event
 > 
@@ -203,7 +203,7 @@
 > 
 > *None*
 
-`UXF.Session.BeginNextTrial`
+`UXF.Session.BeginNextTrial()`
 
 > Begins next trial. Useful to call from an inspector event
 > 
@@ -211,7 +211,7 @@
 > 
 > *None*
 
-`UXF.Session.PrevTrial`
+`UXF.Session.PrevTrial()`
 
 > Get previous Trial.
 > 
@@ -219,7 +219,7 @@
 > 
 > *None*
 
-`UXF.Session.FirstTrial`
+`UXF.Session.FirstTrial()`
 
 > Get first Trial in this session.
 > 
@@ -227,7 +227,7 @@
 > 
 > *None*
 
-`UXF.Session.LastTrial`
+`UXF.Session.LastTrial()`
 
 > Get last Trial in this session.
 > 
@@ -235,7 +235,7 @@
 > 
 > *None*
 
-`UXF.Session.GetBlock`
+`UXF.Session.GetBlock()`
 
 > Get currently active block.
 > 
@@ -251,7 +251,7 @@
 > 
 > *None*
 
-`UXF.Session.End`
+`UXF.Session.End()`
 
 > Ends the experiment session.
 > 

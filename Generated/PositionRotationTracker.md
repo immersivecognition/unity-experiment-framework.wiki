@@ -6,14 +6,14 @@
 ### Properties
 *None*
 ### Methods
-`UXF.PositionRotationTracker.SetupDescriptorAndHeader`
+`UXF.PositionRotationTracker.SetupDescriptorAndHeader()`
 > Sets measurementDescriptor and customHeader to appropriate values
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.PositionRotationTracker.GetCurrentValues`
+`UXF.PositionRotationTracker.GetCurrentValues()`
 > Returns current position and rotation values
 > 
 > **Parameters**

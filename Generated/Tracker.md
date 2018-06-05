@@ -9,42 +9,42 @@
 `pathHeader`: The header used when saving the relative filename string within our behavioural data.
 `header`: The header that will go at the top of the output file associated with this tracker
 ### Methods
-`UXF.Tracker.StartRecording`
+`UXF.Tracker.StartRecording()`
 > Begins recording.
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.Tracker.PauseRecording`
+`UXF.Tracker.PauseRecording()`
 > Pauses recording.
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.Tracker.StopRecording`
+`UXF.Tracker.StopRecording()`
 > Stops recording.
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.Tracker.GetDataCopy`
+`UXF.Tracker.GetDataCopy()`
 > Returns a copy of the data collected by this tracker.
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.Tracker.GetCurrentValues`
+`UXF.Tracker.GetCurrentValues()`
 > Acquire values for this frame and store them in an array.
 > 
 > **Parameters**
 > 
 > *None*
 
-`UXF.Tracker.SetupDescriptorAndHeader`
+`UXF.Tracker.SetupDescriptorAndHeader()`
 > Override this method and define your own descriptor and header.
 > 
 > **Parameters**

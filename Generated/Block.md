@@ -20,7 +20,7 @@
 > * `session`: 
 > 
 
-`UXF.Block.CreateTrial`
+`UXF.Block.CreateTrial()`
 > Create a trial within this block
 > 
 > **Parameters**
