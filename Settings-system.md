@@ -1,4 +1,4 @@
-The settings system allows researchers to assign parameters (e.g. independent variables) to the Session, a Block, or a Trial. The settings system is handles with a dedicated class: [Settings](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings). 
+The settings system allows researchers to assign parameters (e.g. independent variables) to the Session, a Block, or a Trial. The settings system is handled with a dedicated class: [Settings](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings). 
 
 Instances of a Session, Block, or Trial each contain a `.settings` field which is initially populated with an empty settings object. 
 
