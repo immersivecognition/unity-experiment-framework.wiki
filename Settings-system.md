@@ -17,6 +17,7 @@ The JSON is just a string - so MiniJSON interprets each value and attempts to de
 |`{"example": 3.14}`|`float`|`(double) settings["example"]`|
 |`{"example": [1, 2, 3]}`|`array`|`(List<object>) settings["example"]`|
 |`{"example": {"a": 1, "b": "hello"}}`|`Dictionary<string, object>`|`(Dictionary<string, object>) settings["example"]`|
+|`{"example": true}`|`bool`|`(bool) settings["example"]`|
 
 There are also ways to convert objects more directly to useful types found in unity (i.e. `float` and `int`). These are also less error prone - e.g. trying to deserialize `{ "example": 1 }` with `(long) settings["example"]` would fail.
 
