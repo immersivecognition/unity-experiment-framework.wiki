@@ -10,10 +10,22 @@ By default the Session is started using the UI, with a selected `.json` file ("E
 
 The JSON is just a string - so MiniJSON interprets each value and attempts to deserialize it into an appropriate C# type. 
 
-| Example | JSON type | 
+| Example JSON | JSON type | C# cast example |
+|-|-|-|
+|`{"example": "hello"}`|`string`|`(string) settings["example"]`|
+|`{"example": 123}`|`int`|`(long) settings["example"]`|
+|`{"example": 3.14}`|`float`|`(double) settings["example"]`|
+|`{"example": [1, 2, 3]}`|`array`|`(List<object>) settings["example"]`|
+|`{"example": {"a": 1, "b": "hello"}}`|`Dictionary<string, object>`|`(Dictionary<string, object>) settings["example"]`|
 
+There are also ways to convert objects more directly to useful types found in unity (i.e. `float` and `int`). These are also less error prone - e.g. trying to deserialize `{ "example": 1 }` with `(long) settings["example"]` would fail.
 
+Note: Add `using System;` to the top of your script to gain access to the `Convert.To*()` methods.
 
-
+| Example JSON | JSON type | Desired C# type | C# Conversion example |
+|-|-|-|-|
+|`{"example": 123}`|`int`|`int`|`Convert.ToInt32(settings["example"])`|
+|`{"example": 123}`|`int`|`float`|`Convert.ToSingle(settings["example"])`|
+|`{"example": 3.14}`|`float`|`float`|`Convert.ToSingle(settings["example"])`|
 
 If you have issues you can check validity of your JSON files with an [online validator tool](https://jsonlint.com).
