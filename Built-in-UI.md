@@ -22,6 +22,11 @@ The data points that the UI collects can be customised. For example, you can col
 
 After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantDetails["key"]`.
 
+# Participant details entry
+
+Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the `participantDatapoints` field in the `[UXF_UI]` `ExperimentStartupController` component.
+
+
 # Session number selector
 
 Allows assigning a number to the session. This is useful if the same participant performs the task several times. Session number is used in the save directory and can be accessed from the `Session` component as `session.number`.
