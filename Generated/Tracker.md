@@ -9,6 +9,13 @@
 `pathHeader`: The header used when saving the relative filename string within our behavioural data.
 `header`: The header that will go at the top of the output file associated with this tracker
 ### Methods
+`UXF.Tracker.RecordRow()`
+> Records a new row of data at current time.
+> 
+> **Parameters**
+> 
+> *None*
+
 `UXF.Tracker.StartRecording()`
 > Begins recording.
 > 
