@@ -3,6 +3,7 @@
 ---
 ### Fields
 `debug`: Enable to print debug messages to the console.
+`onWriteFile`: Event(s) to trigger when we write a file. Not performed in amin thread so cannot include most Unity actions.
 `executeOnMainThreadQueue`: Queue of actions which gets emptied on each frame in the main thread.
 `doNothing`: An action which does nothing. Useful if a method requires an Action
 ### Properties
@@ -44,7 +45,7 @@
 > * `callback`: 
 > 
 
-`UXF.FileIOManager.WriteJson(string, object)`
+`UXF.FileIOManager.WriteJson(object, UXF.WriteFileInfo)`
 > Serializes an object using MiniJSON and writes to a given path
 > 
 > **Parameters**
@@ -54,7 +55,7 @@
 > * `serializableObject`: 
 > 
 
-`UXF.FileIOManager.WriteTrials(System.Collections.Generic.List<OrderedResultDict>, string[], string)`
+`UXF.FileIOManager.WriteTrials(System.Collections.Generic.List<OrderedResultDict>, string[], UXF.WriteFileInfo)`
 > Writes trial data (List of OrderedResultsDict) to file at fpath
 > 
 > **Parameters**
@@ -66,12 +67,12 @@
 > * `fpath`: 
 > 
 
-`UXF.FileIOManager.WriteCSV(string[], System.Collections.Generic.IList<string[]>, string)`
+`UXF.FileIOManager.WriteCSV(string[], System.Collections.Generic.IList<string[]>, UXF.WriteFileInfo)`
 > Writes a list of string arrays with a given header to a file at given path.
 > 
 > **Parameters**
 > 
-> * `header`: 
+> * `header`: Row of headers
 > 
 > * `data`: 
 > 
@@ -88,7 +89,7 @@
 > * `callback`: 
 > 
 
-`UXF.FileIOManager.WriteCSV(System.Data.DataTable, string)`
+`UXF.FileIOManager.WriteCSV(System.Data.DataTable, UXF.WriteFileInfo)`
 > Writes a DataTable to file to a path.
 > 
 > **Parameters**
@@ -106,7 +107,7 @@
 > *None*
 
 `UXF.FileIOManager.End()`
-> Aborts the FileIOManager's thread.
+> Aborts the FileIOManager's thread and joins the thread to the calling thread.
 > 
 > **Parameters**
 > 

@@ -4,6 +4,8 @@ A set of trials, often used to group a number of consecutive Trial objects that 
 Event containing a Session as a parameter
 #### [[UXF.TrialEvent|TrialEvent]]
 Event containing a Trial as a parameter
+#### [[UXF.WriteFileEvent|WriteFileEvent]]
+Event containing a WriteFileInfo object as a parameter
 #### [[UXF.Settings|Settings]]
 Class which handles the cascading settings system. Wraps a Dictionary.
 #### [[UXF.Tracker|Tracker]]
