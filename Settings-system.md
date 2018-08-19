@@ -2,7 +2,7 @@ The settings system allows researchers to assign parameters (e.g. independent va
 
 Instances of a Session, Block, or Trial each contain a `.settings` field which is initially populated with an empty settings object. 
 
-When we begin the Session, we optionally pass a Settings object to be then used as the settings for the Session. 
+When we begin the Session, we optionally pass a Settings object to be then used as the settings for the Session.
 
 # Settings from .json files
 
@@ -30,3 +30,8 @@ Note: Add `using System;` to the top of your script to gain access to the `Conve
 |`{"example": 3.14}`|`float`|`float`|`Convert.ToSingle(settings["example"])`|
 
 If you have issues you can check validity of your JSON files with an [online validator tool](https://jsonlint.com).
+
+## Cascading requests
+
+The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session.
+
