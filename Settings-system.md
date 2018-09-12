@@ -35,3 +35,6 @@ If you have issues you can check validity of your JSON files with an [online val
 
 The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session.
 
+<p align="center">
+  [[/images/diagrams/settings_system_drawio.png|UXF Settings system]]
+</p>

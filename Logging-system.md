@@ -1,1 +1,1 @@
-WIP
+UXF Automatically Logs all Debug.Log calls within a Session to the session folder as `log.csv`. This is handled by the [Session Logger](https://github.com/jackbrookes/unity-experiment-framework/wiki/SessionLogger) component. This can be used to log the time that events occur throughout the session but this is not recommended in most cases; recording timestamps as results in the [data collection system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Data-collection) is often preferable.

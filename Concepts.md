@@ -1,5 +1,11 @@
 Within human experiments, there are several concepts & features which are widely used; and often re-implemented for each experiment. These concepts have been implemented in UXF, giving researchers a base platform to build upon when building experiment software, without the need to implement this common set of features. 
 
+The main concepts are the Session, Block and Trial, which describe discrete stages of an experiment.
+
+<p align="center">
+  [[/images/diagrams/session_block_trial_diagram.png|Session_Block_Trial]]
+</p>
+
 | Concept | Description |
 | - | - |
 | Trial	| The base unit of experiments. A trial is usually a singular attempt at a task by a participant after/during the presentation of a stimulus. |
