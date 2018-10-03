@@ -4,6 +4,7 @@ UXF handles data collection for you. It can collect data at several levels:
 * Behavioural data, i.e. a single observation of several dependent variables on each trial.
 * Time-series data, i.e. the value of one or more parameters over time within each trial (such as the x, y position of a user's cursor). This is performed with the [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) system.
 * Event logging, i.e. recording a message at a given time. This is performed by the [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system).
+* DIY data output: If you want to , you can easily use UXF to write data as a `.json` file at any time.
 
 # Behavioural data
 
@@ -58,8 +59,11 @@ public class Example : MonoBehaviour
 
 ## Tracking headers
 
-The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The relative path of this `.csv` is then stored as a column in the behavioral data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The relative path of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
 
 
 More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
 
+# DIY data collection
+
+See `WriteDictToSessionFolder` in [Session methods](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#methods).
