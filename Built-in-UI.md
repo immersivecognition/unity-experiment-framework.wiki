@@ -48,9 +48,13 @@ When the researcher presses the start button, the UI system collects all the inf
 
 # Info bar
 
+*Needs screenshot*
+
 The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disabled if you want to remove this feature.
 
 # Notes panel
+
+*Needs screenshot*
 
 Allows researchers to add notes to a session, which will be stored in a `notes.json` file in the Session folder. It also features a checkbox to conveniently mark a session as "bad" such that it can be excluded from later analysis. It can be accessed by clicking the button on the Info bar or (by default) the F1 key.
 
