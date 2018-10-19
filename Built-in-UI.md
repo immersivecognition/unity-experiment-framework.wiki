@@ -1,4 +1,14 @@
-The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface. The UI allows researchers to setup the session prior to starting it. UXF can be used without a UI, if you want to initialise the session manually.
+The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface.
+
+The UI consists of several features.
+
+* Startup panel
+* Info bar
+* Notes panel
+
+# Startup panel
+
+The UXF startup panel allows researchers to setup the session prior to starting it. UXF can be used without a UI, if you want to initialise the session manually.
 
 <p align="center">
   [[/images/ui/experimenter-ui.png|UXF Built-in Experimenter UI]]
@@ -6,7 +16,7 @@ The `[UXF_Rig]` prefab contains all the functionality of UXF, including the incl
 
 The UI itself is a child GameObject of `[UXF_Rig]` and components of the UI can be customised in the attached `ExperimentStartupController` component.
 
-# Settings selector
+## Settings selector
 
 The settings selector system allows researchers to configure one or more set of parameters for use in the session. This could be things like the number of trials, some instructions text, the appearance of some stimuli, or any piece of information that your code can use to run the experiment. 
 
@@ -14,7 +24,7 @@ The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manu
 
 After pressing the Start button on the UI, the settings will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component, accessible in code via `session.settings["key"]`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
 
-# Participant selector
+## Participant selector
 
 The UI uses a concept of a "participant list", which is a `.csv` file that stores basic information about participants. This system allows researchers to optionally pre-prepare all participant information beforehand. The UI buttons allow researchers to either select an existing participant list, or create an empty one. From there, the researcher will have the option to select a new participant, or one that already exists in the list. The participant information is then entered, and any changes made will be saved in the participant list.
 
@@ -22,15 +32,27 @@ The data points that the UI collects can be customised. For example, you can col
 
 After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantDetails["key"]`.
 
-# Participant details entry
+## Participant details entry
 
 Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the `participantDatapoints` field in the `[UXF_UI]` `ExperimentStartupController` component.
 
 
-# Session number selector
+## Session number selector
 
 Allows assigning a number to the session. This is useful if the same participant performs the task several times. Session number is used in the save directory and can be accessed from the `Session` component as `session.number`.
 
-# Starting the session
+## Starting the session
 
 When the researcher presses the start button, the UI system collects all the information and uses it to initialise the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session).
+
+
+# Info bar
+
+The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disables if you want to remove this feature.
+
+# Notes panel
+
+Allows researchers to add notes to a session, which will be stored in a `notes.json` file in the Session folder. It also features a checkbox to conveniently mark a session as "bad" such that it can be excluded from later analysis. It can be accessed by clicking the button on the Info bar or (by default) the F1 key.
+
+
+
