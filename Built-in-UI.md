@@ -48,7 +48,7 @@ When the researcher presses the start button, the UI system collects all the inf
 
 # Info bar
 
-The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disables if you want to remove this feature.
+The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disabled if you want to remove this feature.
 
 # Notes panel
 
