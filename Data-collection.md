@@ -7,7 +7,7 @@ UXF handles data collection for you. It can collect data at several levels:
 * DIY data output: If you want to, you can easily use UXF to write any type of data as a `.json` file at any time.
 
 # Typical session output
-Running a session with UXF will result in an output like this (assuming three trials with a tracked object `tracked_object`)
+Running a session with UXF will result in an output like this (assuming three trials with a tracked object called `object`)
 
 ```
 Path: /experiment_name/participant_id/session_number/
