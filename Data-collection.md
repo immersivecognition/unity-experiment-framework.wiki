@@ -1,10 +1,31 @@
 UXF handles data collection for you. It can collect data at several levels:
 
-* Participant information (feature of the [UI](https://github.com/jackbrookes/unity-experiment-framework/wiki/Built-in-UI)).
+* Participant list (feature of the [UI](https://github.com/jackbrookes/unity-experiment-framework/wiki/Built-in-UI)).
 * Behavioural data, i.e. a single observation of several dependent variables on each trial.
 * Time-series data, i.e. the value of one or more parameters over time within each trial (such as the x, y position of a user's cursor). This is performed with the [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) system.
 * Event logging, i.e. recording a message at a given time. This is performed by the [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system).
 * DIY data output: If you want to, you can easily use UXF to write any type of data as a `.json` file at any time.
+
+# Typical session output
+Running a session with UXF will result in an output like this (assuming three trials with a tracked object `tracked_object`)
+
+```
+Path: /experiment_name/participant_id/session_number/
+
+    Filename                           Description
+    -------------------------------- | --------------------------------
+    log.csv                          | Copy of all Debug.Log calls
+    notes.csv                        | Notes collected by the Notes UI
+    participant_details.json         | Copy of participant details (e.g. info entered via the UI)
+    tracked_object_movement_T001.csv | Position and rotation of tracked_object within trial 1
+    tracked_object_movement_T002.csv | Position and rotation of tracked_object within trial 2
+    tracked_object_movement_T003.csv | Position and rotation of tracked_object within trial 3
+    settings.json                    | Copy of the settings applied to the Session
+    trial_results.csv                | Main results file (behavioural data)
+```
+
+
+
 
 # Behavioural data
 
