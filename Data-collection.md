@@ -12,7 +12,7 @@ Running a session with UXF will result in an output like this (assuming three tr
 ```
 Path: /experiment_name/participant_id/session_number/
 
-Filename                  Description
+Filename                   Description
 ------------------------ | ----------------------------------------------------------
 log.csv                  | Copy of all Debug.Log calls
 notes.csv                | Notes collected by the Notes UI
