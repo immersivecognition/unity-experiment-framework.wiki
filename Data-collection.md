@@ -36,6 +36,7 @@ The column headers are a combination of base headers, custom headers, settings t
 ## Base headers
 
 These include a set of standard, non-customisable variables:
+* `directory`: The relative location of the Session directory.
 * `experiment`: The name of the experiment, with the default setup this is the same as the name of the settings `json` file selected via the UI.  
 * `ppid`: A unique Participant ID, with the default setup this is entered from the UI.
 * `session_num`: A number indicating the session, with the default setup this is selected using the UI.
@@ -80,8 +81,7 @@ public class Example : MonoBehaviour
 
 ## Tracking headers
 
-The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The relative path of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
-
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The file nameof this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
 
 More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
 
