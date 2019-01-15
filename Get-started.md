@@ -14,7 +14,7 @@ UXF is available as a Unity package, which can be imported into any Unity projec
 
 # Integration
 
-The main thing you need to do to begin to integrate UXF into your project is to add the [UXF_Rig] prefab to your scene. Then you can begin integrating UXF into your code.
+The main thing you need to do to begin to integrate UXF into your project is to add the ```[UXF_Rig]``` prefab to your scene. Then you can begin integrating UXF into your code.
 
 The diagram below shows how a user would typically integrate UXF into their experiment. 
 
