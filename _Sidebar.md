@@ -9,6 +9,9 @@
 * [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system)
 * [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system)
 
+## [Common issues](https://github.com/jackbrookes/unity-experiment-framework/wiki/Common-issues)
+
+
 ## [Classes](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes)
 * [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session)
 * [Block](https://github.com/jackbrookes/unity-experiment-framework/wiki/Block)
