@@ -2,6 +2,7 @@
 * [Background](https://github.com/jackbrookes/unity-experiment-framework/wiki/Background)
 * [Concepts](https://github.com/jackbrookes/unity-experiment-framework/wiki/Concepts)
 * [Get started](https://github.com/jackbrookes/unity-experiment-framework/wiki/Get-started)
+* [Common issues](https://github.com/jackbrookes/unity-experiment-framework/wiki/Common-issues)
 * [Built-in UI](https://github.com/jackbrookes/unity-experiment-framework/wiki/Built-in-UI)
 * [Session generation](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session-generation)
 * [Data collection](https://github.com/jackbrookes/unity-experiment-framework/wiki/Data-collection)
@@ -9,7 +10,6 @@
 * [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system)
 * [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system)
 
-## [Common issues](https://github.com/jackbrookes/unity-experiment-framework/wiki/Common-issues)
 
 
 ## [Classes](https://github.com/jackbrookes/unity-experiment-framework/wiki/Classes)
