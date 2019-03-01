@@ -1,5 +1,7 @@
 UXF is available as a Unity package, which can be imported into any Unity project.
 
+If you are brand new to Unity - UXF won't make much sense. Try completing at least the [Roll-a-ball tutorial](https://unity3d.com/learn/tutorials/s/roll-ball-tutorial) first.
+
 # Get started with an example
 
 1. Import the latest ```UXF.unitypackage``` [release](https://github.com/jackbrookes/unity-experiment-framework/releases/latest) to your existing Unity project.
