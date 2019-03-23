@@ -20,14 +20,25 @@ Simple script to make an event system if one does not exist already.
 Component which manages File I/O in a seperate thread to avoid hitches.
 #### [[UXF.PositionRotationTracker|PositionRotationTracker]]
 Attach this component to a gameobject and assign it in the trackedObjects field in an ExperimentSession to automatically record position/rotation of the object at each frame.
-#### [[UXF.Session|Session]]
-The Session represents a single "run" of an experiment, and contains all information about that run.
+#### [[UXF.Session.EventHandler|Session]]
+An event handler for a C# event.
 #### [[UXF.NoSuchTrialException|NoSuchTrialException]]
 Exception thrown in cases where we try to access a trial that does not exist.
-#### [[UXF.SessionDebugger|SessionDebugger]]
-Component which assists in debugging session structure.
 #### [[UXF.SessionLogger|SessionLogger]]
 Component that handles collecting all Debug.Log calls
+#### [[UXF.ClickOutsidePanelEvent|ClickOutsidePanelEvent]]
+A script that invokes a UnityEvent if you click outside of the attached UI rectTransform area
+            Useful for closing a panel when a mouse click is outside of the panel
+#### [[UXF.DraggableUI|DraggableUI]]
+A script that allows any GUI object to be draggable
 #### [[UXF.Extensions|Extensions]]
 Useful methods
+#### [[UXF.InputFieldKeyboardReturnEvent|InputFieldKeyboardReturnEvent]]
+A script that can be added to an object with an input field, when enter is pressed while editing the input field a UnityEvent will be invoked
+#### [[UXF.KeypressEvent|KeypressEvent]]
+Script to invoke a UnityEvent when a specified key is pressed
+#### [[UXF.NoteElementController|NoteElementController]]
+A script attached to a NoteElement
+#### [[UXF.NotesController|NotesController]]
+A script to control the NotesPanel
 *Note: This file was automatically generated*

@@ -22,7 +22,7 @@ The settings selector system allows researchers to configure one or more set of 
 
 The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manual/StreamingAssets.html) folder in your Unity project or project or build. The files that match a custom string pattern (`*.json` by default), populate the dropdown menu at the top of the UI. The researcher can then use the dropdown menu to select the file they wish to use. The files must contain valid json, this will then be deserialized into a [`Settings`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings) object. These settings files can be added, removed or modified without changing any code, which speeds up iteration time. 
 
-After pressing the Start button on the UI, the settings will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component, accessible in code via `session.settings["key"]`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
+After pressing the Start button on the UI, the settings will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component, accessible in code via (e.g.) `session.settings.GetInt("key")`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
 
 ## Participant selector
 

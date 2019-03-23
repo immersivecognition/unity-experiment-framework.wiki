@@ -10,6 +10,25 @@ By default the Session is started using the UI, with a selected `.json` file ("E
 
 The JSON is just a string - so MiniJSON interprets each value and attempts to deserialize it into an appropriate C# type. 
 
+As of March 2019, the syntax for getting and setting settings values uses `.Get*` and `.SetValue` methods.
+
+| Example JSON | JSON type | Desired C# type | Access example |
+|-|-|-|-|
+|`{"example": 123}`|`int`|`int`|`settings.GetInt("example")`|
+|`{"example": 123}`|`int`|`float`|`settings.GetFloat("example")`|
+|`{"example": 3.14}`|`float`|`float`|`settings.GetFloat("example")`|
+|`{"example": true}`|`bool`|`bool`|`settings.GetBool("example")`|
+|`{"example": {"sub_key": 1}}`|`Object`|`Dictionary<string, object>`|`settings.GetDict("example")`|
+|`{"example": [1, "red", true]}`|`array`|`List<object>`|`settings.GetObjectList("example")`|
+|`{"example": [1, 2, 3]}`|`array`|`List<int>`|`settings.GetIntList("example")`|
+|`{"example": [1, 1.5, 2]}`|`array`|`List<float>`|`settings.GetFloatList("example")`|
+
+If you have issues you can check validity of your JSON files with an [online validator tool](https://jsonlint.com).
+
+# Settings from .json files (legacy)
+
+Previous versions of UXF (before March 2019) required the use of the below syntax for accessing settings. Now the above method is recommended.
+
 | Example JSON | JSON type | C# cast example |
 |-|-|-|
 |`{"example": "hello"}`|`string`|`(string) settings["example"]`|
@@ -19,8 +38,6 @@ The JSON is just a string - so MiniJSON interprets each value and attempts to de
 |`{"example": {"a": 1, "b": "hello"}}`|`Dictionary<string, object>`|`(Dictionary<string, object>) settings["example"]`|
 |`{"example": true}`|`bool`|`(bool) settings["example"]`|
 
-There are also ways to convert objects more directly to useful types found in unity (i.e. `float` and `int`). These are also less error prone - e.g. trying to deserialize `{ "example": 1 }` with `(long) settings["example"]` would fail.
-
 Note: Add `using System;` to the top of your script to gain access to the `Convert.To*()` methods.
 
 | Example JSON | JSON type | Desired C# type | C# Conversion example |
@@ -28,8 +45,6 @@ Note: Add `using System;` to the top of your script to gain access to the `Conve
 |`{"example": 123}`|`int`|`int`|`Convert.ToInt32(settings["example"])`|
 |`{"example": 123}`|`int`|`float`|`Convert.ToSingle(settings["example"])`|
 |`{"example": 3.14}`|`float`|`float`|`Convert.ToSingle(settings["example"])`|
-
-If you have issues you can check validity of your JSON files with an [online validator tool](https://jsonlint.com).
 
 ## Cascading requests
 

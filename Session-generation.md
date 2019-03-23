@@ -22,26 +22,26 @@ public class SessionGenerator : MonoBehaviour
     public void GenerateExperiment(Session experimentSession)
     {
         // retrieve the n_practice_trials setting from the session settings
-        int numPracticeTrials = Convert.ToInt32(session.settings["n_practice_trials"]);
+        int numPracticeTrials = session.settings.GetInt("n_practice_trials");
         // create block 1
         Block practiceBlock = session.CreateBlock(numPracticeTrials);
-        practiceBlock.settings["practice"] = true;
+        practiceBlock.settings.SetValue("practice", true);
 
         // retrieve the n_main_trials setting from the session settings
-        int numMainTrials = Convert.ToInt32(session.settings["n_main_trials"]);
+        int numMainTrials = session.settings.GetInt("n_main_trials");
         // create block 2
         Block mainBlock = session.CreateBlock(numMainTrials); // block 2
 
         // here we set a setting for the 2nd trial of the main block as an example.
-        mainBlock.GetRelativeTrial(2).settings["size"] = 10;
-        mainBlock.GetRelativeTrial(2).settings["color"] = Color.red;
+        mainBlock.GetRelativeTrial(2).settings.SetValue("size", 10);
+        mainBlock.GetRelativeTrial(2).settings.SetValue("color", Color.red);
 
         // we enable a setting if this is the first session, e.g. to show instructions
-        session.GetTrial(1).settings["show_instructions"] = (session.number == 1);
+        session.GetTrial(1).settings.SetValue("show_instructions", session.number == 1);
 
         // we can also do different things depending on participant information
         int age = Convert.ToInt32(session.participantDetails["age"]);
-        session.settings["sensitive_content"] = age >= 18;
+        session.settings.SetValue("sensitive_content", age >= 18);
     }
 }
 

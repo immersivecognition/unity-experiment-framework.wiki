@@ -6,7 +6,7 @@
 `measurementDescriptor`: Description of the type of measurement this tracker will perform.
 `customHeader`: Custom column headers for tracked objects
 ### Properties
-`pathHeader`: The header used when saving the relative filename string within our behavioural data.
+`filenameHeader`: The header used when saving the filename string within our behavioural data.
 `header`: The header that will go at the top of the output file associated with this tracker
 ### Methods
 `UXF.Tracker.RecordRow()`
