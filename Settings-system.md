@@ -18,7 +18,7 @@ As of March 2019, the syntax for getting and setting settings values uses `.Get*
 |`{"example": 123}`|`int`|`float`|`settings.GetFloat("example")`|
 |`{"example": 3.14}`|`float`|`float`|`settings.GetFloat("example")`|
 |`{"example": true}`|`bool`|`bool`|`settings.GetBool("example")`|
-|`{"example": {"sub_key": 1}}`|`Object`|`Dictionary<string, object>`|`settings.GetDict("example")`|
+|`{"example": {"sub_key": 1}}`|`object`|`Dictionary<string, object>`|`settings.GetDict("example")`|
 |`{"example": [1, "red", true]}`|`array`|`List<object>`|`settings.GetObjectList("example")`|
 |`{"example": [1, 2, 3]}`|`array`|`List<int>`|`settings.GetIntList("example")`|
 |`{"example": [1, 1.5, 2]}`|`array`|`List<float>`|`settings.GetFloatList("example")`|
