@@ -53,7 +53,7 @@ public class SessionGenerator : MonoBehaviour
 ```
 
 
-Later in our code, we can then use these values to set up our scene the start of a trial (for example). The script below could create an object and set its "distance" and "reward" to 
+Later in our code, we can then use these values to set up our scene the start of a trial (for example). The script below could create an object and set its "distance" and "reward" to the values for that trial.
 
 ```cs
 using System;
