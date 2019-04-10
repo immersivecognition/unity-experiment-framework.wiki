@@ -12,6 +12,15 @@ The JSON is just a string - so MiniJSON interprets each value and attempts to de
 
 As of March 2019, the syntax for getting and setting settings values uses `.Get*` and `.SetValue` methods.
 
+## Set settings
+
+```cs
+// set the setting called "example" to the value 100
+settings.SetValue("example", 100);
+```
+
+## Get settings
+
 | Example JSON | JSON type | Desired C# type | Access example |
 |-|-|-|-|
 |`{"example": 123}`|`int`|`int`|`settings.GetInt("example")`|
