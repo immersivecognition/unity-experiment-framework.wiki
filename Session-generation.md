@@ -19,7 +19,7 @@ using UXF;
 
 public class SessionGenerator : MonoBehaviour
 {     
-    public void GenerateExperiment(Session experimentSession)
+    public void GenerateExperiment(Session session)
     {
         // retrieve the n_practice_trials setting from the session settings
         int numPracticeTrials = session.settings.GetInt("n_practice_trials");
