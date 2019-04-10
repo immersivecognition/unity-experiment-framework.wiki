@@ -6,7 +6,7 @@ We might want to generate trials where we have a trial for each combination of s
 | **reward = 200** | 5x trials  | 5x trials  |
 | **reward = 300** | 5x trials  | 5x trials  |
 
-We can do this in UXF using nested `for` loops. First, we must define the levels of each factor. We can do this by creating arrays in our [experiment settings profile](Settings-system#settings-from-json-files) `.json` file, and accessing them at runtime. In this example, we will define them as constants in our C# Script.
+We can do this in UXF using nested `for` loops. First, we must define the levels of each factor. We can do this by creating arrays in our [experiment settings profile](Settings-system#settings-from-json-files) `.json` file, and accessing them at runtime. In this example however, we will define them as constants in our C# Script.
 
 ```cs
 using System;
