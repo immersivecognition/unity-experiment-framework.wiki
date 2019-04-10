@@ -2,7 +2,7 @@ The settings system allows researchers to assign parameters (e.g. independent va
 
 Instances of a Session, Block, or Trial each contain a `.settings` field which is initially populated with an empty settings object. 
 
-When we begin the Session, we optionally pass a Settings object to be then used as the settings for the Session.
+When we begin the Session, we optionally pass a Settings object to be then used as the settings for the Session. If we are using the UI, the UI does this step for us - passing to the session the settings found in the selected .json file.
 
 # Settings from .json files
 
