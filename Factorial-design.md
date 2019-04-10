@@ -36,7 +36,7 @@ public class SessionGenerator : MonoBehaviour
         {
             foreach (int reward in rewards) // each reward level
             {
-                for (int i = 0; i++; i < numRepeats) // 5 times
+                for (int i = 0; i < numRepeats; i++) // 5 times
                 {
                     Trial newTrial = block1.CreateTrial();
                     // apply the settings to the new trial
