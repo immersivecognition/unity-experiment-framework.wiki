@@ -4,15 +4,18 @@ If you are brand new to Unity - UXF won't make much sense. Try completing at lea
 
 # Get started with an example
 
-1. Import the latest ```UXF.unitypackage``` [release](https://github.com/jackbrookes/unity-experiment-framework/releases/latest) to your existing Unity project.
+0. Read over this Wiki and the [paper](https://doi.org/10.3758/s13428-019-01242-0) to understand UXF
 
-2. In Unity, go to `Edit` -> `Player` -> `Other` and change API Compatibility Level to .NET 2.0.
+1. Import the latest ```UXF.unitypackage``` [release](https://github.com/immersivecognition/unity-experiment-framework/releases/latest) to your existing Unity project.
+
+2. The UXF Setup Wizard will launch (or via the top menu: UXF > UXF Wizard) - Use it to fix .NET compatibility issues. 
 
 3. Open an example scene.
 
 4. Press play, and use the UI to create a new participant list in an appropriate directory.
 
 5. Press start to begin the session.
+
 
 # Integration
 
