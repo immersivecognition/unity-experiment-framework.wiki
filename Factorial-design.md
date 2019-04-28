@@ -41,8 +41,8 @@ public class SessionGenerator : MonoBehaviour
                     Trial newTrial = block1.CreateTrial();
                     // apply the settings to the new trial
                     // the setting names inside quotes can be anything we want
-                    newTrial.settings.SetValue("distance", distance);
-                    newTrial.settings.SetValue("reward", reward);
+                    newTrial.settings.SetValue("stimulus_distance", distance);
+                    newTrial.settings.SetValue("stimulus_reward", reward);
                 }
             }
         }
