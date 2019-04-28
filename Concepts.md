@@ -15,3 +15,23 @@ The main concepts are the Session, Block and Trial, which describe discrete stag
 | Behavioural data | 	We perform an experiment to measure the effect of an independent variable on a dependent variable. Behavioural data collection allows for the collection of measured values of dependent variables on a trial-by-trial basis. For example, we may wish to collect the response to a multiple-choice question, or the distance a user throws a virtual ball. |
 | Continuous data | In some cases, we want to measure some parameter constantly over time. For example, the movement of an object within each trial. Tracking would allow us to record the position & orientation of an object in the virtual world. This could be one that is mapped to a real-world object (e.g. participant head, hands) or a fully virtual object (virtual ball in a throwing experiment). Measuring position is the most common use case, but this can extend to other measurements (e.g. measuring pressure of a stylus on a tablet over time). |
 | Participant information | There may be other variables that we cannot control within the software which we may wish to measure to record to examine its effects on the result. For example, age and gender of the participant. | 
+
+
+## Trial order
+
+A Session is split into Blocks, and a Block is split into Trials. Our experiment should sequentially iterate through the trials, using the settings for the trial when needed. You can imagine the structure of a Session like this:
+
+
+| Sessions | Blocks | Trials |
+| :--- | :--- | :--- |
+| Session 1 | Block 1 | Trial 1 |
+| ... | ... | Trial 2 |
+| ... | ... | Trial 3 |
+| ... | ... | Trial 4 |
+| ... | ... | Trial 5 |
+| ... | Block 2 | Trial 6 |
+| ... | ... | Trial 7 |
+| ... | ... | Trial 8 |
+| ... | ... | Trial 9 |
+| ... | ... | Trial 10 |
+
