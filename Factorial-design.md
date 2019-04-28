@@ -73,7 +73,7 @@ using UXF;
 public class ObjectSpawner : MonoBehaviour
 {     
 
-    public GameObject objectPrefab; // some kind of stimulus
+    public GameObject objectPrefab; // some kind of stimulus that has a Text component attached
 
     // assign this as the first element in the "On Trial Begin" event in the Session component inspector
     public void SpawnObject(Trial trial)
@@ -88,7 +88,7 @@ public class ObjectSpawner : MonoBehaviour
 
         // apply our settings to the new object
         spawnedObject.transform.position = new Vector3(0, 0, distance);
-        spawnedObject.GetComponent<Text>().text = reward.ToString();
+        spawnedObject.GetComponentInChildren<Text>().text = reward.ToString();
 
     }
 }
