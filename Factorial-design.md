@@ -78,8 +78,8 @@ public class ObjectSpawner : MonoBehaviour
     // assign this as the first element in the "On Trial Begin" event in the Session component inspector
     public void SpawnObject(Trial trial)
     {
-        int distance = trial.settings.GetInt("distance");
-        int reward = trial.settings.GetInt("reward");
+        int distance = trial.settings.GetInt("stimulus_distance");
+        int reward = trial.settings.GetInt("stimulus_reward");
 
         // below is just standard Unity stuff - not UXF
 
