@@ -23,7 +23,7 @@ public class SessionGenerator : MonoBehaviour
     // assign this as the first element in the "On Session Begin" event in the Session component inspector
     public void GenerateExperiment(Session session)
     {
-        // define the two factors
+        // define the two factors as C~ arrays
         int[] distances = new int[]{ 1, 2 };
         int[] rewards = new int[]{ 100, 200, 300 };
         
