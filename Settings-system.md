@@ -14,7 +14,7 @@ By default the Session is started using the UI, with a selected `.json` file ("E
     "a_string": "hello",
     "a_boolean": true,
     "an_array": [1, 2, 3],
-    "another_array: ["hi", 1, false],
+    "another_array": ["hi", 1, false],
     "an_object": {
         "num": 1,
         "text": "hello"
