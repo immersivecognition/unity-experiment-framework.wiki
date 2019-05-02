@@ -9,4 +9,5 @@ Welcome to the UXF project Wiki! Here you will find documentation and guides. Se
 <p align="center">
   [[/images/survey-ss.png|Survey screenshot]]
 </p>
+
 Please fill out the anonymous [UXF feedback form](https://forms.gle/rrySNPNPvdMvtTM46)
