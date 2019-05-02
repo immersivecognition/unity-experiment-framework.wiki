@@ -6,11 +6,24 @@ When we begin the Session, we optionally pass a Settings object to be then used 
 
 # Settings from .json files
 
-By default the Session is started using the UI, with a selected `.json` file ("Experiment profile") is deserialized. The deserialization is performed by the popular `MiniJSON` script. When deserializing from `.json`, care must be taken when converting the type of the objects in our settings file.
+By default the Session is started using the UI, with a selected `.json` file ("Experiment profile") is deserialized. The deserialization is performed by the popular `MiniJSON` script. Example `.json` file:
 
-The JSON is just a string - so MiniJSON interprets each value and attempts to deserialize it into an appropriate C# type. 
+```json
+{
+    "a_number": 1,
+    "a_string": "hello",
+    "a_boolean": true,
+    "an_array": [1, 2, 3],
+    "another_array: ["hi", 1, false],
+    "an_object": {
+        "num": 1,
+        "text": "hello"
+    }
+}
+```
 
-As of March 2019, the syntax for getting and setting settings values uses `.Get*` and `.SetValue` methods.
+When deserializing from `.json`, care must be taken when converting the type of the objects in our settings file. 
+JSON is just a string - so MiniJSON interprets each value and attempts to deserialize it into an appropriate C# type. As of March 2019, the syntax for getting and setting settings values uses `.Get*` and `.SetValue` methods.
 
 ## Set settings
 
