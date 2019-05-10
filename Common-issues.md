@@ -1,3 +1,7 @@
+## Bugs
+
+If you find a bug or something you think is not supposed to happen please check the [Issues](https://github.com/immersivecognition/unity-experiment-framework/issues) page for info, if it isn't listed, create a new issue!
+
 ## API / Scripting compatibility
 
 If you are having compiler errors, make sure you are using the following settings in Project Settings > Player.
