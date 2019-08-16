@@ -1,5 +1,6 @@
 ## [Main](https://github.com/immersivecognition/unity-experiment-framework/wiki)
 * [Background](https://github.com/immersivecognition/unity-experiment-framework/wiki/Background)
+* [Compatibility](https://github.com/immersivecognition/unity-experiment-framework/wiki/Compatibility)
 * [Concepts](https://github.com/immersivecognition/unity-experiment-framework/wiki/Concepts)
 * [Get started](https://github.com/immersivecognition/unity-experiment-framework/wiki/Get-started)
 * [Common issues](https://github.com/immersivecognition/unity-experiment-framework/wiki/Common-issues)
