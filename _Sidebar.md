@@ -5,7 +5,7 @@
 * [Get started](https://github.com/immersivecognition/unity-experiment-framework/wiki/Get-started)
 * [Common issues](https://github.com/immersivecognition/unity-experiment-framework/wiki/Common-issues)
 * [Built-in UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Built-in-UI)
-    * [Custom datapoints in the UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-UI-datapoints)
+    * [Datapoints in the UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Datapoints-UI)
 * [Session generation](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session-generation)
     * [Factorial design](https://github.com/immersivecognition/unity-experiment-framework/wiki/Factorial-design)
 * [Data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection)
