@@ -17,7 +17,7 @@
 
 ---
 
-## 👩‍💻 [Class documentation](https://github.com/immersivecognition/unity-experiment-framework/wiki/Classes)
+## 👩‍💻 [Classes & Methods](https://github.com/immersivecognition/unity-experiment-framework/wiki/Classes)
 * [Session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session)
 * [Block](https://github.com/immersivecognition/unity-experiment-framework/wiki/Block)
 * [Trial](https://github.com/immersivecognition/unity-experiment-framework/wiki/Trial)
