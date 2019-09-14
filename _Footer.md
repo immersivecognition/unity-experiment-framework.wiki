@@ -1,1 +1,0 @@
-Please fill out the anonymous [UXF feedback form](https://forms.gle/rrySNPNPvdMvtTM46)
