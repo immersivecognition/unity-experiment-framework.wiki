@@ -1,5 +1,3 @@
-# Useful asset links
-
 ## General
 - Asset store (built into Unity)
 - http://opengameart.org/
@@ -28,4 +26,4 @@
 ## Particles
 - [https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-particle-pack-127325](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-particle-pack-127325)
 
-*Feel free to submit your own by editing [this document](https://github.com/immersivecognition/uxf-tutorial/tree/master/appendix-2)*
+*Feel free to submit your own by editing this document*
