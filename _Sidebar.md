@@ -13,8 +13,9 @@
 * 💃🏽 [Tracker system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Tracker-system)
 * 📜 [Logging system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Logging-system)
 
-### 👨‍🎓 [Full written tutorial](https://immersivecognition.github.io/uxf-tutorial/)
+#### ❓ More help
 
+* 👨‍🎓 [Full written tutorial](https://immersivecognition.github.io/uxf-tutorial/)
 * 📦 [Asset links](https://github.com/immersivecognition/unity-experiment-framework/wiki/Useful-asset-links)
 * 👨‍🏫 [Unity tutorial links](https://github.com/immersivecognition/unity-experiment-framework/wiki/Unity-tutorial-links)
 * 📑 [Useful code snippets](https://github.com/immersivecognition/unity-experiment-framework/wiki/Useful-code-snippets)
