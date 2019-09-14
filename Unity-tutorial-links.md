@@ -4,4 +4,4 @@
 * VR Dev Help [https://www.reddit.com/r/learnVRdev/](https://www.reddit.com/r/learnVRdev/)
 
 
-*Feel free to submit your own by editing [this document](https://github.com/immersivecognition/uxf-tutorial/tree/master/appendix-3)*
+*Feel free to submit your own by editing this document*
