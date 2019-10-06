@@ -1,3 +1,3 @@
 UXF works with any Windows based Unity project, that means it is not currently compatible with Android/iOS, or other platforms like the Oculus Quest. There are no restrictions beyond the Windows requirement, it works with Oculus Rift, HTC Vive, or any headset compatible with Unity on Windows. It also works without any headset at all (e.g. keyboard/mouse based tasks).
 
-It was been tested with Unity v2017.4 and up. 
+It has been tested with Unity version 2017.4 and up. 
