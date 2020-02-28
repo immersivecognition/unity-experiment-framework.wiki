@@ -13,7 +13,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[DontDestroyOnLoad]
 public class PersistentRigAccess : MonoBehaviour
 {
 
