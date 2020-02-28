@@ -2,7 +2,7 @@ Ideas for getting the most out of UXF
 
 ## Backup your datafiles
 
-You can hook a method into the Event in the FileIOManager component of UXF Rig that copies files to a secondary location.
+You can hook a method into the `On Write File` Event in the FileIOManager component of UXF Rig that copies files to a secondary location.
 
 ## Singleton access
 
