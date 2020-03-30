@@ -19,6 +19,7 @@
 
 ## Skybox
 - [https://wwwtyro.github.io/space-3d/](https://wwwtyro.github.io/space-3d/) (Note see here to save: [https://github.com/wwwtyro/space-3d/issues/4](https://github.com/wwwtyro/space-3d/issues/4))
+- [https://hdrihaven.com/hdris/](https://hdrihaven.com/hdris/)
 
 ## Sound
 - [https://gamesounds.xyz/](https://gamesounds.xyz/)
