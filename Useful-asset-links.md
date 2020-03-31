@@ -22,7 +22,7 @@
 - [https://hdrihaven.com/hdris/](https://hdrihaven.com/hdris/)
 
 ## Textures
-- [https://texturehaven.com/](https://texturehaven.com/)
+- [Texture raven](https://texturehaven.com/)
 
 ## Sound
 - [https://gamesounds.xyz/](https://gamesounds.xyz/)
