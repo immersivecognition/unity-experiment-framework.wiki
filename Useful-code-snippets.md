@@ -7,3 +7,7 @@
 * Adjust height of a GameObject, and/or re-center your VR CameraRig with a keyboard press. [Link to Gist](https://gist.github.com/jackbrookes/a56d39a66d10d131cf13a3559480e94d)
 
 *Feel free to submit your own by editing this document*
+
+## Others:
+
+https://github.com/michidk/Unity-Script-Collection
