@@ -8,6 +8,6 @@
 
 *Feel free to submit your own by editing this document*
 
-## Others:
+## Others
 
 https://github.com/michidk/Unity-Script-Collection
