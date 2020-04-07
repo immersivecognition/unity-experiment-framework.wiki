@@ -1,5 +1,6 @@
 ## General
 - Asset store (built into Unity)
+- [Unity Standard Assets](https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-for-unity-2017-3-32351)
 - http://opengameart.org/
 
 ## 3D Models:
