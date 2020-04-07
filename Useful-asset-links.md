@@ -13,7 +13,7 @@
 ## 3D Modelling packages
 - Blender
 - Google Blocks
-- ProBuilder (built into Unity editor)
+- [ProBuilder](https://blogs.unity3d.com/2018/02/15/probuilder-joins-unity-offering-integrated-in-editor-advanced-level-design/) (built into Unity editor with package)
 
 ## Icons
 - Free icons - also useful for some textures [https://flaticons.net/](https://flaticons.net/)
