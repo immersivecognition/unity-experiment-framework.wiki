@@ -61,7 +61,7 @@ You may want to write a custom file to the session folder on each trial. You cou
             // array or list of strings you want to write to file
             string[] exampleOutputData = new string[]{ "line1", "line2" };
 
-            string fname = string.Format("reference_trajectory_T{0:000}.csv", trial.number);
+            string fname = string.Format("custom_output_T{0:000}.csv", trial.number);
             string outputLocation = Path.Combine(trial.session.FullPath, fname);
 
             // store in results, easier to access later
