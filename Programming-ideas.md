@@ -49,3 +49,28 @@ You can record audio on each trial using Unity's microphone class and then [conv
             File.WriteAllBytes(outputLocation, data);
         });
 ```
+
+
+## Custom file writing
+
+You may want to write a custom file to the session folder on each trial. You could do this with a method like this, which can be added as an event on trial end:
+
+```csharp
+        public void SaveData(UXF.Trial trial)
+        {
+            // array or list of strings you want to write to file
+            string[] exampleOutputData = new string[]{ "line1", "line2" };
+
+            string fname = string.Format("reference_trajectory_T{0:000}.csv", trial.number);
+            string outputLocation = Path.Combine(trial.session.FullPath, fname);
+
+            // store in results, easier to access later
+            trial.result["custom_output_filename"] = fname;
+
+            var fileIO = trial.session.GetComponent<UXF.FileIOManager>();
+            fileIO.ManageInWorker(() =>
+            {
+                File.WriteAllLines(outputLocation, exampleOutputData);
+            });
+         }
+```
