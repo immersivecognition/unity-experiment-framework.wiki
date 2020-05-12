@@ -19,6 +19,7 @@
 * 📦 [Asset links](https://github.com/immersivecognition/unity-experiment-framework/wiki/Useful-asset-links)
 * 👨‍🏫 [Unity tutorial links](https://github.com/immersivecognition/unity-experiment-framework/wiki/Unity-tutorial-links)
 * 📑 [Useful code snippets](https://github.com/immersivecognition/unity-experiment-framework/wiki/Useful-code-snippets)
+* 🏠 [Remote data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Remote-data-collection)
 * 💡 [Programming ideas](https://github.com/immersivecognition/unity-experiment-framework/wiki/Programming-ideas)
 * 🧮 [Example R processing](https://github.com/immersivecognition/unity-experiment-framework/wiki/Example-R-script-for-processing-UXF-data)
 
