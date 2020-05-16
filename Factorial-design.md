@@ -24,14 +24,14 @@ public class SessionGenerator : MonoBehaviour
     public void GenerateExperiment(Session session)
     {
         // define the two factors as C# arrays
-        int[] distances = new int[]{ 1, 2 };
-        int[] rewards = new int[]{ 100, 200, 300 };
+        int[] distances = new int[]{ 1, 2 }; // <-- or access from (e.g.) session.settings.GetIntList(...)
+        int[] rewards = new int[]{ 100, 200, 300 }; // <-- or access from (e.g.) session.settings.GetIntList(...)
         
         // create empty block - we will add trials one by one
         Block block1 = session.CreateBlock();
 
         // generate trials for each combination
-        int numRepeats = 5;
+        int numRepeats = 5; // <-- or access from (e.g.) session.settings.GetInt(...)
         foreach (int distance in distances) // each distance level
         {
             foreach (int reward in rewards) // each reward level
