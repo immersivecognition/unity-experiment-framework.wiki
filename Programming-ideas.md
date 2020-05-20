@@ -53,7 +53,7 @@ You can record audio on each trial using Unity's microphone class and then [conv
 
 ## Custom file writing
 
-You may want to write a custom file to the session folder on each trial. You could do this with a method like this, which can be added as an event on trial end:
+You may want to write a custom file to the session folder on each trial, but still taking advantage of UXF's multithreading & session system. You could do this with a method like this, which can be added as an event on trial end:
 
 ```csharp
 using System.IO;
