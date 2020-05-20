@@ -49,6 +49,7 @@ posture_trials <- list.files(
   map_dfr(read_csv)
   
 # thats all our behavioural data!
+# we can do any further processing or analysis on the `posture_trials` dataframe 
 
 # now if we want any movement data for each trial,
 # we can do this by reading each filename given in the `*_movement_filename` column.
