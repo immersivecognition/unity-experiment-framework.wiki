@@ -13,8 +13,8 @@ public class SessionGenerator : MonoBehaviour
     // assign this as the first element in the "On Session Begin" event in the Session component inspector
     public void GenerateExperiment(Session session)
     {
-        // create block of five trials
-        Block block1 = session.CreateBlock(5);       
+        // create block of 20 trials
+        Block block1 = session.CreateBlock(20);       
     }
 }
 
