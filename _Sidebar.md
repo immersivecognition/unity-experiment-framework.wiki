@@ -8,6 +8,7 @@
     * 📊 [Datapoints in the UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Datapoints-in-the-UI)
 * 📋 [Session generation](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session-generation)
     * ➕ [Factorial design](https://github.com/immersivecognition/unity-experiment-framework/wiki/Factorial-design)
+    * 💨 [Add trials during session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Add-trials-during-session)
 * 📈 [Data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection)
 * 🔧 [Settings system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Settings-system)
 * 💃🏽 [Tracker system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Tracker-system)
