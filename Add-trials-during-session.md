@@ -45,7 +45,7 @@ public class ExtraTrialCreator : MonoBehaviour
             Trial newTrial = trial.block.CreateTrial();
             newTrial.settings.SetValue("example", 1234);
 
-            // we could also directly start the newly created trial
+            // we could also directly start the newly created trial. this will skip past all the trials we had left to go.
             newTrial.Begin();
         }
         else
