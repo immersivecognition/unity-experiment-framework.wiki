@@ -1,4 +1,4 @@
-## 🧠 [Main topics](https://github.com/immersivecognition/unity-experiment-framework/wiki)
+## 🧠 [Core topics](https://github.com/immersivecognition/unity-experiment-framework/wiki)
 * 🌄 [Background](https://github.com/immersivecognition/unity-experiment-framework/wiki/Background)
 * ⚙️ [Compatibility](https://github.com/immersivecognition/unity-experiment-framework/wiki/Compatibility)
 * 💭 [Concepts](https://github.com/immersivecognition/unity-experiment-framework/wiki/Concepts)
