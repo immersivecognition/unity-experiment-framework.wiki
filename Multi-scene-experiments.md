@@ -1,1 +1,4 @@
 TODO
+
+* Singleton
+* Adhoc trackers
