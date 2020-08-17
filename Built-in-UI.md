@@ -34,8 +34,15 @@ After pressing the Start button on the UI, the participant's information will be
 
 ## Participant details entry
 
-Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the `participantDatapoints` field in the `[UXF_UI]` `ExperimentStartupController` component.
+Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the `participantDatapoints` field in the `[UXF_UI]` `ExperimentStartupController`, as seen below:
 
+<p align="center">
+  [[/images/ui/datapoints-component.png|UXF Datapoints component]]
+</p>
+
+<p align="center">
+  [[/images/ui/custom-datapoints.png|UXF Custom Datapoints location]]
+</p>
 
 ## Session number selector
 
@@ -48,15 +55,17 @@ When the researcher presses the start button, the UI system collects all the inf
 
 # Info bar
 
-*Needs screenshot*
+<p align="center">
+  [[/images/ui/infobar.png|UXF Infobar]]
+</p>
 
 The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disabled if you want to remove this feature.
 
 # Notes panel
 
-*Needs screenshot*
+<p align="center">
+  [[/images/ui/notes.png|UXF Notes UI]]
+</p>
+
 
 Allows researchers to add notes to a session, which will be stored in a `notes.json` file in the Session folder. It also features a checkbox to conveniently mark a session as "bad" such that it can be excluded from later analysis. It can be accessed by clicking the button on the Info bar or (by default) the F1 key.
-
-
-
