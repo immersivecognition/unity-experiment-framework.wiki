@@ -10,6 +10,8 @@ The UI consists of several features.
 
 The UXF startup panel allows researchers to setup the session prior to starting it. UXF can be used without a UI, if you want to initialise the session manually.
 
+The UI allows the experimenter to select the experiment profile (.json file), set save data location, collect simple demographic data about the participants, and view information whilst the task is running.
+
 <p align="center">
   [[/images/ui/experimenter-ui.png|UXF Built-in Experimenter UI]]
 </p>
