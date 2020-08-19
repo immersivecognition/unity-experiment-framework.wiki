@@ -88,4 +88,32 @@ More info on the headers in the [Session](https://github.com/jackbrookes/unity-e
 
 # DIY data collection
 
-See `WriteDictToSessionFolder` in [Session methods](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#methods).
+In general this is not recommended, 99% of the time the data you need to output should be stored in the `trial.result` object, or captured with a tracker component.
+
+* You can use the `WriteDictToSessionFolder` method of your [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#methods).
+* With a reference to the [FileIOManager](https://github.com/immersivecognition/unity-experiment-framework/wiki/FileIOManager#methods) component, you can several tasks and ensure they are performed in a separate thread. An example:
+
+```csharp
+using System.IO; // needed for some write methods
+
+...
+
+// reference to the fileiomanager attached to [UXF_Rig]
+public UXF.FileIOManager fioManager;
+
+// this could be triggered after a trial has ended, for example
+public void WriteSomeCustomData(UXF.Trial trial)
+{
+    string someText = "this is an example of some custom data you may want to write, e.g. a text file"; 
+    string filePath = Path.Combine(trial.session.FullPath, "custom_data.txt");
+
+    // we pass an "Action" (defined with the syntax () => { DoStuff(); }) 
+    // passing here unsures it is written in a separate thread, and will not stall the task.
+    fioManager.manageInWorker(() => {
+        File.WriteAllText(filePath, someText); 
+    })
+    
+}
+
+
+```
