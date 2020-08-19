@@ -111,7 +111,7 @@ public void WriteSomeCustomData(UXF.Trial trial)
     // passing here unsures it is written in a separate thread, and will not stall the task.
     fioManager.manageInWorker(() => {
         File.WriteAllText(filePath, someText); 
-    })
+    });
     
 }
 
