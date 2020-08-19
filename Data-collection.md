@@ -2,7 +2,7 @@ UXF handles data collection for you. It can collect data at several levels:
 
 * Participant list, and simple demographic data such as age, gender (feature of the [UI](https://github.com/jackbrookes/unity-experiment-framework/wiki/Built-in-UI)).
 * Behavioural data, i.e. a single observation of several dependent variables on each trial.
-* Time-series data, i.e. the value of one or more parameters over time within each trial (such as the x, y position of a user's cursor). This is performed with the [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) system.
+* Time-series data, i.e. the value of one or more parameters over time within each trial (such as the x, y position of a user's hand or cursor). This is performed with the [Tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) system.
 * Event logging, i.e. recording a message at a given time. This is performed by the [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system).
 * DIY data output: If you want to, you can easily use UXF to write any type of data as a `.json` or `.csv` file at any time.
 
