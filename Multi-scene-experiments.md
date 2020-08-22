@@ -33,6 +33,7 @@ public class MyExample: MonoBehaviour
 }
 ```
 
+Accessing with the new "Singleton" method:
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
