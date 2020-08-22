@@ -3,6 +3,7 @@
 * ⚙️ [Compatibility](https://github.com/immersivecognition/unity-experiment-framework/wiki/Compatibility)
 * 💭 [Concepts](https://github.com/immersivecognition/unity-experiment-framework/wiki/Concepts)
 * 🛠️ [Get started](https://github.com/immersivecognition/unity-experiment-framework/wiki/Get-started)
+* 📖 [Examples](https://github.com/immersivecognition/unity-experiment-framework/wiki/Examples)
 * ⚠️ [Common issues](https://github.com/immersivecognition/unity-experiment-framework/wiki/Common-issues)
 * 🖥️ [Built-in UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Built-in-UI)
     * 📊 [Datapoints in the UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Datapoints-in-the-UI)
