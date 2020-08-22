@@ -6,7 +6,7 @@ If you are brand new to Unity - UXF won't make much sense. Try completing at lea
 
 0. Read over this Wiki and the [paper](https://doi.org/10.3758/s13428-019-01242-0) to understand UXF
 
-1. Import the latest ```UXF.unitypackage``` [release](https://github.com/immersivecognition/unity-experiment-framework/releases/latest) to your existing Unity project.
+1. Import the latest ```UXF.unitypackage``` [release](https://github.com/immersivecognition/unity-experiment-framework/releases/latest) to your existing Unity project by dragging the file into your Unity project.
 
 2. The UXF Setup Wizard will launch (or via the top menu: UXF > UXF Wizard) - Use it to fix .NET compatibility issues. 
 
