@@ -1,6 +1,6 @@
 More complex experiments will use more than one scene, switching to different environments. It can be tricky to maintain the experiment logic in these cases. There is an example experiment as of the Auguest 2020 release of UXF which demonstrates how you might do this. There are several features that make creating multi-scene experiments easier:
 
-![New Options](behaviour_options.PNG)
+![New Options](behaviour_options.png)
 
 ## Singleton access
 
