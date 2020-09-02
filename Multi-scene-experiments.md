@@ -8,7 +8,7 @@ More complex experiments will use more than one scene, switching to different en
 
 As of the August 2020 release, you can optionally access the UXF Session as a "singleton", a common but controversial program architecture. It is enabled by default, with a new "Set As Main Instance" option in the UXF Session component. This will make that session be accessible anywhere with `UXF.Session.instance`, meaning you do not need a reference to the UXF Session when you need to start the trial, add results, change settings, etc. When used in combination with another option "Don't Destroy On Load New Scene", this means that when you load into a new scene, perhaps for a special type of trial, the UXF Session will not be destroyed, and your scripts will be able to find it. Example script:
 
-Access UXF session with public reference:
+Access UXF session with public reference (old behaviour):
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
@@ -35,7 +35,7 @@ public class MyExample: MonoBehaviour
 }
 ```
 
-Accessing with the new "Singleton" method:
+Same, but accessing with the new "Singleton" method:
 ```csharp
 using System.Collections;
 using System.Collections.Generic;
