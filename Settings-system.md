@@ -47,7 +47,16 @@ settings.SetValue("example", 100);
 
 If you have issues you can check validity of your JSON files with an [online validator tool](https://jsonlint.com).
 
-# Settings from .json files (legacy)
+# Cascading requests
+
+The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session.
+
+<p align="center">
+  [[/images/diagrams/settings_system_drawio.png|UXF Settings system]]
+</p>
+
+<hr></hr>
+## Settings from .json files (legacy)
 
 Previous versions of UXF (before March 2019) required the use of the below syntax for accessing settings. Now the above method is recommended.
 
@@ -68,10 +77,3 @@ Note: Add `using System;` to the top of your script to gain access to the `Conve
 |`{"example": 123}`|`int`|`float`|`Convert.ToSingle(settings["example"])`|
 |`{"example": 3.14}`|`float`|`float`|`Convert.ToSingle(settings["example"])`|
 
-## Cascading requests
-
-The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session.
-
-<p align="center">
-  [[/images/diagrams/settings_system_drawio.png|UXF Settings system]]
-</p>
