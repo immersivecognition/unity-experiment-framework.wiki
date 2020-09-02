@@ -56,6 +56,7 @@ The setting system is set up such that, if a settings is unavailable, the reques
 </p>
 
 <hr>
+
 ## Settings from .json files (legacy)
 
 Previous versions of UXF (before March 2019) required the use of the below syntax for accessing settings. Now the above method is recommended.
