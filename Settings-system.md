@@ -49,7 +49,7 @@ If you have issues you can check validity of your JSON files with an [online val
 
 # Cascading requests
 
-The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session.
+The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session. This means you can easily apply, for example, a setting to a whole block but have specific trials within that block that have a different value for that setting.
 
 <p align="center">
   [[/images/diagrams/settings_system_drawio.png|UXF Settings system]]
