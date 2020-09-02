@@ -71,10 +71,14 @@ If you want to track different objects (using the [Tracking system](https://gith
 if (trialType == "hand")
 {    
     tracker.transform.parent = GameObject.Find("Hand").transform;
+    tracker.transform.localPosition = Vector3.zero;
+    tracker.transform.localRotation = Quaternion.identity;
 }
 else if (trialType == "tool")
 {    
     tracker.transform.parent = GameObject.Find("Tool").transform;
+    tracker.transform.localPosition = Vector3.zero;
+    tracker.transform.localRotation = Quaternion.identity;
 }
 ```
 
