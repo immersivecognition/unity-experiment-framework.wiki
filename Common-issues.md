@@ -2,7 +2,7 @@
 
 If you find a bug or something you think is not supposed to happen please check the [Issues](https://github.com/immersivecognition/unity-experiment-framework/issues) page for info, if it isn't listed, create a new issue!
 
-### NoSuchTrialException - There is no trial zero
+### NoSuchTrialException - There is no next trial
 
 This error usually occurs when you try to run the first trial before generating your blocks and trials. Make sure you have written a method which generates your blocks and trials, and then add it to the `On Session Start` event. It is important to note the items listed in these events run in order, so it is important to make sure that you are not trying to run a trial before they have been generated. You can reorder the items by dragging. See [this issue](https://github.com/immersivecognition/unity-experiment-framework/issues/34) for more info
 
