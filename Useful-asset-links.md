@@ -22,7 +22,7 @@ Below are links to locations where you may be able to find assets for your exper
 - Free icons - also useful for some textures [https://flaticons.net/](https://flaticons.net/)
 
 ## Skybox
-- [https://wwwtyro.github.io/space-3d/](https://wwwtyro.github.io/space-3d/) (Note see here to save: [https://github.com/wwwtyro/space-3d/issues/4](https://github.com/wwwtyro/space-3d/issues/4))
+- [https://wwwtyro.github.io/space-3d/](https://wwwtyro.github.io/space-3d/)
 - [https://hdrihaven.com/hdris/](https://hdrihaven.com/hdris/)
 
 ## Textures
