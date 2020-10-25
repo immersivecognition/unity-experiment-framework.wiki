@@ -9,8 +9,7 @@ The dependencies of UXF have been altered to allow the code to run on other plat
 
 <p align="center">
   [[/images/ui-2-0/uxf-webgl.png|UXF 2.0 WebGL]]
-
-  UXF experiment running in a web browser
+_UXF experiment running in a web browser_
 </p>
 
 [Video on twitter](https://twitter.com/jackbrookes/status/1315362225276825600) of Corsi experiment in browser.
@@ -20,8 +19,7 @@ Before this update, UXF saves all data to files on your PC. You could get these 
 
 <p align="center">
   [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
-
-  Custom inspector for UXF 2.0 Data Handlers
+_Custom inspector for UXF 2.0 Data Handlers_
 </p>
 
 
@@ -33,8 +31,7 @@ Now the UI is much easier to configure for different purposes. Perhaps you want 
 
 <p align="center">
   [[/images/ui-2-0/uxf-ui.png|UXF 2.0 UI]]
-
-  UXF 2.0 UI
+_UXF 2.0 UI_
 </p>
 
 ## Examples
@@ -45,13 +42,12 @@ The new UXF has several features to hold your hand as you build your experiment.
 
 <p align="center">
   [[/images/ui-2-0/uxf-session-inspector.gif|UXF 2.0 Session Inspector]]
-  Custom inspector for UXF 2.0 Session
+_Custom inspector for UXF 2.0 Session_
 </p>
 
 <p align="center">
   [[/images/ui-2-0/uxf-ui-inspector.gif|UXF 2.0 UI Controller]]
-
-  Custom inspector for UXF 2.0 UI Controller
+_Custom inspector for UXF 2.0 UI Controller_
 </p>
 
 You can download the pre-release package [here](https://github.com/immersivecognition/unity-experiment-framework/releases/tag/2.0-pre), but there may be lots of issues. It supports Unity 2018 LTS and above. Some features are not yet available (notes, info bar). 
