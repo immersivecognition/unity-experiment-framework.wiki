@@ -9,8 +9,8 @@ The dependencies of UXF have been altered to allow the code to run on other plat
 
 <p align="center">
   [[/images/ui-2-0/uxf-webgl.png|UXF 2.0 WebGL]]
-_UXF experiment running in a web browser_
 </p>
+<p align="center">UXF experiment running in a web browser</p>
 
 [Video on twitter](https://twitter.com/jackbrookes/status/1315362225276825600) of Corsi experiment in browser.
 
@@ -19,8 +19,8 @@ Before this update, UXF saves all data to files on your PC. You could get these 
 
 <p align="center">
   [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
-_Custom inspector for UXF 2.0 Data Handlers_
 </p>
+<p align="center">Custom inspector for UXF 2.0 Data Handlers</p>
 
 
 ## Web AWS DynamoDB data handler
@@ -31,8 +31,8 @@ Now the UI is much easier to configure for different purposes. Perhaps you want 
 
 <p align="center">
   [[/images/ui-2-0/uxf-ui.png|UXF 2.0 UI]]
-_UXF 2.0 UI_
 </p>
+<p align="center">UXF 2.0 UI</p>
 
 ## Examples
 The examples have been updated with flashier graphics, and a new example of the Corsi Block Span Task is included.
@@ -42,14 +42,14 @@ The new UXF has several features to hold your hand as you build your experiment.
 
 <p align="center">
   [[/images/ui-2-0/uxf-session-inspector.gif|UXF 2.0 Session Inspector]]
-_Custom inspector for UXF 2.0 Session_
 </p>
+
+<p align="center">Custom inspector for UXF 2.0 Session</p>
 
 <p align="center">
   [[/images/ui-2-0/uxf-ui-inspector.gif|UXF 2.0 UI Controller]]
-_Custom inspector for UXF 2.0 UI Controller_
 </p>
-
+<p align="center">Custom inspector for UXF 2.0 UI Controller</p>
 You can download the pre-release package [here](https://github.com/immersivecognition/unity-experiment-framework/releases/tag/2.0-pre), but there may be lots of issues. It supports Unity 2018 LTS and above. Some features are not yet available (notes, info bar). 
 
 The Wiki needs to be updated to reflect the changes made in this update. 
