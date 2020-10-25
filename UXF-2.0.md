@@ -9,6 +9,7 @@ The dependencies of UXF have been altered to allow the code to run on other plat
 
 <p align="center">
   [[/images/ui-2-0/uxf-webgl.png|UXF 2.0 WebGL]]
+
   UXF experiment running in a web browser
 </p>
 
@@ -19,6 +20,7 @@ Before this update, UXF saves all data to files on your PC. You could get these 
 
 <p align="center">
   [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
+
   Custom inspector for UXF 2.0 Data Handlers
 </p>
 
@@ -31,6 +33,7 @@ Now the UI is much easier to configure for different purposes. Perhaps you want 
 
 <p align="center">
   [[/images/ui-2-0/uxf-ui.png|UXF 2.0 UI]]
+
   UXF 2.0 UI
 </p>
 
@@ -47,6 +50,7 @@ The new UXF has several features to hold your hand as you build your experiment.
 
 <p align="center">
   [[/images/ui-2-0/uxf-ui-inspector.gif|UXF 2.0 UI Controller]]
+
   Custom inspector for UXF 2.0 UI Controller
 </p>
 
