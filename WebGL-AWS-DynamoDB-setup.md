@@ -1,0 +1,71 @@
+UXF 2.0 uses the data handler system, which means data can be handled in any number of ways, not just written to a file on your PC. One of these data handlers allows uploading data to an AWS DynamoDB database. This is only supported on the WebGL build target because it uses the AWS Javascript SDK. 
+
+## Outline
+
+The Web AWS DynamoDB data handler can be enabled in the DataHandler tab of the Session component.
+
+<p align="center">
+  [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
+</p>
+
+It works like the other data handlers - it automatically handles your data at points when it needs to be written. For example, at the end of the session, UXF takes your trial results, and in this case it will automatically upload them to the DynamoDB. No coding change is needed. UXF automatically creates the tables you need, and constructs the requests on your behalf. You can still manually access the database, too.
+
+## Getting your credentials
+
+First we need to set up our credentials, so that your application can securely write (and perhaps read) from the database. You'll need to use 3 AWS services.
+
+* DynamoDB, the database where data will be stored.
+* IAM (Identity and Access Management), which allows you to create permissions to allow reading/writing to the database.
+* Cognito, which allows you to create identites (groups of users or applications) with specific IAM permissions. 
+
+Using this method means you do not grant your application unchecked access to all of your AWS services. 
+
+Lets set up the services. We need to set them up all under one region. Use the one closest to you. You can select the region with the dropdown in the top right (I chose `eu-west-2`).
+
+Steps:
+
+* In the AWS console, go to the Cognito service.
+    1. Click manage Identity Pools.
+    2. This may take you to automatically create an identity pool. If not, click **Create new identity pool**.
+    3. Enter a memorable name for the pool, e.g. `UXF Participants`
+    4. Enable access to unauthenticated identities - this allows uploading of data without users having to sign up.
+    5. Press create pool.
+    6. Expand the **View details** foldout, and note the Role Name of the unathenticated identity. Is is probably similar to: `Cognito_UXFParticipantsUnauth_Role`.
+    7. Press **Allow**.
+    8. The sample code in the "Get AWS Credentials" box here shows the credentials we will need later.
+    9. Copy the Identity Pool ID, without quotes. It will look like this: `eu-west-2:2b0947a6-762c-4484-924f-e7cb7a7bc285`.
+    10. You can get back to this page by selecting the identity you created in Cognito.
+* In the AWS console, go to Identity and Access Management (IAM).
+    1. Go to **Policies** and **Create Policy**.
+    2. In the visual editor, select **DynamoDB** as the service.
+    3. We now need to select the Actions for the policy.
+        - Under **Write**, select `BatchWriteItem`, `CreateTable`, & `PutItem`.
+        - Optionally, under **Read**, select `GetItem`. Leave this blank if you do not need to read from the database. You can also edit this policy later.
+   4. Under **Resources**, select All resources. (You could also set up conditional access to tables that start with the string UXF for extra security).
+   5. Press **Review Policy**, enter a name e.g. `UXF_DynamoDB_Access`, press create policy.
+   6. Now, go to **Roles**, and **Create Role**. 
+   7. Select Web identity as the trusted entity and Amazon Cognito as the identity provider.
+   8. Enter the Identity Pool ID of the Cognito Identity you created earlier, e.g. `eu-west-2:2b0947a6-762c-4484-924f-e7cb7a7bc285`.
+   9. Here we search for and select the Policy (`UXF_DynamoDB_Access`) we created earlier. 
+   10. Press **Next**, and **Next** again (no tags needed). Enter a name e.g. `UXF_DynamoDB_Role`.
+   11. Press **Create Role**.
+* Go back to the Cognito service.
+   1. Find the identity pool you created (`UXF Participants`), and press **Edit identity pool** in the top right.
+   2. In the Unauthenticated role, select the role we created previously `UXF_DynamoDB_Role`.
+   3. Save the changes.
+
+## Putting the credentials into your project
+
+We need to now enter the credentials into our UXF project. 
+
+1. Go to your UXF prefab, under the session component, click Data Handlers. Untick the File Saver component. Enable (tick) the Web AWS DynamoDB data hander. Press configure.
+2. Here you need to create a new credentials asset. Press the small create button, and save it in your Assets folder with some name e.g. `MyCredentials`.
+3. It should now allow you to enter the two items needed: The region code, and the Identity Pool. The identity pool is the one you set up in Cognito - and you can find it again by clicking the identity in AWS Cognito. The region code is just the part before the `:`, but this should be entered separately.
+
+## Testing it out
+
+1. Make sure your platform is WebGL in Build Settings. It will ask you to download the WebGL module if you haven't already.
+2. You need to make sure the UXF WebGL template is selected under Player Settings, or it will not work. 
+3. Test your experiment with Build and run! Unfortunately the Web AWS DynamoDB Data Handler cannot communicate with the database whilst running in the Unity Editor, because it relies on the AWS JavaScript SDK. You can still test in the Unity Editor and run it normally, but data will not be uploaded. You could enable `File Saver` for testing in the editor.
+
+
