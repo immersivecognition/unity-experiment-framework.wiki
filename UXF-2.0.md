@@ -50,6 +50,7 @@ The new UXF has several features to hold your hand as you build your experiment.
   [[/images/ui-2-0/uxf-ui-inspector.gif|UXF 2.0 UI Controller]]
 </p>
 <p align="center">Custom inspector for UXF 2.0 UI Controller</p>
+
 You can download the pre-release package [here](https://github.com/immersivecognition/unity-experiment-framework/releases/tag/2.0-pre), but there may be lots of issues. It supports Unity 2018 LTS and above. Some features are not yet available (notes, info bar). 
 
 The Wiki needs to be updated to reflect the changes made in this update. 
