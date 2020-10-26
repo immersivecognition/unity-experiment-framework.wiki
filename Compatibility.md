@@ -8,6 +8,8 @@ UXF should be fully compatible with all major build targets, including PC, Oculu
 
 It is possible to implement your own data handler to handle data how you wish. There are plans to create a data handler which will work on Oculus Quest & Mobile platforms. 
 
+For best support use [Unity Long Term Support releases](https://unity3d.com/unity/qa/lts-releases) (LTS). UXF supports Unity versions 2018 LTS and up.
+
 ## UXF 1.X (Legacy)
 
 UXF works with any Windows based Unity project, that means it is not currently compatible with Android/iOS, or other platforms like the Oculus Quest (unless via Oculus Link). There are no restrictions beyond the Windows requirement, it works with Oculus Rift, HTC Vive, Oculus Quest (via Oculus Link) or any headset compatible with Unity on Windows. It also works without any headset at all (e.g. keyboard/mouse based tasks).
