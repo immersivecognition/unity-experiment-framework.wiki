@@ -97,5 +97,5 @@ webAWSDynamoDB.GetUXFDataFromDB(experimentName, dataType, ppid, sessionNum, data
 
 Get an item in the database that has not been stored by UXF. The method happens asynchronously and so calls callback when it has finished. This method will automatically construct the request for you.
 ```cs
-webAWSDynamoDB.GetCustomDataFromDB(tableName, primaryKeyName, primaryKeyValue, callback, optionalSortKeyName = "", optionalSortKeyValue);
+webAWSDynamoDB.GetCustomDataFromDB(tableName, primaryKeyName, primaryKeyValue, callback, optionalSortKeyName = "", optionalSortKeyValue = null);
 ```
