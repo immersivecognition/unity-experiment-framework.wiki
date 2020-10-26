@@ -68,4 +68,34 @@ We need to now enter the credentials into our UXF project.
 2. You need to make sure the UXF WebGL template is selected under Player Settings, or it will not work. 
 3. Test your experiment with Build and run! Unfortunately the Web AWS DynamoDB Data Handler cannot communicate with the database whilst running in the Unity Editor, because it relies on the AWS JavaScript SDK. You can still test in the Unity Editor and run it normally, but data will not be uploaded. You could enable `File Saver` for testing in the editor.
 
+## Manual DynamoDB access
 
+You can reference the `WebAWSDynamoDB` component and use the following methods:
+
+The `PutCustomDataInDB` takes an item in the form of `Dictionary<string, object>`. Example: `new Dictionary<string, object>{ { "col_name", 12345 } };`.
+
+Put an item in the database.
+```cs
+PutCustomDataInDB(tableName, item)
+```
+
+The following two methods call a callback function when it has retrieved the data. So you need to create a method that takes `Dictionary<string, object>` as argument, e.g.:
+
+```cs
+void HandleMyData(Dictionary<string, object> item)
+{
+    // do something with your item
+    Debug.Log(item["my_column"]);
+    Debug.Log(item["my_other_column"]);
+}
+```
+
+Get an item in the database that has been stored by UXF. The method happens asynchronously and so calls `callback` when it has finished. This method will automatically construct the table name and request for you.
+```cs
+webAWSDynamoDB.GetUXFDataFromDB(experimentName, dataType, ppid, sessionNum, dataName, callback, optionalTrialNumber = 0)
+```
+
+Get an item in the database that has not been stored by UXF. The method happens asynchronously and so calls callback when it has finished. This method will automatically construct the request for you.
+```cs
+webAWSDynamoDB.GetCustomDataFromDB(tableName, primaryKeyName, primaryKeyValue, callback, optionalSortKeyName = "", optionalSortKeyValue);
+```
