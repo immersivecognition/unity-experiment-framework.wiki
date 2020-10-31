@@ -6,7 +6,6 @@
 * 🛠️ [Get started](https://github.com/immersivecognition/unity-experiment-framework/wiki/Get-started)
 * 📖 [Examples](https://github.com/immersivecognition/unity-experiment-framework/wiki/Examples)
 * 🖥️ [Built-in UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Built-in-UI)
-    * 📊 [Datapoints in the UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Datapoints-in-the-UI)
 * 📋 [Session generation](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session-generation)
     * ➕ [Factorial design](https://github.com/immersivecognition/unity-experiment-framework/wiki/Factorial-design)
     * 💨 [Add trials during session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Add-trials-during-session)
