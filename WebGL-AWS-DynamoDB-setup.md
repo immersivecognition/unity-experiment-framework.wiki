@@ -83,7 +83,7 @@ var myItem = new Dictionary<string, object>{ { "col_name", 12345 }, { "other_col
 
 Put the item in the database.
 ```cs
-PutCustomDataInDB(tableName, myItem)
+webAWSDynamoDB.PutCustomDataInDB(tableName, myItem)
 ```
 
 ### Getting items from the database
