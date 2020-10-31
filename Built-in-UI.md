@@ -1,14 +1,11 @@
 The `[UXF_Rig]` prefab contains all the functionality of UXF, including the included user interface.
 
-The UI consists of several features.
-
-* Startup panel
-* Info bar
-* Notes panel
+The UI consists of several features, including a series of inputs allowing collection of demographic data, as well as space for presenting instructions.
+The UXF UI can be configured, including disabling it completely.
 
 # Startup panel
 
-The UXF startup panel allows researchers to setup the session prior to starting it. UXF can be used without a UI, if you want to initialise the session manually.
+The UXF startup panel can be usef by researchers or participants. 
 
 The UI allows the experimenter to select the experiment profile (.json file), set save data location, collect simple demographic data about the participants, and view information whilst the task is running.
 
@@ -16,7 +13,7 @@ The UI allows the experimenter to select the experiment profile (.json file), se
   [[/images/ui/experimenter-ui.png|UXF Built-in Experimenter UI]]
 </p>
 
-The UI itself is a child GameObject of `[UXF_Rig]` and components of the UI can be customised in the attached `ExperimentStartupController` component.
+The UI itself is handled in a GameObject called `[UXF_UI]`, a child GameObject of `[UXF_Rig]` and components of the UI can be customised by editing the options in the `UIController` component.
 
 ## Settings selector
 
@@ -24,19 +21,15 @@ The settings selector system allows researchers to configure one or more set of 
 
 The UI searches for files in the [StreamingAssets](https://docs.unity3d.com/Manual/StreamingAssets.html) folder in your Unity project or project or build. The files that match a custom string pattern (`*.json` by default), populate the dropdown menu at the top of the UI. The researcher can then use the dropdown menu to select the file they wish to use. The files must contain valid json, this will then be deserialized into a [`Settings`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings) object. These settings files can be added, removed or modified without changing any code, which speeds up iteration time. 
 
+The Settings selector is not compatible with Web based builds at this time.
+
 After pressing the Start button on the UI, the settings will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component, accessible in code via (e.g.) `session.settings.GetInt("key")`. See the [settings system page](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) for more information. 
 
-## Participant selector
 
-The UI uses a concept of a "participant list", which is a `.csv` file that stores basic information about participants. This system allows researchers to optionally pre-prepare all participant information beforehand. The UI buttons allow researchers to either select an existing participant list, or create an empty one. From there, the researcher will have the option to select a new participant, or one that already exists in the list. The participant information is then entered, and any changes made will be saved in the participant list.
-
-The data points that the UI collects can be customised. For example, you can collect age, gender, or any other value such as the assigned group in your experiment. This is done via the `ExperimentStartupController` component inspector. The participant ID is always collected as it is used in the file output.
-
-After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantDetails["key"]`.
 
 ## Participant details entry
 
-Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the `participantDatapoints` field in the `[UXF_UI]` `ExperimentStartupController`, as seen below:
+Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the Datapoints tab in `UIController`.
 
 <p align="center">
   [[/images/ui/datapoints-component.png|UXF Datapoints component]]
@@ -55,15 +48,19 @@ Allows assigning a number to the session. This is useful if the same participant
 When the researcher presses the start button, the UI system collects all the information and uses it to initialise the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session).
 
 
-# Info bar
 
-<p align="center">
-  [[/images/ui/infobar.png|UXF Infobar]]
-</p>
+# UXF 1.X (Legacy)
 
-The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disabled if you want to remove this feature.
+## Participant selector
 
-# Notes panel
+The UI uses a concept of a "participant list", which is a `.csv` file that stores basic information about participants. This system allows researchers to optionally pre-prepare all participant information beforehand. The UI buttons allow researchers to either select an existing participant list, or create an empty one. From there, the researcher will have the option to select a new participant, or one that already exists in the list. The participant information is then entered, and any changes made will be saved in the participant list.
+
+The data points that the UI collects can be customised. For example, you can collect age, gender, or any other value such as the assigned group in your experiment. This is done via the `ExperimentStartupController` component inspector. The participant ID is always collected as it is used in the file output.
+
+After pressing the Start button on the UI, the participant's information will be stored in the [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session) component as a `Dictionary<string, object>`, accessible in code via `session.participantDetails["key"]`.
+
+
+## Notes panel
 
 <p align="center">
   [[/images/ui/notes.png|UXF Notes UI]]
@@ -71,3 +68,13 @@ The Info Bar provides access to the notes panel as well as real-time information
 
 
 Allows researchers to add notes to a session, which will be stored in a `notes.json` file in the Session folder. It also features a checkbox to conveniently mark a session as "bad" such that it can be excluded from later analysis. It can be accessed by clicking the button on the Info bar or (by default) the F1 key.
+
+
+## Info bar
+
+<p align="center">
+  [[/images/ui/infobar.png|UXF Infobar]]
+</p>
+
+The Info Bar provides access to the notes panel as well as real-time information of the trial status, trial number, etc. This gameobject can be safely disabled if you want to remove this feature.
+
