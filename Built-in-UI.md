@@ -29,15 +29,13 @@ After pressing the Start button on the UI, the settings will be stored in the [`
 
 ## Participant details entry
 
-Simple data can be collected about the participant, such as age, gender, etc. Data entered here will be available in the `session.participantDetails` dictionary. Custom entries can be added from the Datapoints tab in `UIController`.
+Often we want a series of datapoints to be collected about a participant - such as their age, gender, or even things that could affect the task such as the preferred hand of the participant.
 
-<p align="center">
-  [[/images/ui/datapoints-component.png|UXF Datapoints component]]
-</p>
+We can easily add these to the UI in UXF. Just add more entries to the Participant Data Points field in the Experiment Startup Controller component attached to `[UXF_UI]`. See the video below for a demo.
 
-<p align="center">
-  [[/images/ui/custom-datapoints.png|UXF Custom Datapoints location]]
-</p>
+<a href="https://github.com/immersivecognition/unity-experiment-framework/wiki/videos/participant-data-points-customisation.mp4">![Video of participant-data-points-customisation](https://github.com/immersivecognition/unity-experiment-framework/wiki/videos/participant-data-points-customisation.png)</a>
+
+Data entered here will be available in the `session.participantDetails` dictionary. E.g. `int age = (int)session.participantDetails["age"];`.
 
 ## Session number selector
 
