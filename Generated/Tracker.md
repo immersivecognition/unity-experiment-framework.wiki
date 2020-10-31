@@ -4,9 +4,9 @@
 ### Fields
 `objectName`: Name of the object used in saving
 `measurementDescriptor`: Description of the type of measurement this tracker will perform.
-`customHeader`: Custom column headers for tracked objects
+`customHeader`: Custom column headers for tracked objects. Time is added automatically
 ### Properties
-`filenameHeader`: The header used when saving the filename string within our behavioural data.
+`dataName`: A name used when saving the data from this tracker.
 `header`: The header that will go at the top of the output file associated with this tracker
 ### Methods
 `UXF.Tracker.RecordRow()`
@@ -37,15 +37,8 @@
 > 
 > *None*
 
-`UXF.Tracker.GetDataCopy()`
-> Returns a copy of the data collected by this tracker.
-> 
-> **Parameters**
-> 
-> *None*
-
 `UXF.Tracker.GetCurrentValues()`
-> Acquire values for this frame and store them in an array.
+> Acquire values for this frame and store them in an UXFDataRow. Must return values for ALL columns.
 > 
 > **Parameters**
 > 

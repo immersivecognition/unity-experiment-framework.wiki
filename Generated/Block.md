@@ -3,11 +3,11 @@
 ---
 ### Fields
 `trials`: List of trials associated with this block
-`settings`: Block settings. These will be overridden by trial settings if set.
 ### Properties
 `firstTrial`: Return the first trial in this block
 `lastTrial`: Return the last trial in this block
 `number`: Returns the block number of this block, based on its position in the session.
+`settings`: Block settings. These will be overridden by trial settings if set.
 `session`: The session associated with this block
 ### Methods
 `UXF.Block.UXF.Block(System.UInt32, UXF.Session)`

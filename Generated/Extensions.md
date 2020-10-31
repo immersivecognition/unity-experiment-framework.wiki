@@ -40,6 +40,13 @@
 > * `list`: List to shuffle
 > 
 
+`UXF.Extensions.Swap``1(System.Collections.Generic.IList<``0>, int, int)`
+> Swaps the order of the elements at indeces `indexA` and `indexB` within `list`
+> 
+> **Parameters**
+> 
+> *None*
+
 `UXF.Extensions.CombinePaths(string, string[])`
 > Combine many path parts into a single path.
 > 
