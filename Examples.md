@@ -18,4 +18,4 @@ You can integrate UXF into your project without using UXF's UI. You might want t
 
 ## Full tutorial
 
-There is a full VR experiment tutorial available [here](http://immersivecognition.com/uxf-tutorial/).
+There is a full VR experiment tutorial available [here](http://immersivecognition.com/uxf-tutorial/). It is slightly out of data, if there are problems, please [create an issue](https://github.com/immersivecognition/unity-experiment-framework/issues).
