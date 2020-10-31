@@ -5,7 +5,6 @@
 * 💭 [Concepts](https://github.com/immersivecognition/unity-experiment-framework/wiki/Concepts)
 * 🛠️ [Get started](https://github.com/immersivecognition/unity-experiment-framework/wiki/Get-started)
 * 📖 [Examples](https://github.com/immersivecognition/unity-experiment-framework/wiki/Examples)
-* ⚠️ [Common issues](https://github.com/immersivecognition/unity-experiment-framework/wiki/Common-issues)
 * 🖥️ [Built-in UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Built-in-UI)
     * 📊 [Datapoints in the UI](https://github.com/immersivecognition/unity-experiment-framework/wiki/Datapoints-in-the-UI)
 * 📋 [Session generation](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session-generation)
@@ -18,6 +17,7 @@
 * 🔧 [Settings system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Settings-system)
 * 💃🏽 [Tracker system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Tracker-system)
 * 📜 [Logging system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Logging-system)
+* ⚠️ [Common issues](https://github.com/immersivecognition/unity-experiment-framework/wiki/Common-issues)
 
 ### ❓ More help
 
