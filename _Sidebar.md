@@ -41,8 +41,8 @@
 * [SessionLogger](https://github.com/immersivecognition/unity-experiment-framework/wiki/SessionLogger)
 * [SessionDebugger](https://github.com/immersivecognition/unity-experiment-framework/wiki/SessionDebugger)
 * [EventSystemFallback](https://github.com/immersivecognition/unity-experiment-framework/wiki/EventSystemFallback)
-* [UXFDataRow](https://github.com/immersivecognition/unity-experiment-framework/wiki/UXFDataRow)
 * [UXFDataTable](https://github.com/immersivecognition/unity-experiment-framework/wiki/UXFDataTable)
+* [UXFDataRow](https://github.com/immersivecognition/unity-experiment-framework/wiki/UXFDataRow)
 * [FileSaver](https://github.com/immersivecognition/unity-experiment-framework/wiki/FileSaver)
 * [WebAWSDynamoDB](https://github.com/immersivecognition/unity-experiment-framework/wiki/WebAWSDynamoDB)
 
