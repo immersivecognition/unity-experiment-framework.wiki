@@ -5,7 +5,7 @@
 UXF has been constantly updated with many features since first release, but now we are preparing an update larger in scale compared to the others. This update would introduce breaking changes, and so if you update your project you may encounter problems. The update will bring several features, and so warrants the 2.0 tag.
 
 ## Compatibility with more build targets
-The dependencies of UXF have been altered to allow the code to run on other platforms. This includes WebGL (experiments in the web browser), WebXR (VR experiments in a VR web browser on any VR headset), Oculus Quest (native APK), Android and iOS (in theory), as well as your traditional PC based experiments, including with a VR headset.
+The dependencies of UXF have been altered to allow the code to run on other platforms. This includes WebGL (experiments in the web browser), WebXR (VR experiments in a VR web browser on any VR headset), Oculus Quest (native APK), Android and iOS (in theory), as well as your traditional PC based experiments, including with a VR headset. 
 
 <p align="center">
   [[/images/ui-2-0/uxf-webgl.png|UXF 2.0 WebGL]]
@@ -15,7 +15,7 @@ The dependencies of UXF have been altered to allow the code to run on other plat
 [Video on twitter](https://twitter.com/jackbrookes/status/1315362225276825600) of Corsi experiment in browser.
 
 ## Rework of the data output system
-Before this update, UXF saves all data to files on your PC. You could get these files to be uploaded elsewhere, but this would not be supported on platforms where file saving is not an option (e.g on the web). Now, a generic Data Handler system allows you to configure where your data goes. Of course, one of those options allows the data to be stored in files in the traditional manner. However, this system allows this to be replaced with (or used in conjunction with) any other data output system, which are represented by "Data Handler" classes. Users can create these Data Handler classes to output their data to some custom location (e.g web server). The new system also makes it really easy to write your own custom data files, where you require output in a format that differs from the ones UXF creates. The data files you tell UXF to handle will automatically be handled by the data handler system, so benefit from the new flexible data output system.
+Before this update, UXF saves all data to files on your PC. You could get these files to be uploaded elsewhere, but this would not be supported on platforms where file saving is not an option (e.g on the web). Now, a generic Data Handler system allows you to configure where your data goes. Of course, one of those options allows the data to be stored in files in the traditional manner. However, this system allows this to be replaced with (or used in conjunction with) any other data output system, which are represented by "Data Handler" classes. Users can create these Data Handler classes to output their data to some custom location (e.g web server). The new system also makes it really easy to write your own custom data files, where you require output in a format that differs from the ones UXF creates. The data files you tell UXF to handle will automatically be handled by the data handler system, so benefit from the new flexible data output system. The data handler system creates mixed compatibility across platforms and data output systems. See the [compatibility article](https://github.com/immersivecognition/unity-experiment-framework/wiki/Compatibility).
 
 <p align="center">
   [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
@@ -51,6 +51,6 @@ The new UXF has several features to hold your hand as you build your experiment.
 </p>
 <p align="center">Custom inspector for UXF 2.0 UI Controller</p>
 
-You can download the pre-release package [here](https://github.com/immersivecognition/unity-experiment-framework/releases/tag/2.0-pre), but there may be lots of issues. It supports Unity 2018 LTS and above. Some features are not yet available (notes, info bar). 
+You can download the pre-release package [here](https://github.com/immersivecognition/unity-experiment-framework/releases/tag/2.0-pre-2), but there may be lots of issues. It supports Unity 2018 LTS and above. Some features are not yet available (notes, info bar). 
 
 The Wiki needs to be updated to reflect the changes made in this update. 

@@ -67,10 +67,13 @@ We need to now enter the credentials into our UXF project.
 1. Make sure your platform is WebGL in Build Settings. It will ask you to download the WebGL module if you haven't already.
 2. You need to make sure the UXF WebGL template is selected under Player Settings, or it will not work. 
 3. Test your experiment with Build and run! Unfortunately the Web AWS DynamoDB Data Handler cannot communicate with the database whilst running in the Unity Editor, because it relies on the AWS JavaScript SDK. You can still test in the Unity Editor and run it normally, but data will not be uploaded. You could enable `File Saver` for testing in the editor.
+4. Before building, you may need to change some UI settings, since some UI features are not supported in WebGL (e.g. settings json files)
 
 ## Manual DynamoDB access
 
 You can reference the `WebAWSDynamoDB` component and use the following methods:
+
+### Put data into the database
 
 The `PutCustomDataInDB` takes an item in the form of `Dictionary<string, object>`. Example:
 
@@ -78,12 +81,14 @@ The `PutCustomDataInDB` takes an item in the form of `Dictionary<string, object>
 var myItem = new Dictionary<string, object>{ { "col_name", 12345 }, { "other_col_name", "hello" } };
 ```
 
-Put an item in the database.
+Put the item in the database.
 ```cs
-PutCustomDataInDB(tableName, item)
+webAWSDynamoDB.PutCustomDataInDB(tableName, myItem)
 ```
 
-The following two methods call a callback function when it has retrieved the data. So you need to create a method that takes `Dictionary<string, object>` as argument, e.g.:
+### Getting items from the database
+
+The two methods `GetUXFDataFromDB` and `GetCustomDataFromDB` call a callback function when retrieving the data. So you need to create a method that takes `Dictionary<string, object>` as argument, e.g.:
 
 ```cs
 void HandleMyData(Dictionary<string, object> item)
