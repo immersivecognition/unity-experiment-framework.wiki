@@ -67,6 +67,7 @@ We need to now enter the credentials into our UXF project.
 1. Make sure your platform is WebGL in Build Settings. It will ask you to download the WebGL module if you haven't already.
 2. You need to make sure the UXF WebGL template is selected under Player Settings, or it will not work. 
 3. Test your experiment with Build and run! Unfortunately the Web AWS DynamoDB Data Handler cannot communicate with the database whilst running in the Unity Editor, because it relies on the AWS JavaScript SDK. You can still test in the Unity Editor and run it normally, but data will not be uploaded. You could enable `File Saver` for testing in the editor.
+4. Before building, you may need to change some UI settings, since some UI features are not supported in WebGL (e.g. settings json files)
 
 ## Manual DynamoDB access
 
