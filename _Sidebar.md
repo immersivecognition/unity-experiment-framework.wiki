@@ -1,5 +1,5 @@
 ## 🧠 [Core topics](https://github.com/immersivecognition/unity-experiment-framework/wiki)
-* 🆕 [UXF 2.0](https://github.com/immersivecognition/unity-experiment-framework/wiki/UXF-2.0)
+* ✨ [UXF 2.0](https://github.com/immersivecognition/unity-experiment-framework/wiki/UXF-2.0)
 * 🌄 [Background](https://github.com/immersivecognition/unity-experiment-framework/wiki/Background)
 * ⚙️ [Compatibility](https://github.com/immersivecognition/unity-experiment-framework/wiki/Compatibility)
 * 💭 [Concepts](https://github.com/immersivecognition/unity-experiment-framework/wiki/Concepts)
