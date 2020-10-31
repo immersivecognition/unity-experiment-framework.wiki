@@ -73,18 +73,22 @@ We need to now enter the credentials into our UXF project.
 
 You can reference the `WebAWSDynamoDB` component and use the following methods:
 
+### Put data into the database
+
 The `PutCustomDataInDB` takes an item in the form of `Dictionary<string, object>`. Example:
 
 ```cs
 var myItem = new Dictionary<string, object>{ { "col_name", 12345 }, { "other_col_name", "hello" } };
 ```
 
-Put an item in the database.
+Put the item in the database.
 ```cs
-PutCustomDataInDB(tableName, item)
+PutCustomDataInDB(tableName, myItem)
 ```
 
-The following two methods call a callback function when it has retrieved the data. So you need to create a method that takes `Dictionary<string, object>` as argument, e.g.:
+### Getting items from the database
+
+The two methods `GetUXFDataFromDB` and `GetCustomDataFromDB` call a callback function when retrieving the data. So you need to create a method that takes `Dictionary<string, object>` as argument, e.g.:
 
 ```cs
 void HandleMyData(Dictionary<string, object> item)
