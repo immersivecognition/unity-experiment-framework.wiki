@@ -12,7 +12,7 @@ If you are brand new to Unity - UXF won't make much sense. Try completing at lea
 
 3. Open an example scene.
 
-4. Press play, and use the UI to create a new participant list in an appropriate directory.
+4. Press play, and use the UI to enter any details.
 
 5. Press start to begin the session.
 
