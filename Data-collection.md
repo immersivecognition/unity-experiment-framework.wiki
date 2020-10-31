@@ -59,9 +59,9 @@ These include a set of standard, non-customisable variables:
 
 The [Settings system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) allows researchers to pre-define parameters at the Session, Block or Trial level. These can be thought of as our independent variables. The settings to log is a list of settings that you wish to be recorded on each trial and added to the trial results output, specified using the `Session` component's inspector.
 
-### Custom headers
+### Results (dependent variables)
 
-We can also record any variable from the task, for example a user's response to a stimulus. These can be thought of as the dependent variables, or our "results". We do this by first adding the name of the parameter we wish to measure in the `Session` component's inspector. Then, we can assign the value to the `results` dictionary on any given trial. For example:
+We can also record any variable from the task, for example a user's response to a stimulus. These can be thought of as the dependent variables, or our "results". Then, we can assign the value to the `results` dictionary on any given trial. For example:
 
 ```csharp
 
@@ -74,20 +74,20 @@ public class Example : MonoBehaviour
     public void UserResponse(int selection)
     {
         // in this example, a user has selected a number, and we want to record it.
-        session.currentTrial.results["selected_number"] = selection;
+        session.CurrentTrial.results["selected_number"] = selection;
 
-        // in our trial_results.csv output, the selected_number column will now be filled in with the selection for each trial.
+        // in our trial_results output, the selected_number column will now be filled in with the selection for each trial.
 
         // we can assign results either before or after we end the trial.
-        session.currentTrial.End();
+        session.CurrentTrial.End();
     }
 
 }
 ```
 
-### Tracking headers
+### Trackers
 
-The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The file nameof this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame (in Unity's Update() loop). With the `File Saver` data handler, tracker data are logged to a `.csv` on each trial. The file name of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier. 
 
 More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
 
