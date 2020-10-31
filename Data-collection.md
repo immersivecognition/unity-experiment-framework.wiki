@@ -95,7 +95,7 @@ More info on the headers in the [Session](https://github.com/jackbrookes/unity-e
 
 In general this is not necessary, most of the time the data you need to output should be stored in the `trial.result` object, or captured with a tracker component. However, in some cases you may need to save data associated with a session or a trial. You can use the the `Save*` methods for your [Session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session#methods) or [Trial](https://github.com/immersivecognition/unity-experiment-framework/wiki/Trial#methods). These methods automatically handle the data, and store it in an appropriate location. In the case of trial-level data, using `trial.Save*` methods, a reference to the output data location will also be saved in the `trial_results` data output.
 
-For example:
+For example, storing the text `abcdefg` to a file called `my_text` for the current trial:
 
 ```cs
 session.CurrentTrial.SaveText("abcdefg", "my_text");
