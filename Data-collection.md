@@ -5,6 +5,13 @@ UXF handles data collection for you. It can collect data at several levels:
 * Event logging, i.e. recording a message at a given time. This is performed by the [Logging system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Logging-system).
 * DIY data output: If you want to, you can easily use UXF to store data on a per-trial or per-session basis.
 
+## Data Handlers
+
+
+<p align="center">
+  [[/images/diagrams/datahandler-abstraction.png|DataHandler abstraction]]
+</p>
+
 ## Typical session output
 
 If we are using the built-in UI, we will use that to select or create a participant list. Then, any data we collect will be stored in the same folder as this participant list. Running a session with UXF will result in an output like this (assuming three trials with a tracked object called `object`)
