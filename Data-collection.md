@@ -7,9 +7,23 @@ UXF handles data collection for you. It can collect data at several levels:
 
 ## Data Handlers
 
+As of UXF 2.0, data output is performed in a "modular" fashion. This means, data are handled by one or more "Data Handlers". You can select which data handlers are appropriate for your project, or even create your own for some specific means of data output.
+
+UXF currently comes with three Data Handlers:
+
+* **File Saver**: This data handler saves data to files locally on your device, as a mix of CSV, JSON, or TXT files, depending on the data. This is compatible only with PC based studies. The files are automatically named for you and optionally sorted into folders.
+* **Download/Copy Data Handler**: This data handler displays a user interface element at the end of the session, which allows users to download their data, or copy the data text directly. This is useful for classroom data collection, and is compatible with web-based studies. Students have access to their own data and so provides a low-tech means of them analysing their own data.
+* **Web AWS DynamoDB Data Handler**: This Data Handler will upload the session's data to an AWS DynamoDB database, if configured correctly. This is only compatible with Web-based studies, but allows for fully remote data collection.
+* **Custom Data Handler**: You could make your own Data Handler which uploads data to a different cloud service, streams over LabStreamingLayer, or anything! You need to extend the Data Handler class, see one of the other Data Handler scripts as a base. Then just attach it as a sibling to the other data handlers, and reference it in your UXF Session inspector.
 
 <p align="center">
   [[/images/diagrams/datahandler-abstraction.png|DataHandler abstraction]]
+</p>
+
+To select or configure the data handlers, go to the Data Handling tab in the UXF Session component.
+
+<p align="center">
+  [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
 </p>
 
 ## Typical session output
@@ -59,9 +73,9 @@ These include a set of standard, non-customisable variables:
 
 The [Settings system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Settings-system) allows researchers to pre-define parameters at the Session, Block or Trial level. These can be thought of as our independent variables. The settings to log is a list of settings that you wish to be recorded on each trial and added to the trial results output, specified using the `Session` component's inspector.
 
-### Custom headers
+### Results (dependent variables)
 
-We can also record any variable from the task, for example a user's response to a stimulus. These can be thought of as the dependent variables, or our "results". We do this by first adding the name of the parameter we wish to measure in the `Session` component's inspector. Then, we can assign the value to the `results` dictionary on any given trial. For example:
+We can also record any variable from the task, for example a user's response to a stimulus. These can be thought of as the dependent variables, or our "results". Then, we can assign the value to the `results` dictionary on any given trial. For example:
 
 ```csharp
 
@@ -74,28 +88,28 @@ public class Example : MonoBehaviour
     public void UserResponse(int selection)
     {
         // in this example, a user has selected a number, and we want to record it.
-        session.currentTrial.results["selected_number"] = selection;
+        session.CurrentTrial.results["selected_number"] = selection;
 
-        // in our trial_results.csv output, the selected_number column will now be filled in with the selection for each trial.
+        // in our trial_results output, the selected_number column will now be filled in with the selection for each trial.
 
         // we can assign results either before or after we end the trial.
-        session.currentTrial.End();
+        session.CurrentTrial.End();
     }
 
 }
 ```
 
-### Tracking headers
+### Trackers
 
-The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame an logged to a `.csv` per trial. The file nameof this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame (in Unity's Update() loop). With the `File Saver` data handler, tracker data are logged to a `.csv` on each trial. The file name of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier. 
 
 More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
 
 ## DIY data collection
 
-In general this is not necessary, most of the time the data you need to output should be stored in the `trial.result` object, or captured with a tracker component. You can use the the `Save*` methods for your [Session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session#methods) or [Trial](https://github.com/immersivecognition/unity-experiment-framework/wiki/Trial#methods).
+In general this is not necessary, most of the time the data you need to output should be stored in the `trial.result` object, or captured with a tracker component. However, in some cases you may need to save data associated with a session or a trial. You can use the the `Save*` methods for your [Session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session#methods) or [Trial](https://github.com/immersivecognition/unity-experiment-framework/wiki/Trial#methods). These methods automatically handle the data, and store it in an appropriate location. In the case of trial-level data, using `trial.Save*` methods, a reference to the output data location will also be saved in the `trial_results` data output.
 
-For example:
+For example, storing the text `abcdefg` to a file called `my_text` for the current trial:
 
 ```cs
 session.CurrentTrial.SaveText("abcdefg", "my_text");
