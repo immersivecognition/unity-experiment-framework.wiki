@@ -7,9 +7,23 @@ UXF handles data collection for you. It can collect data at several levels:
 
 ## Data Handlers
 
+As of UXF 2.0, data output is performed in a "modular" fashion. This means, data are handled by one or more "Data Handlers". You can select which data handlers are appropriate for your project, or even create your own for some specific means of data output.
+
+UXF currently comes with three Data Handlers:
+
+* **File Saver**: This data handler saves data to files locally on your device, as a mix of CSV, JSON, or TXT files, depending on the data. This is compatible only with PC based studies. The files are automatically named for you and optionally sorted into folders.
+* **Download/Copy Data Handler**: This data handler displays a user interface element at the end of the session, which allows users to download their data, or copy the data text directly. This is useful for classroom data collection, and is compatible with web-based studies. Students have access to their own data and so provides a low-tech means of them analysing their own data.
+* **Web AWS DynamoDB Data Handler**: This Data Handler will upload the session's data to an AWS DynamoDB database, if configured correctly. This is only compatible with Web-based studies, but allows for fully remote data collection.
+* **Custom Data Handler**: You could make your own Data Handler which uploads data to a different cloud service, streams over LabStreamingLayer, or anything! You need to extend the Data Handler class, see one of the other Data Handler scripts as a base. Then just attach it as a sibling to the other data handlers, and reference it in your UXF Session inspector.
 
 <p align="center">
   [[/images/diagrams/datahandler-abstraction.png|DataHandler abstraction]]
+</p>
+
+To select or configure the data handlers, go to the Data Handling tab in the UXF Session component.
+
+<p align="center">
+  [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
 </p>
 
 ## Typical session output
