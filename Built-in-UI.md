@@ -10,10 +10,14 @@ The UXF startup panel can be usef by researchers or participants.
 The UI allows the experimenter to select the experiment profile (.json file), set save data location, collect simple demographic data about the participants, and view information whilst the task is running.
 
 <p align="center">
-  [[/images/ui/experimenter-ui.png|UXF Built-in Experimenter UI]]
+  [[/images/ui-2-0/uxf-ui.png|UXF Built-in UI]]
 </p>
 
 The UI itself is handled in a GameObject called `[UXF_UI]`, a child GameObject of `[UXF_Rig]` and components of the UI can be customised by editing the options in the `UIController` component.
+
+<p align="center">
+  [[/images/ui-2-0/uxf-ui-inspector.gif|UXF 2.0 UI Controller]]
+</p>
 
 ## Settings selector
 
@@ -27,15 +31,23 @@ After pressing the Start button on the UI, the settings will be stored in the [`
 
 
 
-## Participant details entry
+## Participant details entry (Datapoints)
 
 Often we want a series of datapoints to be collected about a participant - such as their age, gender, or even things that could affect the task such as the preferred hand of the participant.
 
-We can easily add these to the UI in UXF. Just add more entries to the Participant Data Points field in the Experiment Startup Controller component attached to `[UXF_UI]`. See the video below for a demo.
+We can easily add these to the UI in UXF. Just add more entries to the Participant Data Points field in the Experiment Startup Controller component attached to `[UXF_UI]`. See the GIF below for a demo.
 
-<a href="https://github.com/immersivecognition/unity-experiment-framework/wiki/videos/participant-data-points-customisation.mp4">![Video of participant-data-points-customisation](https://github.com/immersivecognition/unity-experiment-framework/wiki/videos/participant-data-points-customisation.png)</a>
 
-Data entered here will be available in the `session.participantDetails` dictionary. E.g. `int age = (int)session.participantDetails["age"];`.
+<p align="center">
+  [[/images/ui-2-0/participant-details-datapoints.gif|UXF 2.0 Participant Details Datapoints]]
+</p>
+
+Data entered here will be available in the `session.participantDetails` dictionary, using their internal name. E.g:
+
+```cs
+int age = (int)session.participantDetails["age"];
+string gender = (string)session.participantDetails["gender"];
+```
 
 ## Session number selector
 
