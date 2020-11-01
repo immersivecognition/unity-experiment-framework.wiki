@@ -10,7 +10,7 @@ The UXF startup panel can be usef by researchers or participants.
 The UI allows the experimenter to select the experiment profile (.json file), set save data location, collect simple demographic data about the participants, and view information whilst the task is running.
 
 <p align="center">
-  [[/images/ui/experimenter-ui.png|UXF Built-in Experimenter UI]]
+  [[/images/ui-2-0/uxf-ui.png|UXF Built-in UI]]
 </p>
 
 The UI itself is handled in a GameObject called `[UXF_UI]`, a child GameObject of `[UXF_Rig]` and components of the UI can be customised by editing the options in the `UIController` component.
