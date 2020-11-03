@@ -19,6 +19,8 @@ The UI itself is handled in a GameObject called `[UXF_UI]`, a child GameObject o
   [[/images/ui-2-0/uxf-ui-inspector.gif|UXF 2.0 UI Controller]]
 </p>
 
+Before UXF 2.0 there was a Participant List system, which has been removed, as it was largely redundant.
+
 ## Settings selector
 
 The settings selector system allows researchers to configure one or more set of parameters for use in the session. This could be things like the number of trials, some instructions text, the appearance of some stimuli, or any piece of information that your code can use to run the experiment. 
