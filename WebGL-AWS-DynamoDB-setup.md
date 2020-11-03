@@ -83,10 +83,35 @@ var myItem = new Dictionary<string, object>{ { "col_name", 12345 }, { "other_col
 
 Put the item in the database.
 ```cs
-webAWSDynamoDB.PutCustomDataInDB(tableName, myItem)
+webAWSDynamoDB.PutCustomDataInDB(tableName, myItem);
 ```
 
 ### Getting items from the database
+
+Get an item in the database that has been stored by UXF. The method happens asynchronously and so calls `callback` when it has finished. This method will automatically construct the table name and request for you.
+```cs
+webAWSDynamoDB.GetUXFDataFromDB(
+    experimentName,
+    dataType, 
+    ppid, 
+    sessionNum, 
+    dataName, 
+    callback, 
+    optionalTrialNumber = 0
+);
+```
+
+Get an item in the database that has not been stored by UXF. The method happens asynchronously and so calls callback when it has finished. This method will automatically construct the request for you.
+```cs
+webAWSDynamoDB.GetCustomDataFromDB(
+    tableName, 
+    primaryKeyName, 
+    primaryKeyValue, 
+    callback, 
+    optionalSortKeyName = "", 
+    optionalSortKeyValue = null
+);
+```
 
 The two methods `GetUXFDataFromDB` and `GetCustomDataFromDB` call a callback function when retrieving the data. So you need to create a method that takes `Dictionary<string, object>` as argument, e.g.:
 
@@ -99,12 +124,16 @@ void HandleMyData(Dictionary<string, object> item)
 }
 ```
 
-Get an item in the database that has been stored by UXF. The method happens asynchronously and so calls `callback` when it has finished. This method will automatically construct the table name and request for you.
-```cs
-webAWSDynamoDB.GetUXFDataFromDB(experimentName, dataType, ppid, sessionNum, dataName, callback, optionalTrialNumber = 0)
-```
+Example usage, getting row 10 from a `TrialResults` data output, using `GetUXFDataFromDB`:
 
-Get an item in the database that has not been stored by UXF. The method happens asynchronously and so calls callback when it has finished. This method will automatically construct the request for you.
 ```cs
-webAWSDynamoDB.GetCustomDataFromDB(tableName, primaryKeyName, primaryKeyValue, callback, optionalSortKeyName = "", optionalSortKeyValue = null);
+webAWSDynamoDB.GetUXFDataFromDB(
+    "my_experiment",
+    UXF.UXFDataType.TrialResults, 
+    "participant_id_12345", 
+    1, 
+    "trial_results", 
+    HandleMyData, 
+    optionalTrialNumber = 10
+);
 ```
