@@ -11,7 +11,7 @@
     * 💨 [Add trials during session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Add-trials-during-session)
 * ⏰ [Events](https://github.com/immersivecognition/unity-experiment-framework/wiki/Events)
 * 📈 [Data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection)
-* 🌐 [WebGL build setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/WebGL-build-setup)
+* 🌐 [Remote Data Collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Remote-Data-Collection)
 * 🗄️ [WebGL DynamoDB setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/WebGL-AWS-DynamoDB-setup)
 * 🔧 [Settings system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Settings-system)
 * 💃🏽 [Tracker system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Tracker-system)
