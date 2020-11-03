@@ -78,7 +78,7 @@ You can reference the `WebAWSDynamoDB` component and use the following methods:
 The `PutCustomDataInDB` takes an item in the form of `Dictionary<string, object>`. Example:
 
 ```cs
-var myItem = new Dictionary<string, object>{
+var myItem = new Dictionary<string, object>() {
     { "col_name", 12345 },
     { "other_col_name", "hello" }
 };
