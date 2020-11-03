@@ -1,4 +1,14 @@
-UXF currently only supports Windows PC builds, so web browser, Android iOS, Mac OS, Oculus Quest builds will not work. This is due to the way data is stored locally on the file system. However, you can still build your Unity UXF application into an EXE and distribute this, downloadable as a zip, for your participants to run remotely. To access your data, you would need to set up a server that the participants' data files can be uploaded to. 
+## Requirements
+
+* WebGL build target
+* AWS setup
+* Extras
+* Recommendations
+
+
+## UXF 1.X (Legacy)
+
+UXF 1.X only supports Windows PC builds, so web browser, Android iOS, Mac OS, Oculus Quest builds will not work. This is due to the way data is stored locally on the file system. However, you can still build your Unity UXF application into an EXE and distribute this, downloadable as a zip, for your participants to run remotely. To access your data, you would need to set up a server that the participants' data files can be uploaded to. 
 
 I developed 2 packages to aid in this, specifically using Amazon Web Services technology:
 
