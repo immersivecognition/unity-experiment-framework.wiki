@@ -62,10 +62,11 @@ We need to now enter the credentials into our UXF project.
 2. Here you need to create a new credentials asset. Press the small create button, and save it in your Assets folder with some name e.g. `MyCredentials`.
 3. It should now allow you to enter the two items needed: The region code, and the Identity Pool. The identity pool is the one you set up in Cognito - and you can find it again by clicking the identity in AWS Cognito. The region code is just the part before the `:`, but this should be entered separately.
 
-
 ## Costs
 
-AWS & DynamoDB have a free tier which should cover smaller experiments. Make sure to regularly visit your DynamoDB console and delete any unused tables. You can also reduce costs by adjusting the capacity of your tables by going to the Capacity tab in your tables. You may find the On-Demand mode is more cost efficent. You can use [this tool](https://dynobase.dev/dynamodb-pricing-calculator/) to estimate costs.
+AWS & DynamoDB have a free tier which should cover smaller experiments. Make sure to regularly visit your DynamoDB console and delete any unused tables. Tables created by UXF are automatically set to **On-Demand mode** which AWS recommends for unpredictable workloads. Unless you are running a very large testing operation the On-Demand mode looks far more cost efficent. You can use [this tool](https://dynobase.dev/dynamodb-pricing-calculator/) to estimate costs. But if you collect data for <100 participants, with a normal amount of data per session (trial results, perhaps some movement data) you should only see a cost of a few dollars. It is up to you to manage the costs of your database.
+
+When you have finished your data collection, you can download the tables as CSVs, delete the tables, and also delete the Cognito Identity Pool you created, which will stop any further data coming in.
 
 ## Testing it out
 
