@@ -24,7 +24,7 @@ Lets set up the services. We need to set them up all under one region. Use the o
 
 Steps:
 
-* In the AWS console, go to the Cognito service.
+1. In the AWS console, go to the Cognito service.
     1. Click manage Identity Pools.
     2. This may take you to automatically create an identity pool. If not, click **Create new identity pool**.
     3. Enter a memorable name for the pool, e.g. `UXF Participants`
@@ -35,7 +35,7 @@ Steps:
     8. The sample code in the "Get AWS Credentials" box here shows the credentials we will need later.
     9. Copy the Identity Pool ID, without quotes. It will look like this: `eu-west-2:2b0947a6-762c-4484-924f-e7cb7a7bc285`.
     10. You can get back to this page by selecting the identity you created in Cognito.
-* In the AWS console, go to Identity and Access Management (IAM).
+2. In the AWS console, go to Identity and Access Management (IAM).
     1. Go to **Policies** and **Create Policy**.
     2. In the visual editor, select **DynamoDB** as the service.
     3. We now need to select the Actions for the policy.
@@ -49,7 +49,7 @@ Steps:
    9. Here we search for and select the Policy (`UXF_DynamoDB_Access`) we created earlier. 
    10. Press **Next**, and **Next** again (no tags needed). Enter a name e.g. `UXF_DynamoDB_Role`.
    11. Press **Create Role**.
-* Go back to the Cognito service.
+3. Go back to the Cognito service.
    1. Find the identity pool you created (`UXF Participants`), and press **Edit identity pool** in the top right.
    2. In the Unauthenticated role, select the role we created previously `UXF_DynamoDB_Role`.
    3. Save the changes.
