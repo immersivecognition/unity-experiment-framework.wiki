@@ -65,7 +65,7 @@ We need to now enter the credentials into our UXF project.
 
 ## Costs
 
-AWS & DynamoDB have a free tier which should cover smaller experiments. Make sure to regularly visit your DynamoDB console and delete any unused tables.
+AWS & DynamoDB have a free tier which should cover smaller experiments. Make sure to regularly visit your DynamoDB console and delete any unused tables. You can also reduce costs by adjusting the capacity of your tables by going to the Capacity tab in your tables. You may find the On-Demand mode is more cost efficent. You can use [this tool](https://dynobase.dev/dynamodb-pricing-calculator/) to estimate costs.
 
 ## Testing it out
 
