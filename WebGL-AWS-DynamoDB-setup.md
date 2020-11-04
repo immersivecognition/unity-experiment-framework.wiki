@@ -62,12 +62,21 @@ We need to now enter the credentials into our UXF project.
 2. Here you need to create a new credentials asset. Press the small create button, and save it in your Assets folder with some name e.g. `MyCredentials`.
 3. It should now allow you to enter the two items needed: The region code, and the Identity Pool. The identity pool is the one you set up in Cognito - and you can find it again by clicking the identity in AWS Cognito. The region code is just the part before the `:`, but this should be entered separately.
 
+
+## Costs
+
+AWS & DynamoDB have a free tier which should cover smaller experiments. Make sure to regularly visit your DynamoDB console and delete any unused tables.
+
 ## Testing it out
 
 1. Make sure your platform is WebGL in Build Settings. It will ask you to download the WebGL module if you haven't already.
 2. You need to make sure the UXF WebGL template is selected under Player Settings, or it will not work. 
 3. Test your experiment with Build and run! Unfortunately the Web AWS DynamoDB Data Handler cannot communicate with the database whilst running in the Unity Editor, because it relies on the AWS JavaScript SDK. You can still test in the Unity Editor and run it normally, but data will not be uploaded. You could enable `File Saver` for testing in the editor.
 4. Before building, you may need to change some UI settings, since some UI features are not supported in WebGL (e.g. settings json files)
+
+## Downloading data
+
+Head to DynamoDB on the AWS console, click tables, and find the table you want to download data from. Oress actions, and export to CSV.
 
 ## Manual DynamoDB access
 
