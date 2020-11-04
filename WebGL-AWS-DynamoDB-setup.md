@@ -76,7 +76,7 @@ AWS & DynamoDB have a free tier which should cover smaller experiments. Make sur
 
 ## Downloading data
 
-Head to DynamoDB on the AWS console, click tables, and find the table you want to download data from. Oress actions, and export to CSV.
+Head to DynamoDB on the AWS console, click tables, and find the table you want to download data from. Press actions, and export to CSV.
 
 ## Manual DynamoDB access
 
