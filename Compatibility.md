@@ -6,7 +6,7 @@ UXF should be fully compatible with all major build targets, including PC, Oculu
   [[/images/diagrams/datahandler-compatibility.png|UXF 2.0 Data Handler Compatibility]]
 </p>
 
-It is possible to implement your own data handler to handle data how you wish. There are plans to create a data handler which will work on Oculus Quest & Mobile platforms. 
+It is possible to implement your own data handler to handle data how you wish. Even though Android, Quest, iOS etc are in-theory compatible with UXF, there is no suitible data handler at this time, meaning no data collection. There are plans to create a data handler which will work on Oculus Quest & Mobile platforms. 
 
 For best support use [Unity Long Term Support releases](https://unity3d.com/unity/qa/lts-releases) (LTS). UXF supports Unity versions 2018 LTS and up.
 
