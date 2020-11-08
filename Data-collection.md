@@ -16,6 +16,8 @@ UXF currently comes with three Data Handlers:
 * **Web AWS DynamoDB Data Handler**: This Data Handler will upload the session's data to an AWS DynamoDB database, if configured correctly. This is only compatible with Web-based studies, but allows for fully remote data collection.
 * **Custom Data Handler**: You could make your own Data Handler which uploads data to a different cloud service, streams over LabStreamingLayer, or anything! You need to extend the Data Handler class, see one of the other Data Handler scripts as a base. Then just attach it as a sibling to the other data handlers, and reference it in your UXF Session inspector.
 
+See the [Compatibility](https://github.com/immersivecognition/unity-experiment-framework/wiki/Compatibility) article to see which Data Handlers can be used on different platforms.
+
 <p align="center">
   [[/images/diagrams/datahandler-abstraction.png|DataHandler abstraction]]
 </p>
