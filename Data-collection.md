@@ -103,7 +103,7 @@ public class Example : MonoBehaviour
 
 ### Trackers
 
-The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame (in Unity's Update() loop). With the `File Saver` data handler, tracker data are logged to a `.csv` on each trial. The file name of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier. 
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame (by default in Unity's `LateUpdate()` loop). With the `File Saver` data handler, tracker data are logged to a `.csv` on each trial. The file name of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier. 
 
 More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
 
