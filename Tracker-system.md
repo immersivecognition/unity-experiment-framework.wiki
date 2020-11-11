@@ -7,7 +7,7 @@ UXF includes the following tracking scripts in the `UXF/Scripts/Trackers` folder
 * `MouseScreenTracker`: Attach this to an empty GameObject in the scene to track the mouse's position in screen-coordinates. Note that the position (0, 0)px is at the bottom left of the game window. 
 
 ## Custom Tracking Scripts
-For tracking of other parameters - you can create a custom class that inherits from the `UXF.Tracker`, where you need to implement collection of the parameters you want to measure. The included tracking scripts give good examples for how to do this, but tracking need not be restricted to positions. For example, the following custom tracker can be added to an object will record the colour of an assigned material:
+For tracking of other parameters - you can create a custom class that inherits from the `UXF.Tracker`, where you need to implement collection of the parameters you want to measure. For example, you could use this to track what the participant is looking at if using eye tracking hardware. The included tracking scripts give good examples for how to do this, but tracking need not be restricted to positions. For example, the following custom tracker can be added to an object will record the colour of an assigned material:
 
 ```cs
 using UnityEngine;
