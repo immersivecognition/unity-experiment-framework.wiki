@@ -1,4 +1,4 @@
-The Tracker system allows for measurement of parameters in real-time (frame-by-frame) within a trial, and subsequently storing those measurements in a CSV file.
+The Tracker system allows for measurement of parameters in real-time (frame-by-frame) within a trial, and subsequently storing those measurements in a table (CSV file if using File Saver Data Handler, list of arrays in Web AWS DynamoDB Data Handler).
 
 ## Included Tracking Scripts
 UXF includes the following tracking scripts in the `UXF/Scripts/Trackers` folder. Any tracker used needs to be added to the Tracked Object field in the Session inspector (Data Collection tab).
