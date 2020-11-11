@@ -40,7 +40,7 @@ public class ColorTracker : Tracker
 ```
 
 ## Tracking Timing
-Measurement of parameters by tracker components can be performed in Unity's `LateUpdate()` call (default behaviour), in Unity's `FixedUpdate()` call, or in a manual call that the user can define either by calling the `RecordRow` method from another script, or by extending the `UXF.Tracker` class and defining how the `RecordRow` method is called. 
+Measurement of parameters by tracker components can be performed in Unity's `LateUpdate()` call (default behaviour), in Unity's `FixedUpdate()` call, or in a manual call that the user can define either by calling the `RecordRow` method from another script, or by extending the `UXF.Tracker` class and defining how the `RecordRow` method is called. UXF automatically adds a `time` column to the output, which is just a log of Unity's `Time.time`.
 
 As an example of a manual call, consider the following code where a script calls for data to be recorded (roughly) every 200ms. By referencing a gameObject's `UXF.PositionRotationTracker` needs assigning in the editor, and the `TrialBegin` and `TrialEnd` methods need adding to the `[UXF_Rig]` events called on trial start and end. With this done, measurements will be taken every time the coroutine has waited for 200ms. 
 
