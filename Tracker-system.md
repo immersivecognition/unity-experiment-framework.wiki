@@ -60,7 +60,7 @@ public class RegularRecorder : MonoBehaviour
 
     public void TrialEnd()
     {
-        StopCoroutine(ManualRecord());
+        StopAllCoroutines();
     }
 
     private IEnumerator ManualRecord()
