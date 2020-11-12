@@ -28,7 +28,7 @@ To select or configure the data handlers, go to the Data Handling tab in the UXF
   [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
 </p>
 
-You can [create your own data handler](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-Data-Handler) for custom data output.
+You can [create your own data handler](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-Data-Handler) if you need an alternative way of storing data.
 
 ## Typical session output
 
