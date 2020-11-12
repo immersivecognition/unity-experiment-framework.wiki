@@ -28,6 +28,8 @@ To select or configure the data handlers, go to the Data Handling tab in the UXF
   [[/images/ui-2-0/uxf-datahandler-inspector.png|UXF 2.0 Data Handler]]
 </p>
 
+You can [create your own data handler](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-Data-Handler) for custom data output.
+
 ## Typical session output
 
 If we are using the built-in UI, we will use that to select or create a participant list. Then, any data we collect will be stored in the same folder as this participant list. Running a session with UXF will result in an output like this (assuming three trials with a tracked object called `object`)
