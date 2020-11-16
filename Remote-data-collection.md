@@ -4,7 +4,8 @@ TODO
 
 * WebGL build target
 * AWS setup
-* Extras
+* Fullscreen
+* Participant Details (user agent, screen resolution)
 * Recommendations
 
 
