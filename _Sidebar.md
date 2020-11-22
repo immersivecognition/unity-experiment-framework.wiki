@@ -22,6 +22,7 @@
 ### ❓ More help
 
 * 🖼️ [Multi-scene experiments](https://github.com/immersivecognition/unity-experiment-framework/wiki/Multi-scene-experiments)
+* 📺 [Videos](https://github.com/immersivecognition/unity-experiment-framework/wiki/Videos)
 * 👨‍🎓 [Full written tutorial](https://immersivecognition.github.io/uxf-tutorial/)
 * 📦 [Asset links](https://github.com/immersivecognition/unity-experiment-framework/wiki/Useful-asset-links)
 * 👨‍🏫 [Unity tutorial links](https://github.com/immersivecognition/unity-experiment-framework/wiki/Unity-tutorial-links)
