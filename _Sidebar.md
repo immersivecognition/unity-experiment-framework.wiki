@@ -13,7 +13,7 @@
 * 📈 [Data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection)
     * 🌈 [Custom Data Handler](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-Data-Handler)
 * 🌐 [Remote Data Collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Remote-Data-Collection)
-* 🗄️ [WebGL DynamoDB setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/WebGL-AWS-DynamoDB-setup)
+    * 🗄️ [WebGL DynamoDB setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/WebGL-AWS-DynamoDB-setup)
 * 🔧 [Settings system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Settings-system)
 * 💃🏽 [Tracker system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Tracker-system)
 * 📜 [Logging system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Logging-system)
