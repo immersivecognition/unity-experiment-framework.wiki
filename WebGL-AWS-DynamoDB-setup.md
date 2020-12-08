@@ -2,6 +2,8 @@ UXF 2.0 uses the data handler system, which means data can be handled in any num
 
 You should read about DynamoDB [here](https://aws.amazon.com/dynamodb/) before you start. There will be some costs associated with collecting data in a database but for most studies it should be only a few dollars. See the costs section below.
 
+Make sure you have the LATEST version of UXF added to your project before continuing. Earlier versions had some issues which have now been fixed.
+
 ## Outline
 
 The Web AWS DynamoDB data handler can be enabled in the DataHandler tab of the Session component.
