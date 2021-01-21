@@ -85,7 +85,7 @@ Head to DynamoDB on the AWS console, click tables, and find the table you want t
 
 ## Manual DynamoDB access
 
-You can reference the `WebAWSDynamoDB` component and use the following methods:
+UXF automatically handles the database calls. But sometimes you may want to manually access the database. You can reference the `WebAWSDynamoDB` component and use the following methods:
 
 ### Put data into the database
 
