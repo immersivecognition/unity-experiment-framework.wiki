@@ -6,6 +6,8 @@
 * Test with a local WebServer (e.g. [Servez](https://greggman.github.io/servez/) - point to the build folder)
 * Upload the build to a host (GitHub pages works and is free!).
 
+---
+
 Additional points TODO:
 
 * Fullscreen
