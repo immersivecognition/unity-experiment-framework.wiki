@@ -92,7 +92,7 @@ public class Example : MonoBehaviour
     public void UserResponse(int selection)
     {
         // in this example, a user has selected a number, and we want to record it.
-        session.CurrentTrial.results["selected_number"] = selection;
+        session.CurrentTrial.result["selected_number"] = selection;
 
         // in our trial_results output, the selected_number column will now be filled in with the selection for each trial.
 
