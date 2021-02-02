@@ -1,3 +1,5 @@
+UXF 2.0 allows you to collect data remotely, by deploying a version of your experiment that runs in a web browser. Data are stored in a database hosted on Amazon Web Services. 
+
 ## Requirements
 
 * Change your build target to WebGL
