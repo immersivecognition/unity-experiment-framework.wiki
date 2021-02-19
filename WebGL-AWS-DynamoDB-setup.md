@@ -83,6 +83,10 @@ When you have finished your data collection, you can download the tables as CSVs
 
 Head to DynamoDB on the AWS console, click tables, and find the table you want to download data from. Press actions, and export to CSV.
 
+## Possible issues
+
+DynamoDB has a limit of 400KB for a single entity. Therefore, if you are using `Tracker` components that capture (e.g.) movement data, the files entities can exceed 400KB if your trials are particularly long. Trials should be less than about a minute- if they are longer, try to split them into multiple trials.
+
 ## Manual DynamoDB access
 
 UXF automatically handles the database calls. But sometimes you may want to manually access the database. You can reference the `WebAWSDynamoDB` component and use the following methods:
