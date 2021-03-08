@@ -2,6 +2,8 @@
 
 You can download your data in CSV format using DynamoDB. However, for some types of data, your data may not appear to be in the correct format. For example, for Movement data (collected using the Tracker system), row contains all data for that trial. We want to expand the data so that 1 row represents one timestep. Additionally, some datapoints are prefixed by the data type by DynamoDB. E.g., an observation of `"hello!"` may look like `{"S": "hello!"}` in your CSV. This is encoded as a `json` format, and we can write code to parse this `json` string and get out the data we want. 
 
+Here is an example for the Tracker data:
+
 ```r
 library(jsonlite) # need these packages
 library(tidyverse) # need these packages
