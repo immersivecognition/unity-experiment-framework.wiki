@@ -85,7 +85,7 @@ Head to DynamoDB on the AWS console, click tables, and find the table you want t
 
 ## Possible issues
 
-DynamoDB has a limit of 400KB for a single entity. Therefore, if you are using `Tracker` components that capture (e.g.) movement data, the files entities can exceed 400KB if your trials are particularly long. Trials should be less than about a minute- if they are longer, try to split them into multiple trials.
+DynamoDB has a limit of 400KB for a single entity. Therefore, if you are using `Tracker` components that capture (e.g.) movement data, the files entities can exceed 400KB if your trials are particularly long. Trials should be less than a few minutes- if they are longer, try to split them into multiple trials.
 
 ## Manual DynamoDB access
 
