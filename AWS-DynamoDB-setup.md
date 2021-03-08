@@ -81,7 +81,7 @@ When you have finished your data collection, you can download the tables as CSVs
 
 ## Downloading data
 
-Head to DynamoDB on the AWS console, click tables, and find the table you want to download data from. Press actions, and export to CSV.
+Head to DynamoDB on the AWS console, click tables, and find the table you want to download data from. Press actions, and export to CSV. You will need to further process the CSVs to get data in a "raw" form, as it by default spits out key-value pairs. See [this section](https://github.com/immersivecognition/unity-experiment-framework/wiki/Processing-DynamoDB-CSVs) on the Wiki.
 
 ## Possible issues
 
