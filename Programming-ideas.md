@@ -32,7 +32,7 @@ public class PersistentRigAccess : MonoBehaviour
 ```
 ## Record audio
 
-You can record audio on each trial using Unity's microphone class and then [convert to a WAV file](https://github.com/deadlyfingers/UnityWav). Then you can safely store the files after each trial using the `FileIOManager` worker:
+You can record audio on each trial using Unity's microphone class and then [convert to a WAV byte array](https://github.com/deadlyfingers/UnityWav). Then you can safely store the data after each trial using the `trial.SaveBytes()` method:
 
 ```csharp
         // method that converts audioclip to wav bytes
@@ -40,14 +40,7 @@ You can record audio on each trial using Unity's microphone class and then [conv
         string fname = string.Format("mic_T{0:000}.wav", trial.number);
         string outputLocation = Path.Combine(session.FullPath, fname);
 
-        // store in results, easier to access later
-        trial.result["mic_filename"] = fname;
-
-        // reference to FileIOManager
-        fileIOManager.ManageInWorker(() => 
-        {
-            File.WriteAllBytes(outputLocation, data);
-        });
+        trial.SaveBytes(data, "mic.wav");
 ```
 
 
