@@ -33,7 +33,8 @@
 
 ---
 
-## 👩‍💻 [Programming reference](https://github.com/immersivecognition/unity-experiment-framework/wiki/Classes)
+## 👩‍💻 [Programming reference](https://github.com/immersivecognition/unity-experiment-framework/wiki/Programming-reference)
+* [Class list](https://github.com/immersivecognition/unity-experiment-framework/wiki/Classes)
 * [Session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session)
 * [Block](https://github.com/immersivecognition/unity-experiment-framework/wiki/Block)
 * [Trial](https://github.com/immersivecognition/unity-experiment-framework/wiki/Trial)
