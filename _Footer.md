@@ -1,1 +1,1 @@
-⚠️ Have an issue not covered by the Wiki? [Create an issue](https://github.com/immersivecognition/unity-experiment-framework/issues)!
+⚠️ Have a problem not covered by the Wiki? [Create an issue](https://github.com/immersivecognition/unity-experiment-framework/issues)!
