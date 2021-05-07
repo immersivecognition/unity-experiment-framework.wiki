@@ -8,4 +8,4 @@ To make a new Data Handler, you must inherit from the `DataHandler` class and ov
 
 Here is a template for a custom data handler:
 
-(coming soon)
+(coming soon ?)
