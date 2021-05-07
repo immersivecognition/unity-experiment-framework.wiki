@@ -22,6 +22,8 @@ By default the Session is started using the UI, with a selected `.json` file ("E
 }
 ```
 
+Note: Even on systems where `,` is used as a decimal point (i.e. non English language locales) you should still use `.` as a decimal separator. This is a limitation of the JSON spec.
+
 When deserializing from `.json`, care must be taken when converting the type of the objects in our settings file. 
 JSON is just a string - so MiniJSON interprets each value and attempts to deserialize it into an appropriate C# type. As of March 2019, the syntax for getting and setting settings values uses `.Get*` and `.SetValue` methods.
 
