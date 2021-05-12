@@ -8,7 +8,7 @@ Developing experiments usually contains two parts.
 
 2. Wrapping an experiment around the task: Recording user responses, building systems for participant information collection, configuration, file reading and writing (*the less fun part*).
 
-The second part is daunting for new programmers, and can create hiding places for bugs. UXF provides a set of systems which perform most of these tasks, but does not interfere with or restrict the mechanics of the experiment in any way.
+The second part is daunting for new programmers, and can create hiding places for bugs. UXF provides a set of systems which perform most of the tasks in point (2), but does not interfere with or restrict the mechanics of the experiment in any way. It does not provide anything for solving (1), as Unity has lots of features to solve these problems.
 
 # Who is this for?
 
