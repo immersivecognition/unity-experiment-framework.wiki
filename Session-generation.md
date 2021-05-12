@@ -4,7 +4,7 @@ Our [`Session`](https://github.com/jackbrookes/unity-experiment-framework/wiki/S
 
 A common way to generate the blocks and trials for the session would be to call a method using the [`OnSessionBegin`](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#events) UnityEvent that generates the blocks and trials for us.
 
-Below is an example MonoBehaviour script that will perform the generation:
+Below is an example MonoBehaviour script that will perform the generation. With this script, you can then add `GenerateExperiment` as a call within the `On Session Begin` event.
 
 ```csharp
 
