@@ -7,7 +7,7 @@ Note: If you wish to output _custom data_ e.g. a custom text file, but are OK wi
 To make a new Data Handler, you must inherit from the `DataHandler` class and override the required methods. The methods required to override are:
 
 * `HandleDataTable`
-* `HandleJSONSerializableObject`
+* `HandleJSONSerializableObject` (2 methods for each of the .json types, one with `List<object>` and the other with `Dictionary<string, object>` arguments)
 * `HandleText`
 * `HandleBytes`
 
