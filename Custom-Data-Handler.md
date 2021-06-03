@@ -4,9 +4,17 @@ Note: If you wish to output _custom data_ e.g. a custom text file, but are OK wi
 
 ## Custom Data Handler Template
 
-To make a new Data Handler, you must inherit from the `DataHandler` class and override the required methods. Then, you can attach your script to an object and reference it in the Data Handlers field of the `Session` inspector. 
+To make a new Data Handler, you must inherit from the `DataHandler` class and override the required methods. The methods required to override are:
 
-Here is a template for a custom data handler:
+* `HandleDataTable`
+* `HandleJSONSerializableObject`
+* `HandleText`
+* `HandleBytes`
+
+
+Then, you can attach your script to an object and reference it in the Data Handlers field of the `Session` inspector. 
+
+Here is a template for a custom data handler that simply prints the data as text to the console:
 
 ```cs
 using System.Collections;
@@ -33,14 +41,6 @@ public class ExampleCustomDataHandler : DataHandler
 
     public override string HandleDataTable(UXFDataTable table, string experiment, string ppid, int sessionNum, string dataName, UXFDataType dataType, int optionalTrialNum = 0)
     {
-        Debug.LogFormat("Handling a data table for session: {0}, {1}, {2}", experiment, ppid, sessionNum);
-        Debug.LogFormat("The data name is: {0}, and the type is: ", dataName, dataType);
-        
-        if (dataType.GetDataLevel() == UXFDataLevel.PerTrial)
-            Debug.LogFormat("Data is per-trial, trial number is {0}.", optionalTrialNum);
-        else
-            Debug.Log("Data is per-session.");
-
         // get data as text
         string[] lines = table.GetCSVLines();
         string text = string.Join("\n", lines);
@@ -54,14 +54,6 @@ public class ExampleCustomDataHandler : DataHandler
 
     public override string HandleJSONSerializableObject(List<object> serializableObject, string experiment, string ppid, int sessionNum, string dataName, UXFDataType dataType, int optionalTrialNum = 0)
     {
-        Debug.LogFormat("Handling a JSON Serializale Object for session: {0}, {1}, {2}", experiment, ppid, sessionNum);
-        Debug.LogFormat("The data name is: {0}, and the type is: ", dataName, dataType);
-        
-        if (dataType.GetDataLevel() == UXFDataLevel.PerTrial)
-            Debug.LogFormat("Data is per-trial, trial number is {0}.", optionalTrialNum);
-        else
-            Debug.Log("Data is per-session.");
-
         // get data as text
         string text = MiniJSON.Json.Serialize(serializableObject);
 
@@ -74,14 +66,6 @@ public class ExampleCustomDataHandler : DataHandler
 
     public override string HandleJSONSerializableObject(Dictionary<string, object> serializableObject, string experiment, string ppid, int sessionNum, string dataName, UXFDataType dataType, int optionalTrialNum = 0)
     {
-        Debug.LogFormat("Handling a JSON Serializale Object for session: {0}, {1}, {2}", experiment, ppid, sessionNum);
-        Debug.LogFormat("The data name is: {0}, and the type is: ", dataName, dataType);
-        
-        if (dataType.GetDataLevel() == UXFDataLevel.PerTrial)
-            Debug.LogFormat("Data is per-trial, trial number is {0}.", optionalTrialNum);
-        else
-            Debug.Log("Data is per-session.");
-
         // get data as text
         string text = MiniJSON.Json.Serialize(serializableObject);
 
@@ -94,14 +78,6 @@ public class ExampleCustomDataHandler : DataHandler
 
     public override string HandleText(string text, string experiment, string ppid, int sessionNum, string dataName, UXFDataType dataType, int optionalTrialNum = 0)
     {
-        Debug.LogFormat("Handling a JSON Serializale Object for session: {0}, {1}, {2}", experiment, ppid, sessionNum);
-        Debug.LogFormat("The data name is: {0}, and the type is: ", dataName, dataType);
-        
-        if (dataType.GetDataLevel() == UXFDataLevel.PerTrial)
-            Debug.LogFormat("Data is per-trial, trial number is {0}.", optionalTrialNum);
-        else
-            Debug.Log("Data is per-session.");
-
         // here we "write" our data, you could upload to database, or do whatever.
         Debug.Log(text); 
 
@@ -111,14 +87,6 @@ public class ExampleCustomDataHandler : DataHandler
 
     public override string HandleBytes(byte[] bytes, string experiment, string ppid, int sessionNum, string dataName, UXFDataType dataType, int optionalTrialNum = 0)
     {
-        Debug.LogFormat("Handling a JSON Serializale Object for session: {0}, {1}, {2}", experiment, ppid, sessionNum);
-        Debug.LogFormat("The data name is: {0}, and the type is: ", dataName, dataType);
-        
-        if (dataType.GetDataLevel() == UXFDataLevel.PerTrial)
-            Debug.LogFormat("Data is per-trial, trial number is {0}.", optionalTrialNum);
-        else
-            Debug.Log("Data is per-session.");
-
         // here we "write" our data, you could upload to database, or do whatever.
         string text = System.Text.Encoding.UTF8.GetString(bytes);
         Debug.Log(text); 
