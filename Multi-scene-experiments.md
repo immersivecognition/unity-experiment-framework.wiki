@@ -82,7 +82,7 @@ else if (trialType == "tool")
 }
 ```
 
-2. Another way would be to use the new "Ad Hoc Header Add" setting in the Session component. You can edit the `session.trackedObjects` via script, and then remove that object from the list after the trial has ended. The "Ad Hoc Header Add" setting means the same trackers do not need to be references on each trial. Below is an option for adding a `PositionRotationTracker` referenced as `foot`:
+2. Another way would be to use the new "Ad Hoc Header Add" setting in the Session component. You can edit the `session.trackedObjects` via script, and then remove that object from the list after the trial has ended. The "Ad Hoc Header Add" setting means the same trackers do not need to be referenced on each trial. Below is an option for adding a `PositionRotationTracker` referenced as `foot`:
 
 
 ```csharp
