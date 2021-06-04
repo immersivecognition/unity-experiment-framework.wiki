@@ -9,8 +9,16 @@ A sample server has been written in Python using [Flask](https://flask.palletspr
 
 [Link to Flask web server sample](https://github.com/immersivecognition/unity-experiment-framework/blob/master/webserver_example/webserver_example.py)
 
-The server can run locally (`python webserver_example.py`), and then you can configure the data handler so that the URL points to the local address (i.e. `http://127.0.0.1:5000/form`). When running on your server you should use `python webserver_example.py --host=0.0.0.0`, then in Unity you can enter the public IP, or domain name, as the address (e.g. `http://123.456.78.910/form`).
+Install requirements:
 
-You can configure the Data Handler using the inspector to enter your URL, and optional username and password.
+```
+pip install Flask Flask-HTTPAuth Flask-CORS
+```
+
+The server can run locally (`python webserver_example.py`), and then you can configure the data handler so that the URL points to the local address (i.e. `http://127.0.0.1:5000/form`).
+
+When running on your server you should use `python webserver_example.py --host=0.0.0.0`, then in Unity you can enter the public IP, or domain name, as the address (e.g. `http://123.456.78.910/form`).
+
+You can configure the Data Handler using the inspector to enter your URL, and optional username and password:
 
 ![image](https://user-images.githubusercontent.com/23621596/120850898-fc4eda80-c56f-11eb-89f6-87a16e12bb27.png)
