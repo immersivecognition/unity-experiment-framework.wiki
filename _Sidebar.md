@@ -15,6 +15,7 @@
 * 🌐 [Remote Data Collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Remote-Data-Collection)
     * 🗄️ [WebGL DynamoDB setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/AWS-DynamoDB-setup)
     * 📝 [Processing DynamoDB CSVs](https://github.com/immersivecognition/unity-experiment-framework/wiki/Processing-DynamoDB-CSVs)
+    * 📫 [HTTP Post Setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/HTTP-POST-setup)
 * 🔧 [Settings system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Settings-system)
 * 💃🏽 [Tracker system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Tracker-system)
 * 📜 [Logging system](https://github.com/immersivecognition/unity-experiment-framework/wiki/Logging-system)
