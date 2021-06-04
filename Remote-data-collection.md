@@ -6,5 +6,5 @@ UXF 2.0 allows you to collect data remotely, by deploying a version of your expe
 * [AWS DynamoDB setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/WebGL-AWS-DynamoDB-setup) or [HTTP POST Setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/HTTP-POST-setup)
 * Build your application.
 * Test with a local WebServer (e.g. [Servez](https://greggman.github.io/servez/) - point to the build folder)
-* Upload the build to a host (GitHub pages works and is free!). If you use HTTP Post, you can upload to your own server.
+* Upload the build to a host (GitHub pages works and is free!). If you use the HTTP POST Data Handler, you might as well upload to your own server.
 
