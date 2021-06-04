@@ -3,10 +3,10 @@
 UXF should be fully compatible with all major build targets, including PC, Oculus Quest, WebGL, WebXR, Android & iOS. However, data output is not yet implemented in all cases.
 
 <p align="center">
-  [[/images/diagrams/datahandler-compatibility.png|UXF 2.0 Data Handler Compatibility]]
+  ![datahandler-table](https://user-images.githubusercontent.com/23621596/120851466-c5c58f80-c570-11eb-9493-3fda75bc30a6.png)
 </p>
 
-It is possible to implement your own data handler to handle data how you wish. Even though Android, Quest, iOS etc are in-theory compatible with UXF, there is no suitible data handler at this time, meaning no data collection. There are plans to create a data handler which will work on Oculus Quest & Mobile platforms. 
+It is possible to implement your own data handler to handle data how you wish. 
 
 For best support use [Unity Long Term Support releases](https://unity3d.com/unity/qa/lts-releases) (LTS). UXF supports Unity versions 2018 LTS and up.
 
