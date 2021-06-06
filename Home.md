@@ -1,6 +1,7 @@
 <p align="center">
-  [[/images/banner-2-0-small.png|UXF banner]]
+  [[https://user-images.githubusercontent.com/23621596/120921349-29f46a80-c6bb-11eb-900e-a1cf347d74dc.png|UXF banner]]
 </p>
+
 
 Welcome to the UXF project Wiki! Here you will find documentation and guides. See the sidebar for links to written information and generated class documentation.
 
