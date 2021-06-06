@@ -1,4 +1,8 @@
-You can enable the HTTP POST Data Handler in the Data Handling settings in the Session component. This data handler sends POST requests to a URL, with a file path and data (formatted as a string). To get this to work, you need a HTTP server (e.g. written in PHP, Python, etc) that accepts post requests and does something with the data (e.g. writes to a file). The server needs to:
+# HTTP POST setup
+
+![post](https://user-images.githubusercontent.com/23621596/120921285-e699fc00-c6ba-11eb-9833-a1bd9e3872cc.png)
+
+As of UXF 2.2. you can enable the HTTP POST Data Handler in the Data Handling settings in the Session component. This data handler sends POST requests to a URL, with a file path and data (formatted as a string). To get this to work, you need a HTTP server (e.g. written in PHP, Python, etc) that accepts post requests and does something with the data (e.g. writes to a file). The server needs to:
 
 * Accept a POST request.
 * Handle the form provided in the request. This data handler by default sends the data (formatted as a string) with the `data` key and the desired filename with the `filename` key.
