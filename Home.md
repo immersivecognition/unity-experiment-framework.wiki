@@ -1,5 +1,5 @@
 <p align="center">
-  [[https://user-images.githubusercontent.com/23621596/120921349-29f46a80-c6bb-11eb-900e-a1cf347d74dc.png|UXF banner]]
+  <img src="https://user-images.githubusercontent.com/23621596/120921349-29f46a80-c6bb-11eb-900e-a1cf347d74dc.png" alt="UXF banner" width=500 />
 </p>
 
 
