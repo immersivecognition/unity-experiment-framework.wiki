@@ -6,6 +6,7 @@ As of UXF 2.2.0, you can enable the HTTP POST Data Handler in the Data Handling 
 * Handle the form provided in the request. This data handler by default sends the data (formatted as a string) with the `data` key and the desired filename with the `filename` key.
 * For WebGL builds, [due to security restrictions](https://docs.unity3d.com/Manual/webgl-networking.html), the server must be authorised for Cross Origin Resource Sharing (CORS).
 * Optionally it can support Basic HTTP authentication.
+* For security, you should be using HTTPS.
 
 A sample server has been written in Python using [Flask](https://flask.palletsprojects.com/en/2.0.x/). This does the bare minimum, simply writing the data to a file, preserving the folder structure of the file output. Use it, or configure it for your own needs.
 
