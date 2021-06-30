@@ -16,6 +16,17 @@ The Web AWS DynamoDB data handler can be enabled in the DataHandler tab of the S
 
 It works like the other data handlers - it automatically handles your data at points when it needs to be written. For example, at the end of the session, UXF takes your trial results, and in this case it will automatically upload them to the DynamoDB. No coding change is needed. UXF automatically creates the tables you need, and constructs the requests on your behalf. You can still manually access the database, too.
 
+## WebGL
+
+This only works with WebGL builds (i.e. your experiment running in a web browser). That means any other packages you use must also be compatible with WebGL. You cannot use built-in VR support for example, but you can use [WebXR](https://assetstore.unity.com/packages/tools/integration/webxr-exporter-109152).
+
+There is a provided HTML template for WebGL to work properly. You can optionally create your own, but make sure it carries a reference to the AWS DynamoDB SDK:
+
+```html
+<!-- AWS SDK required for DynamoDB -->
+<script src="https://sdk.amazonaws.com/js/aws-sdk-2.776.0.min.js"></script>
+```
+
 ## Getting your credentials
 
 First we need to set up our credentials, so that your application can securely write (and perhaps read) from the database. You'll need to use 3 AWS services.
