@@ -6,7 +6,7 @@ Make sure you have the LATEST version of UXF added to your project before contin
 
 ## Outline
 
-To use this, you need to [change the build target to WebGL](https://docs.unity3d.com/Manual/BuildSettings.html). Then open UXF Wizard (UXF menu at top, UXF Wizard) to to ensure the provided WebGL template is used.
+To use this, you need to [change the build target to WebGL](https://docs.unity3d.com/Manual/BuildSettings.html). Then open UXF Wizard (UXF menu at top, UXF Wizard) and ensure the provided WebGL template is used.
 
 The Web AWS DynamoDB data handler can be enabled in the DataHandler tab of the Session component.
 
