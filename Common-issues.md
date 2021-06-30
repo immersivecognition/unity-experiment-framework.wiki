@@ -29,13 +29,8 @@ You can use the UXF Session Debugger to verify that your trial, blocks and setti
 
 ![UXF Session Debugger](https://raw.githubusercontent.com/immersivecognition/unity-experiment-framework/master/media/uxf-session-debugger.JPG)
 
+### WebGL unityFramework is not defined
 
-## UXF v1.X (legacy)
+You can try this suggestion: https://github.community/t/github-pages-referenceerror-unityframework/150646/2
 
-### Disabling the bottom bar in the UI (Info bar)
-
-If you are not making a VR experiment you may want to disable the bottom bar that persists throughout. You are safe to do this by disabling the `[UXF_Rig] > [UXF_UI] > InfoBar` GameObject.
-
-### I am getting errors when selecting participants with the UI
-
-Try to manually open the participant list and check if there are any duplicates or other errors. Or, delete and create a new participant list.
+(Enable Decompression Fallback in Project Settings → Player) 
