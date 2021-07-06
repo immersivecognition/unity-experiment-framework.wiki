@@ -41,6 +41,8 @@ public class ColorTracker : Tracker
 }
 ```
 
+I made a script for eye tracking with Vive Pro Eye [here](https://gist.github.com/jackbrookes/774af439d580cd9a9d3a8611b1167e5d), feel free to add to your project.
+
 ## Tracking Timing
 Measurement of parameters by tracker components can be performed in Unity's `LateUpdate()` call (default behaviour), in Unity's `FixedUpdate()` call, or in a manual call that the user can define either by calling the `RecordRow` method from another script, or by extending the `UXF.Tracker` class and defining how the `RecordRow` method is called. UXF automatically adds a `time` column to the output, which is just a log of Unity's `Time.time`.
 
