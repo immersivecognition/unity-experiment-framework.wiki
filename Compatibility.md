@@ -1,6 +1,6 @@
 ## UXF 2.0
 
-UXF should be fully compatible with all major build targets, including PC, Oculus Quest, WebGL, WebXR, Android & iOS. However, data output is not yet implemented in all cases.
+UXF should be fully compatible with all major build targets, including PC, Oculus Quest, WebGL, WebXR, Android & iOS. However, data output is different across these build targets. The Data Handler system allows data to be handled differently depending on your configuration.
 
 
 ![datahandler-table](https://user-images.githubusercontent.com/23621596/120851466-c5c58f80-c570-11eb-9493-3fda75bc30a6.png)
