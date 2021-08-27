@@ -49,6 +49,12 @@ settings.SetValue("example", 100);
 
 If you have issues you can check validity of your JSON files with an [online validator tool](https://jsonlint.com).
 
+An example getting a setting called `size` from a trial, which you can use however you like (e.g. scale up an object):
+
+```cs
+float size = trial.settings.GetFloat("size");
+```
+
 # Cascading requests
 
 The setting system is set up such that, if a settings is unavailable, the request will cascade up the experiment hierarchy. For example, if a settings is not available for the Trial, it will look inside the Block, and then inside the Session. This means you can easily apply, for example, a setting to a whole block but have specific trials within that block that have a different value for that setting.
