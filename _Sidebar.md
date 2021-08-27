@@ -9,7 +9,7 @@
 * 📋 [Session generation](https://github.com/immersivecognition/unity-experiment-framework/wiki/Session-generation)
     * ➕ [Factorial design](https://github.com/immersivecognition/unity-experiment-framework/wiki/Factorial-design)
     * 💨 [Add trials during session](https://github.com/immersivecognition/unity-experiment-framework/wiki/Add-trials-during-session)
-    * 📑 [Specify trial with CSV file](https://github.com/immersivecognition/unity-experiment-framework/wiki/Specify-trials-with-CSV-file)
+    * 📑 [Specify trials with CSV file](https://github.com/immersivecognition/unity-experiment-framework/wiki/Specify-trials-with-CSV-file)
 * ⏰ [Events](https://github.com/immersivecognition/unity-experiment-framework/wiki/Events)
 * 📈 [Data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection)
     * 🌈 [Custom Data Handler](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-Data-Handler)
