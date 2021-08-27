@@ -44,7 +44,7 @@ You can specify which block the trial should belong to with a special column nam
 
 ## CSVs without the UI system
 
-It is possible to specify the location of the CSV programmatically. You can write a method to assign the required setting. Assign this to the On Session Begin, but make sure it is *before* (i.e. placed above) the CSV Experiment Builder. This may be done automatically in the future.
+It is possible to specify the location of the CSV programmatically, without specifying it in the Experiment Settings Profile selected in the UI. You can write a method to assign the required setting. Assign this to the On Session Begin, but make sure it is *before* (i.e. placed above) the CSV Experiment Builder. This may be done automatically in the future.
 
 ```cs
 using UXF;
