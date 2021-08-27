@@ -14,7 +14,7 @@ Then, your Session settings must contain the name of a CSV file with the key pro
 ```json
 {
     "trial_specification_name": "my_csv_file.csv",
-    ...
+    "example": "hello!"
 }
 ```
 
