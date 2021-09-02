@@ -27,11 +27,11 @@ The methods you can use on `Session` or `Trial` are:
 
 ## Questionnaires/Surveys
 
-UXF has no direct support for surveys, since it would be difficult to create a solution that allows for Desktop + VR use, also supporting a range of VR systems (OpenXR,, SteamVR, Oculus, etc).
+UXF has no direct support for surveys, since it would be difficult to create a solution that allows for Desktop + VR use, also supporting a range of VR systems (OpenXR, SteamVR, Oculus, etc).
 
-You may be able to use [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit), but it will not save data within UXF's data handler system.
+You should be able to use [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit) with no compatibility issues, but it will not save data directly within UXF's data handler system.
 
-If you want to create your own data survey system, and have them saves as CSVs, or in Databases, etc from within UXF, you can do something like this:
+If you want to create your own data survey system, and have them saves as CSVs or in Databases etc from within UXF's Data Handler system, you can do something like this:
 
 ```cs
 // have this method run after the final trial, but before the session ends
