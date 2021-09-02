@@ -12,7 +12,7 @@
     * 📑 [Specify trials with CSV file](https://github.com/immersivecognition/unity-experiment-framework/wiki/Specify-trials-with-CSV-file)
 * ⏰ [Events](https://github.com/immersivecognition/unity-experiment-framework/wiki/Events)
 * 📈 [Data collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection)
-    * ⚒️ [Collect custom data](https://github.com/immersivecognition/unity-experiment-framework/wiki/Collect-Custom-Data)
+    * ⚒️ [Collect Custom Data](https://github.com/immersivecognition/unity-experiment-framework/wiki/Collect-Custom-Data)
     * 🌈 [Custom Data Handler](https://github.com/immersivecognition/unity-experiment-framework/wiki/Custom-Data-Handler)
 * 🌐 [Remote Data Collection](https://github.com/immersivecognition/unity-experiment-framework/wiki/Remote-Data-Collection)
     * 🗄️ [WebGL DynamoDB setup](https://github.com/immersivecognition/unity-experiment-framework/wiki/AWS-DynamoDB-setup)
