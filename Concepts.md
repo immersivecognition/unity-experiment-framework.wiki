@@ -22,16 +22,16 @@ The main concepts are the Session, Block and Trial, which describe discrete stag
 A Session is split into Blocks, and a Block is split into Trials. Our experiment should sequentially iterate through the trials, using the settings for the trial when needed. You can imagine the structure of a Session with 2 Blocks each of 5 Trials like this:
 
 
-| Sessions | Blocks | Trials |
-| :--- | :--- | :--- |
-| Session 1 | Block 1 | Trial 1 |
-| ... | ... | Trial 2 |
-| ... | ... | Trial 3 |
-| ... | ... | Trial 4 |
-| ... | ... | Trial 5 |
-| ... | Block 2 | Trial 6 |
-| ... | ... | Trial 7 |
-| ... | ... | Trial 8 |
-| ... | ... | Trial 9 |
-| ... | ... | Trial 10 |
+| Sessions | Blocks | Trials | Trial In Block
+| :--- | :--- | :--- | :--- |
+| Session 1 | Block 1 | Trial 1 | Trial 1 |
+| ... | ... | Trial 2 | Trial 2 |
+| ... | ... | Trial 3 | Trial 3 |
+| ... | ... | Trial 4 | Trial 4 |
+| ... | ... | Trial 5 | Trial 5 |
+| ... | Block 2 | Trial 6 | Trial 1 |
+| ... | ... | Trial 7 | Trial 2 |
+| ... | ... | Trial 8 | Trial 3 |
+| ... | ... | Trial 9 | Trial 4 |
+| ... | ... | Trial 10 | Trial 5 |
 
