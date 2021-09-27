@@ -1,6 +1,6 @@
 # Why?
 
-Unity is becoming increasingly popular in human behaviour research as a means of easily building experiments with rich visuals and powerful interaction mechanisms. Additionally, Unity is the consistently the first compatibility target for newly available VR & AR devices and their accompanying features. 
+Unity is becoming increasingly popular in human behaviour research as a means of easily building experiments with rich visuals and powerful interaction mechanisms. Additionally, Unity is consistently the first compatibility target for newly available VR & AR devices and their accompanying features. 
 
 Developing experiments usually contains two parts.
 
