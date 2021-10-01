@@ -33,22 +33,11 @@ You can [create your own data handler](https://github.com/immersivecognition/uni
 
 ## Typical session output
 
-If we are using the built-in UI, we will use that to select or create a participant list. Then, any data we collect will be stored in the same folder as this participant list. Running a session with UXF will result in an output like this (assuming three trials with a tracked object called `object`).
+If we are using the built-in UI, we will use that to select a data storage location. Then, any data we collect will be stored in this folder. Running a session with UXF will result in output structure that contains a main results file as well as other files sorted into folders.
 
-```
-Path: /experiment_name/participant_id/session_number/
+Path: `.../experiment_name/participant_id/session_number/`
 
-Filename                   Description
------------------------- | ----------------------------------------------------------
-log.csv                  | Copy of all Debug.Log calls during the Session
-notes.csv                | Notes collected by the Notes UI
-participant_details.json | Copy of participant details (e.g. info entered via the UI)
-object_movement_T001.csv | Position and rotation of "object" within trial 1
-object_movement_T002.csv | Position and rotation of "object" within trial 2
-object_movement_T003.csv | Position and rotation of "object" within trial 3
-settings.json            | Copy of the settings applied to the Session
-trial_results.csv        | Main results file (behavioural data)
-```
+(The folder sorting is a little cluttered, this section needs completing)
 
 
 
