@@ -63,4 +63,6 @@ public void SaveSurvey()
     UXF.Session.instance.SaveDataTable(surveyData, "survey");
 }
 ```
-This will save a data file `survey.csv` in the `session/othersessiondata` directory 
+This will save a data file `survey.csv` in the `session/other` directory.
+
+After finishing data collection, you can bulk read all these files into your analysis software and join them row-wise.
