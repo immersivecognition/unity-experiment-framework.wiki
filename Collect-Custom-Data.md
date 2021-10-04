@@ -21,7 +21,7 @@ The methods you can use on `Session` or `Trial` are:
 * `trial/session.SaveText(string, "my_text")`
 * `trial/session.SaveDataTable(UXFDataTable, "my_data_table")` (To do this you will need to construct your own [UXFDataTable](https://github.com/immersivecognition/unity-experiment-framework/wiki/UXFDataTable) object - see below for an example)
 * `trial/session.HandleJSONSerializableObject(List<object>, "my_json_like_object")` (Saves a list of dictionaries, string, float, int, or bool)
-* `trial/session.HandleJSONSerializableObject(Dictionary<string, object>, "my_json_like_object")` (Saves a list of dictionaries with string keys, and string, float, int, or bool values)
+* `trial/session.HandleJSONSerializableObject(Dictionary<string, object>, "my_json_like_object")` (Saves dictionary with string keys, and string, float, int, bool, or dictionaries values)
 * `trial/session.SaveDataTable(byte[], "my_bytes.wav")` (Saves some raw bytes, I use this for recording microphone data as a WAV file).
 
 
