@@ -33,14 +33,20 @@ You can [create your own data handler](https://github.com/immersivecognition/uni
 
 ## Typical session output
 
-If we are using the built-in UI, we will use that to select a data storage location. Then, any data we collect will be stored in this folder. Running a session with UXF will result in output structure that contains a main results file as well as other files sorted into folders.
+If we are using the File Saver Data Handler with the built-in UI, we will use that to select a data storage location. If we are not using the UI, we can assign a constant save location in the File Saver component. Running a session with UXF will result in output structure that contains a main results file as well as other files sorted into folders, stored inside the selected data save directory. 
 
 Path: `.../experiment_name/participant_id/session_number/`
 
-(The folder sorting is a little cluttered, this section needs completing)
+Data files are sorted into folders by default. As of version 2.3.2, these are the files and folder stored for a typical session.
 
-
-
+| File(s) | Folder | Description |
+|---|---|---|
+| `trial_results.csv` | (none) | The main behavioural results file, with one row per trial. It also contains references (relative paths) to other trial-level data files such as tracker files, so you can read in the data and associate it with a trial. |
+| `participant_details.csv` | /session_info | A copy of the participant's details (typically the data that are collected along with participant ID using the UI). Stored as a single row. |
+| `log.csv` | /session_info | A copy of all `Debug.Log` calls during the session, as well as any other custom data saved under datatype SessionLog. |
+| `settings.json` | /session_info | A copy of all settings applied as the session begins. |
+| Trackers e.g `head_movement_T001.csv` | /trackers | A copy of tracker data, stored with one file per trial. Tracker data is continuous data, the most common will be tracking the movement of an object (e.g. head/hands) with the `PositionRotationTracker` component. |
+| Other data | /other | Any other [custom data stored manually](https://github.com/immersivecognition/unity-experiment-framework/wiki/Collect-Custom-Data), associated with a trial or a session. |
 
 ## Behavioural data
 
