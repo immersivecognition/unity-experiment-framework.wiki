@@ -3,7 +3,7 @@
 UXF should be fully compatible with all major build targets, including PC, Oculus Quest, WebGL, WebXR, Android & iOS. However, data output is different across these build targets. The Data Handler system allows data to be handled differently depending on your configuration.
 
 
-![datahandler-table](https://user-images.githubusercontent.com/23621596/120851466-c5c58f80-c570-11eb-9493-3fda75bc30a6.png)
+![compatibility-table](https://user-images.githubusercontent.com/23621596/136211639-0b64cd1b-d838-45a5-a22b-727da28cfd0b.png)
 
 
 It is possible to implement your own data handler to handle data how you wish. 
