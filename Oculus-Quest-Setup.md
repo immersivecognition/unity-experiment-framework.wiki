@@ -17,7 +17,7 @@ First, you should follow a recent tutorial for getting your device working with 
 
 When you are ready, add the `[UXF_Rig]` Prefab to your scene. For compatibility, you will need to change a few things:
 
-* You cannot use the UI system when running on Oculus Quest natively, since there is no screen for the experimenter to see. In the UXF Session component, click the Behaviour tab, and click `Configure` the User Interfave. Select `Startup Mode` -> `Automatic`. You could select `Manual` if you wish to start your session manually with code (`session.Begin(...);`).
+* You cannot use the UI system when running on Oculus Quest natively, since there is no screen for the experimenter to see. In the UXF Session component, click the Behaviour tab, and click `Configure` the User Interface. Select `Startup Mode` -> `Automatic`. You could select `Manual` if you wish to start your session manually with code (`session.Begin(...);`).
 * In `Automatic` startup mode, you cannot select a settings file from the UI, so select `Settings Mode` -> `Empty`.
 * Finally, `Automatic` startup mode means you cannot select the Data Save location either. So in your Session component, select Data Handling. Here, make sure only compatible data handlers are selected. If you are using the `File Saver` Data Handler, select `Configure`. Here you need to change the `Data Save Location` to `Persistent Data Path`. This will store the data on the device's internal storage.
 
