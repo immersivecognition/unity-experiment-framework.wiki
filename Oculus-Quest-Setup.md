@@ -5,7 +5,7 @@
 UXF can run on many platforms, but data output methods may differ. As of version 2.3.4, UXF supports 2 means of storing data when playing experiments natively on the Oculus Quest (or any Android device for that matter). 
 
 * FileSaver - Data can be saved to the local file storage on the device, then accessed when plugged into a PC via USB.
-* HTTP POST Data Hander - Sends data to a web server (device must be connected to the internet).
+* HTTP POST Data Hander - Sends data to a web server (device must be connected to a network where it can access the server).
 
 See the [Data Handlers](https://github.com/immersivecognition/unity-experiment-framework/wiki/Data-collection#data-handlers) section.
 
