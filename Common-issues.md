@@ -2,6 +2,12 @@
 
 If you find a bug or something you think is not supposed to happen please check the [Issues](https://github.com/immersivecognition/unity-experiment-framework/issues) page for info, if it isn't listed, create a new issue!
 
+### My CSV files output with `;` as the delimiter and/or `,` as the decimal separator
+
+This is due to the locale of your PC. PCs with European culture settings may output data in this way. As of UXF 2.3.6, this setting, accessed by configuring the File Saver Data Handler (enabled by default) will force CSV files to output with `,` as a separator and `.` as a decimal point.
+
+![image](https://user-images.githubusercontent.com/23621596/153721260-2978dc98-f193-4ef9-b62d-3ad68d125239.png)
+
 ### NoSuchTrialException - There is no next trial
 
 This error usually occurs in a few circumstances:
