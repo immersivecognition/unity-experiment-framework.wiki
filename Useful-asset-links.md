@@ -27,6 +27,7 @@ Below are links to locations where you may be able to find assets for your exper
 
 ## Textures
 - [Texture Haven](https://texturehaven.com/)
+- [CGBookcase](https://www.cgbookcase.com/textures/)
 
 ## Sound
 - [https://gamesounds.xyz/](https://gamesounds.xyz/)
