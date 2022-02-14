@@ -14,8 +14,7 @@ Below are links to locations where you may be able to find assets for your exper
 - Simple generic 2d/3d models (trees, cars, etc) [https://www.kenney.nl/assets](https://www.kenney.nl/assets)
 
 ## 3D Modelling packages
-- Blender
-- Google Blocks
+- [Blender](https://www.blender.org/)
 - [ProBuilder](https://blogs.unity3d.com/2018/02/15/probuilder-joins-unity-offering-integrated-in-editor-advanced-level-design/) (built into Unity editor with package)
 
 ## Icons
