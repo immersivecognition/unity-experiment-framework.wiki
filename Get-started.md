@@ -10,7 +10,7 @@ There are some [Videos](https://github.com/immersivecognition/unity-experiment-f
 
 1. Import the latest ```UXF.unitypackage``` [release](https://github.com/immersivecognition/unity-experiment-framework/releases/latest) to your existing Unity project by dragging the file into your Unity project.
 
-2. The UXF Setup Wizard will launch (or via the top menu: UXF > UXF Wizard) - Use it to fix .NET compatibility issues. 
+2. The UXF Setup Wizard will launch (or via the top menu: UXF > UXF Wizard) - Use it to fix compatibility issues. 
 
 3. Open an example scene.
 
