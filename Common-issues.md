@@ -15,19 +15,15 @@ This error usually occurs in a few circumstances:
 1. Perhaps you are trying to run the first trial before generating your blocks and trials. Make sure you have written a method which generates your blocks and trials, and then add it to the `On Session Start` event. It is important to note the items listed in these events run in order, so it is important to make sure that you are not trying to run a trial before they have been generated. You can reorder the items by dragging. See [this issue](https://github.com/immersivecognition/unity-experiment-framework/issues/34) for more info.
 2. Perhaps you have some logic which tries to start the next trial immediately after ending one. This is problematic because when you are at the end of the trial list, there is no further trial to start. To avoid this, you can use `session.BeginNextTrialSafe()`, which only starts the next trial if one exists, otherwise does nothing.
 
-### API / Scripting compatibility
+### Values in [UXF_Rig] don't seem to stick
 
-If you are having compiler errors, make sure you are using the following settings in Project Settings > Player.
+See [this issue](https://github.com/immersivecognition/unity-experiment-framework/issues/107). To fix, you must change some settings in Unity. The UXF Wizard can check and fix this for you (see General compatibility below).
 
-Unity 2018.3 or newer:
+### General compatibility
 
-* Scripting Runtime Version `.NET 4.x equivalent`.
-* API Compatibility Level `.NET 4.x`.
+Open UXF Wizard and press `Fix` on any issues that appear.
 
-Older than Unity 2018.3:
-
-* Scripting Runtime Version: `Stable (.NET 3.5 equivalent)`.
-* API Compatibility Level `.NET 2.0` (NOT subset).
+![image](https://user-images.githubusercontent.com/23621596/155898272-8bb34c30-2ed4-4eb3-96f3-243c92509c96.png)
 
 ### Verifying the settings of your trials & blocks
 
