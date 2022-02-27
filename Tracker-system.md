@@ -9,7 +9,7 @@ UXF includes the following tracking scripts in the `UXF/Scripts/Trackers` folder
 You can have as many Trackers as you want, UXF will log the data for all of them. It will also reference the data output location in the `trial_result` output.
 
 ## Custom Tracking Scripts
-For tracking of other parameters - you can create a custom class that inherits from the `UXF.Tracker`, where you need to implement collection of the parameters you want to measure. For example, you could use this to track what the participant is looking at if using eye tracking hardware. The included tracking scripts give good examples for how to do this, but tracking need not be restricted to positions. For example, the following custom tracker can be added to an object will record the colour of an assigned material:
+For tracking of other parameters - you can create a custom class that inherits from the `UXF.Tracker`, where you need to implement collection of the parameters you want to measure. For example, you could create your own custom tracker to track what the participant is looking at if using eye tracking hardware. The included tracking scripts give good examples for how to do this, but tracking need not be restricted to positions. For example, the following custom tracker can be added to an object will record the colour of an assigned material:
 
 ```cs
 using UnityEngine;
@@ -19,15 +19,9 @@ public class ColorTracker : Tracker
 {
     private Renderer rend;
 
-    protected override void SetupDescriptorAndHeader()
-    {
-        measurementDescriptor = "color";
-        
-        customHeader = new string[]
-        {
-            "color"
-        };
-    }
+    public override string MeasurementDescriptor => "color";
+
+    public override IEnumerable<string> CustomHeader => new string[] { "color" };
 
     protected override UXFDataRow GetCurrentValues()
     {
