@@ -40,6 +40,10 @@ This PC\Quest 2\Internal shared storage\Android\data\com.MyCompanyName.MyProject
 
 `MyCompanyName` and `MyProjectName` can be configure in the Unity Editor in `Edit` -> `Project Settings` -> `Player`.
 
+## Quitting mid-session on Oculus Quest platform
+
+On issue with the Quest does not exit applications gracefully, so we do not have the opportunity to save the session data if the user quits. So make sure you have some means of saving your data when you complete the last trial. See issue [#119](https://github.com/immersivecognition/unity-experiment-framework/issues/119) for other solutions.
+
 ## WebXR
 
 If you target the WebXR platform you could host your VR experiment on a website, the use the AWS DynamoDB data handler to collect data.
