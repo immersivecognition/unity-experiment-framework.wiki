@@ -5,7 +5,7 @@ The UXF UI can be configured, including disabling it completely.
 
 # Startup panel
 
-The UXF startup panel can be usef by researchers or participants. 
+The UXF startup panel can be used by researchers or participants. 
 
 The UI allows the experimenter to select the experiment profile (.json file), set save data location, collect simple demographic data about the participants, and view information whilst the task is running.
 
