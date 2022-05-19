@@ -10,7 +10,7 @@ For example, storing the text `abcdefg` to a file called `my_text` for the curre
 session.CurrentTrial.SaveText("abcdefg", "my_text");
 ```
 
-And for the current session:
+Or, saving the text for the entire session (not marked with current trial number):
 
 ```cs
 session.SaveText("abcdefg", "my_text");
