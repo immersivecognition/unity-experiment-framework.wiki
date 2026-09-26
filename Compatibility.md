@@ -10,9 +10,9 @@ https://github.com/immersivecognition/unity-experiment-framework.git?path=Packag
 
 The legacy `.unitypackage` remains a separate migration path while existing users move to UPM. Use a release tag for reproducible projects. Read the package README and agent guide after installation.
 
-UXF uses the Built-in Render Pipeline and the legacy Input Manager in the current development project. Core `Session`, `Block`, `Trial`, `Settings`, tracker and data-handler code should be treated separately from optional UGUI, HTTP, WebGL/AWS and native file-browser integrations.
+UXF uses the Built-in Render Pipeline. The development project currently uses the legacy Input Manager, but the package also supports projects set to **Input System Package** or **Both**. UXF mouse/key components use the new backend when enabled. At runtime an active `[UXF_Rig]` replaces `StandaloneInputModule` on its own or scene-owned EventSystem with `InputSystemUIInputModule`. This does not edit the scene asset. Without a UXF rig, configure your own EventSystem with the appropriate module. Experiment scripts that call `UnityEngine.Input` directly must be migrated separately. Re-import Package Manager samples after updating UXF so imported script copies are refreshed.
 
-The package targets Unity's `.NET Standard 2.1` API profile and declares UGUI plus the built-in UnityWebRequest module as package dependencies. Windows file dialogs call the OS common-dialog APIs through P/Invoke; the legacy `System.Windows.Forms` and `Ookii.Dialogs` assemblies are no longer shipped. Another project dependency may still impose its own profile requirement.
+The package targets Unity's `.NET Standard 2.1` API profile and declares UGUI, Input System and the built-in UnityWebRequest module as package dependencies. Windows file dialogs call the OS common-dialog APIs through P/Invoke; the legacy `System.Windows.Forms` and `Ookii.Dialogs` assemblies are no longer shipped. Another project dependency may still impose its own profile requirement.
 
 Data output is handler-dependent. Before selecting a handler, check its platform constraints and whether completion/failure reporting is supported by the release you are using. Do not infer iOS, Linux, WebXR, IL2CPP or a specific VR device from the historical claims below.
 
