@@ -1,4 +1,4 @@
-UXF 2.0 uses the data handler system, which means data can be handled in any number of ways, not just written to a file on your PC. One of these data handlers allows uploading data to an AWS DynamoDB database. This is only supported on the WebGL build target because it uses the AWS Javascript SDK. 
+The Unity 6 UXF package uses the data-handler system, so data can be written locally or sent to a remote service. The optional Web AWS DynamoDB handler uploads through the AWS JavaScript SDK and is supported only on the WebGL build target. Follow [WebGL build setup](WebGL-build-setup.md) for the template and browser limitations before configuring a live service.
 
 You should read about DynamoDB [here](https://aws.amazon.com/dynamodb/) before you start. There will be some costs associated with collecting data in a database but for most studies it should be only a few dollars. See the costs section below.
 

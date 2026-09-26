@@ -1,17 +1,31 @@
-## UXF 2.0
+## Current Unity 6 line
 
-UXF should be fully compatible with all major build targets, including PC, Oculus Quest, WebGL, WebXR, Android & iOS. However, data output is different across these build targets. The Data Handler system allows data to be handled differently depending on your configuration.
+The development baseline is Unity **6000.3.25f1**. The package manifest requires Unity 6000.3 or newer for this release line. Supported platform and backend combinations are only those with current build or device evidence; WebGL, Android/VR, native dialogs and cloud handlers require their own validation.
 
+Install the package through Unity Package Manager with a tagged Git URL:
 
-![compatibility-table](https://user-images.githubusercontent.com/23621596/136211639-0b64cd1b-d838-45a5-a22b-727da28cfd0b.png)
+```text
+https://github.com/immersivecognition/unity-experiment-framework.git?path=Packages/com.immersivecognition.uxf#<release-tag>
+```
 
+The legacy `.unitypackage` remains a separate migration path while existing users move to UPM. Use a release tag for reproducible projects. Read the package README and agent guide after installation.
 
-It is possible to implement your own data handler to handle data how you wish. 
+UXF uses the Built-in Render Pipeline and the legacy Input Manager in the current development project. Core `Session`, `Block`, `Trial`, `Settings`, tracker and data-handler code should be treated separately from optional UGUI, HTTP, WebGL/AWS and native file-browser integrations.
 
-For best support use [Unity Long Term Support releases](https://unity3d.com/unity/qa/lts-releases) (LTS). UXF supports Unity versions 2018 LTS and up.
+The package targets Unity's `.NET Standard 2.1` API profile and declares UGUI plus the built-in UnityWebRequest module as package dependencies. Windows file dialogs call the OS common-dialog APIs through P/Invoke; the legacy `System.Windows.Forms` and `Ookii.Dialogs` assemblies are no longer shipped. Another project dependency may still impose its own profile requirement.
+
+Data output is handler-dependent. Before selecting a handler, check its platform constraints and whether completion/failure reporting is supported by the release you are using. Do not infer iOS, Linux, WebXR, IL2CPP or a specific VR device from the historical claims below.
+
+Build checks inspect every UXF `Session`, including manually started sessions without a `UIController`. Unsupported local-file handlers and platform-incompatible handlers fail the build; batchmode reports the failure without showing an editor dialog.
+
+For Android, configure `FileSaver` to use `PersistentDataPath`. This is app-private storage; UXF does not enable or require Unity's legacy External (SDCard) permission. Validate custom storage providers separately on the target device.
 
 ## UXF 1.X (Legacy)
 
-UXF (<2.0) works with any Windows based Unity project, that means it is not currently compatible with Android/iOS, or other platforms like the Oculus Quest (unless via Oculus Link). There are no restrictions beyond the Windows requirement, it works with Oculus Rift, HTC Vive, Oculus Quest (via Oculus Link) or any headset compatible with Unity on Windows. It also works without any headset at all (e.g. keyboard/mouse based tasks).
+UXF versions below 2.0 are retained for historical reference and are not part of the current Unity 6 package line. Use the release documentation for the version you actually install.
 
-For best support use [Unity Long Term Support releases](https://unity3d.com/unity/qa/lts-releases) (LTS). Currently recommended is Unity 2019 LTS but 2017 and 2018 also work.
+UXF has a suite of EditMode tests and is adding PlayMode/platform coverage. A green editor test run does not certify browser, device, native-plugin or cloud behavior.
+
+If you are contributing to UXF, run the tests with the [Unity Test Runner](https://docs.unity3d.com/6000.3/Documentation/Manual/testing.html) and use the repository CI workflow where licensed Unity credentials are available.
+
+If you are brand new to Unity, UXF will make more sense after completing a basic Unity tutorial. The historical [videos](https://github.com/immersivecognition/unity-experiment-framework/wiki/Videos) and [VR tutorial](http://immersivecognition.com/uxf-tutorial/) remain useful background but may reference older editor workflows.

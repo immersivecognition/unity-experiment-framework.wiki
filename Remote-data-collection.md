@@ -1,4 +1,4 @@
-UXF 2.0 allows you to collect data remotely, by deploying a version of your experiment that runs in a web browser. Data are stored in a database hosted on Amazon Web Services.
+The Unity 6 UXF package can collect data remotely by deploying an experiment in a web browser. Choose an HTTP endpoint or the optional Web AWS DynamoDB handler, then validate the browser build and server policy before collecting real participant data.
 
 ## Requirements
 

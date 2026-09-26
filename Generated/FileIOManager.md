@@ -1,4 +1,6 @@
-#### `UXF.FileIOManager`
+> **Removed in UXF 3.0.0.** This generated page describes the pre-UPM `FileIOManager` API. Use [`FileSaver`](FileSaver.md) and the `DataHandler` APIs in the installed package instead.
+
+#### `UXF.FileIOManager` (historical)
 *Component which manages File I/O in a seperate thread to avoid hitches.*
 ---
 ### Fields

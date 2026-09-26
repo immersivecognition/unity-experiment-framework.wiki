@@ -8,7 +8,7 @@
 *None*
 ### Methods
 `UXF.FileSaver.SetUp()`
-> Starts the FileIOManager Worker thread.
+> Starts the FileSaver worker thread.
 > 
 > **Parameters**
 > 
@@ -36,7 +36,7 @@
 > 
 
 `UXF.FileSaver.CleanUp()`
-> Aborts the FileIOManager's thread and joins the thread to the calling thread.
+> Stops the FileSaver worker thread and joins it to the calling thread.
 > 
 > **Parameters**
 > 

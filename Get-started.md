@@ -8,23 +8,35 @@ There are some [Videos](https://github.com/immersivecognition/unity-experiment-f
 
 0. Read over this Wiki and the [paper](https://doi.org/10.3758/s13428-019-01242-0) to understand UXF
 
-1. Import the latest ```UXF.unitypackage``` [release](https://github.com/immersivecognition/unity-experiment-framework/releases/latest) to your existing Unity project by dragging the file into your Unity project.
+1. In Unity Package Manager choose **+ > Add package from git URL** and enter a tagged release:
 
-2. The UXF Setup Wizard will launch (or via the top menu: UXF > UXF Wizard) - Use it to fix compatibility issues. 
+   ```text
+   https://github.com/immersivecognition/unity-experiment-framework.git?path=Packages/com.immersivecognition.uxf#<release-tag>
+   ```
 
-3. Open an example scene.
+   The legacy [`.unitypackage` release](https://github.com/immersivecognition/unity-experiment-framework/releases/latest) can still be imported by dragging it into a project, but do not install both forms at once.
+
+2. The UXF Setup Wizard will launch (or via the top menu: UXF > UXF Wizard). Review its platform and API compatibility checks; do not apply settings for a different active build target.
+
+3. In Package Manager open the package's **Samples** tab and import **UXF Examples**, then open an example scene from the imported `Assets/Samples/` folder.
+
+   The automatic, CSV and multi-scene examples also need the sample `StreamingAssets` files copied into the consumer project's root `Assets/StreamingAssets` folder. Merge with an existing folder so user files are preserved.
+
+   For WebGL, copy `WebGLTemplates/UXF WebGL 2020` from the imported sample into the project's root `Assets/WebGLTemplates/` folder before selecting that template in WebGL Player Settings.
 
 4. Press play, and use the UI to enter any details.
 
 5. Press start to begin the session.
 
+For package contributors, clone the repository and open its root Unity project. The package is embedded at `Packages/com.immersivecognition.uxf`, so the same source is visible under Package Manager's **In Project** view. Edit that package directory, import samples into `Assets/Samples/`, and use `ci/consumer` to check a clean local installation. See the [package development workflow](../maintenance/Package-development-workflow.md).
+
 
 ## Quick-start integration
 
-Section needs improving. For now, articles on the right and the tutorial are best places to start.
+Keep the package and experiment code separate. Add a `Session` component to an experiment scene, create blocks and trials from your own controller, then connect lifecycle events in the Session inspector or from code. Choose a data handler that matches the target platform:
 
-TODO
+* Desktop and Android/VR: `FileSaver` with a fixed path or `PersistentDataPath`.
+* Browser downloads: `Download/Copy`.
+* Browser server upload: `HTTPPost` or the opt-in `WebAWSDynamoDB` integration.
 
-* PC task
-* VR
-* WebGL
+Start with the UI-free recipe in the installed package's `AGENT-RECIPES.md`, then import **UXF Examples** from Package Manager for complete scenes. The [Events](Events) and [Data-collection](Data-collection) pages describe call order and output contracts. Platform-specific browser setup is in [WebGL-build-setup](WebGL-build-setup); native/device support still requires the validation listed in [Compatibility](Compatibility).

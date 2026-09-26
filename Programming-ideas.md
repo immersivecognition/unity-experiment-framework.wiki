@@ -2,7 +2,7 @@ Ideas for getting the most out of UXF
 
 ## Backup your datafiles
 
-You can hook a method into the `On Write File` Event in the FileIOManager component of UXF Rig that copies files to a secondary location.
+You can hook a method into the FileSaver lifecycle and copy completed files to a secondary location. Keep the copy operation outside the FileSaver worker thread and treat `Session.End()` as the point at which queued tracker writes have been drained.
 
 ## Singleton access
 

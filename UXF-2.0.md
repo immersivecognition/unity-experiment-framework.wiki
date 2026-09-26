@@ -51,6 +51,6 @@ The new UXF has several features to hold your hand as you build your experiment.
 </p>
 <p align="center">Custom inspector for UXF 2.0 UI Controller</p>
 
-You can download the 2.0 package [here](https://github.com/immersivecognition/unity-experiment-framework/releases/latest), but there may still be some small issues. It supports Unity 2018 LTS and above. Some features are not yet available (notes, info bar). If you are importing into a project that already uses an older version of UXF, you should delete the `UXF` & `Plugins` folders from your `Assets` before importing.
+This page describes the historical UXF 2.0 release. For the current Unity 6 line, use the [Compatibility](Compatibility.md) and [Get started](Get-started.md) pages. Do not delete `Assets/UXF` or `Plugins` folders from an existing project without taking a backup and following the documented Assets-to-UPM migration plan; duplicate legacy and UPM installs can break serialized references.
 
 The Wiki needs to be updated to reflect the changes made in this update. 

@@ -7,11 +7,11 @@ UXF handles data collection for you. It can collect data at several levels:
 
 ## Data Handlers
 
-As of UXF 2.0, data output is performed in a "modular" fashion. This means, data are handled by one or more "Data Handlers". You can select which data handlers are appropriate for your project, or even create your own for some specific means of data output.
+In the Unity 6 package line, data output is modular: one or more `DataHandler` components receive session, trial and tracker data. Select handlers that match the target platform, or create a custom handler for another transport.
 
 UXF currently comes with three Data Handlers:
 
-* **File Saver**: This data handler saves data to files locally on your device, as a mix of CSV, JSON, or TXT files, depending on the data. This is compatible only with PC & Android (including Oculus Quest) based studies. The files are automatically named for you and optionally sorted into folders. CSVs are formatted according to locale (i.e. `;`-delimited and `,` for decimal places in non English locales).
+* **File Saver**: This data handler saves data to files locally on your device, as a mix of CSV, JSON, or TXT files, depending on the data. This is compatible only with PC & Android (including Oculus Quest) based studies. Android builds must use `PersistentDataPath`, the app-private storage location; no legacy External (SDCard) permission is required. The files are automatically named for you and optionally sorted into folders. CSVs use the configured output culture; the default `forceENUSLocale` setting produces comma-separated values with `.` decimal points.
 * **Download/Copy Data Handler**: This data handler displays a user interface element at the end of the session, which allows users to download their data, or copy the data text directly. This is useful for classroom data collection, and is compatible with web-based studies. Students have access to their own data and so provides a low-tech means of them analysing their own data.
 * **Web AWS DynamoDB Data Handler**: This Data Handler will upload the session's data to an AWS DynamoDB database, if configured correctly. This is only compatible with Web-based studies, but allows for fully remote data collection.
 * **HTTP POST Data Hander**: This data handler sends POST requests to a URL, with a filepath and data (formatted as a string). The web server needs to accept this POST request and write the data to a file. See the [here](https://github.com/immersivecognition/unity-experiment-framework/wiki/HTTP-POST-setup) for more details.
@@ -101,6 +101,8 @@ public class Example : MonoBehaviour
 
 ### Trackers
 
-The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame (by default in Unity's `LateUpdate()` loop). With the `File Saver` data handler, tracker data are logged to a `.csv` on each trial. The file name of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier. 
+The [tracker system](https://github.com/jackbrookes/unity-experiment-framework/wiki/Tracker-system) handles collecting data in real-time on each trial. It can be used to measure, for example, the position of a user-controlled gameobject over time. The measurement is performed on each frame (by default in Unity's `LateUpdate()` loop). With the `File Saver` data handler, tracker data are logged to a `.csv` on each trial. The file name of this `.csv` is then stored as a column in the behavioural data file `trial_results.csv`, making association from tracking data with behavioural data much easier.
+
+Tracker table serialization is queued on a worker when the trial ends to keep large writes off the main thread. `Session.End()` waits for queued tracker writes before it writes the final `trial_results.csv`; custom worker actions must not call Unity APIs.
 
 More info on the headers in the [Session](https://github.com/jackbrookes/unity-experiment-framework/wiki/Session#fields) documentation.
